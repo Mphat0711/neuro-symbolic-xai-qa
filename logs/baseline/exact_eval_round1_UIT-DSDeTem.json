@@ -1,0 +1,3586 @@
+{
+  "success": true,
+  "available": true,
+  "eval_round": "round1",
+  "sample_version": "eval-round1-type1-type2-v2",
+  "generated_at": "2026-12-14T11:01:59.275079+07:00",
+  "summary": {
+    "submission_id": 10,
+    "user_id": 16,
+    "team": "UIT-DSDeTem",
+    "username": "ds107forlife",
+    "api_url": "https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+    "filename": "UIT-DSDeTem.zip",
+    "slot_key": "2026-06-15_20-21",
+    "slot_date": "2026-06-15",
+    "slot_label": "20:00-21:00 VNT",
+    "status": "done",
+    "completed": 50,
+    "total": 50,
+    "next_query_id": "",
+    "score": 30.45,
+    "total_points": 30.45,
+    "sample_score_avg": 57.17,
+    "p1_score": 54.0,
+    "p2_score": 78.72,
+    "type1_points": 12.58,
+    "type1_question_count": 25,
+    "type2_points": 16.0,
+    "type2_question_count": 25,
+    "base_points": 28.58,
+    "time_bonus_points": 1.87,
+    "time_bonus_rate": 0.1,
+    "time_bonus_seconds": 60.0,
+    "data_correct_points": 0.0,
+    "data_correct_rate": 0.1,
+    "data_correct_status": "pending",
+    "raw_total_points": 30.45,
+    "penalty_rate": 0.0,
+    "penalty_points": 0.0,
+    "penalty_reason": "",
+    "late_penalty_applies": false,
+    "scoring_note": "Type 1: 50% P1 + 50% P2. Type 2: 100% P1. Time and data correctness are 10% bonus components added on top of the base score.",
+    "errors": [
+      {
+        "query_id": "T1_0021",
+        "status": "api_error",
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict"
+      },
+      {
+        "query_id": "T1_0031",
+        "status": "api_timeout",
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)"
+      },
+      {
+        "query_id": "T1_0025",
+        "status": "api_error",
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict"
+      },
+      {
+        "query_id": "T1_0027",
+        "status": "api_error",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "query_id": "T1_0035",
+        "status": "api_error",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "query_id": "T1_0039",
+        "status": "api_timeout",
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)"
+      },
+      {
+        "query_id": "T1_0023",
+        "status": "api_timeout",
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)"
+      },
+      {
+        "query_id": "T1_0033",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0046",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0007",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0034",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0024",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0028",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0008",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0032",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0048",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0004",
+        "status": "wrong_unit",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0006",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0012",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0014",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0015",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0017",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0018",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0019",
+        "status": "wrong_unit",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0039",
+        "status": "wrong_answer",
+        "error": ""
+      }
+    ],
+    "recent_logs": [
+      {
+        "query_id": "T2_0039",
+        "type": "type2",
+        "category": "physics",
+        "status": "wrong_answer",
+        "ok": false,
+        "sample_score": 0,
+        "p1_score": 0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 20.21,
+        "error": "",
+        "started_at": "2026-06-15T20:31:05.888873+07:00",
+        "completed_at": "2026-06-15T20:31:05.888873+07:00"
+      },
+      {
+        "query_id": "T2_0049",
+        "type": "type2",
+        "category": "physics",
+        "status": "correct",
+        "ok": true,
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 16.194,
+        "error": "",
+        "started_at": "2026-06-15T20:31:26.958900+07:00",
+        "completed_at": "2026-06-15T20:31:26.958900+07:00"
+      },
+      {
+        "query_id": "T2_0050",
+        "type": "type2",
+        "category": "physics",
+        "status": "correct",
+        "ok": true,
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 1.199,
+        "error": "",
+        "started_at": "2026-06-15T20:31:47.851771+07:00",
+        "completed_at": "2026-06-15T20:31:47.851771+07:00"
+      }
+    ],
+    "last_log": {
+      "query_id": "T2_0050",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.199,
+      "error": "",
+      "started_at": "2026-06-15T20:31:47.851771+07:00",
+      "completed_at": "2026-06-15T20:31:47.851771+07:00"
+    },
+    "updated_at": "2026-06-15T20:31:47.851771+07:00"
+  },
+  "logs": [
+    {
+      "query_id": "T1_0021",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_error",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 24.611,
+      "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+      "started_at": "2026-06-15T20:05:58.163809+07:00",
+      "completed_at": "2026-06-15T20:05:58.163809+07:00",
+      "request_payload": {
+        "query_id": "T1_0021",
+        "type": "type1",
+        "query": "Based on the museum conservation rules, which conclusion is logically supported?\nA. The Amber Amulet must be displayed in a climate-controlled case\nB. The Amber Amulet cannot be placed on public display\nC. The Amber Amulet needs pest treatment before storage\nD. The Amber Amulet lacks a provenance certificate",
+        "premises": [
+          "If an artifact has a humidity-control log and no pest-damage report, then it is storage-ready.",
+          "If an artifact is storage-ready and has a provenance certificate, then it is eligible for exhibition.",
+          "If an artifact is eligible for exhibition and has curator approval, then it can be placed on public display.",
+          "If an artifact is fragile, then it requires low-light protection.",
+          "If an artifact requires low-light protection and can be placed on public display, then it must be displayed in a climate-controlled case.",
+          "The Amber Amulet has a humidity-control log.",
+          "The Amber Amulet has no pest-damage report.",
+          "The Amber Amulet has a provenance certificate.",
+          "The Amber Amulet has curator approval.",
+          "The Amber Amulet is fragile."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. The Amber Amulet must be displayed in a climate-controlled case",
+          "The Amber Amulet must be displayed in a climate-controlled case"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 24.611,
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+        "premises_used": [],
+        "status": "api_error",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 24.611,
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_error"
+      }
+    },
+    {
+      "query_id": "T1_0031",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_timeout",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 60.523,
+      "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+      "started_at": "2026-06-15T20:07:10.369050+07:00",
+      "completed_at": "2026-06-15T20:07:10.369050+07:00",
+      "request_payload": {
+        "query_id": "T1_0031",
+        "type": "type1",
+        "query": "Based on the digitization rules, which conclusion is correct?\nA. The River Codex is not eligible for the public portal\nB. The River Codex is searchable online, but safe public release is not established\nC. The River Codex lacks OCR verification\nD. The River Codex is safe for public release because it contains personal data",
+        "premises": [
+          "If a manuscript is scanned at 600 dpi and its metadata is complete, then it is preservation-ready.",
+          "If a manuscript is preservation-ready and its rights are cleared, then it is eligible for the public portal.",
+          "If a manuscript is eligible for the public portal and OCR has been verified, then it is searchable online.",
+          "If a manuscript contains personal data, then privacy review is required.",
+          "If privacy review is required and redaction is complete, then the manuscript is safe for public release.",
+          "The River Codex was scanned at 600 dpi.",
+          "The River Codex metadata is complete.",
+          "The River Codex rights are cleared.",
+          "The River Codex OCR has been verified.",
+          "The River Codex contains personal data."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "B",
+        "aliases": [
+          "B",
+          "Option B",
+          "B. The River Codex is searchable online, but safe public release is not established",
+          "The River Codex is searchable online, but safe public release is not established"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 60.523,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "premises_used": [],
+        "status": "timeout",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 60.523,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_timeout"
+      }
+    },
+    {
+      "query_id": "T1_0025",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_error",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 40.181,
+      "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+      "started_at": "2026-06-15T20:07:53.782535+07:00",
+      "completed_at": "2026-06-15T20:07:53.782535+07:00",
+      "request_payload": {
+        "query_id": "T1_0025",
+        "type": "type1",
+        "query": "Based on the drone delivery rules, which conclusion is logically supported?\nA. MedKit-7 cannot be dispatched because the route is blocked\nB. MedKit-7 has launch approval\nC. MedKit-7 is eligible to use the aerial corridor\nD. MedKit-7 is not a priority package",
+        "premises": [
+          "If a package is medical and weighs under 2 kilograms, then it receives priority delivery status.",
+          "If a package has priority delivery status and its route is clear, then it can be dispatched.",
+          "If a package can be dispatched and the weather is safe, then it is eligible to use the aerial corridor.",
+          "If a package is eligible to use the aerial corridor and an operator is assigned, then launch is approved.",
+          "If an emergency waiver is approved and an alternate route is mapped, then the route is clear.",
+          "The MedKit-7 package is medical.",
+          "The MedKit-7 package weighs under 2 kilograms.",
+          "An emergency waiver is approved for MedKit-7.",
+          "An alternate route is mapped for MedKit-7.",
+          "The weather is safe for MedKit-7."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "C",
+        "aliases": [
+          "C",
+          "Option C",
+          "C. MedKit-7 is eligible to use the aerial corridor",
+          "MedKit-7 is eligible to use the aerial corridor"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 40.181,
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+        "premises_used": [],
+        "status": "api_error",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 40.181,
+        "error": "500 Server Error: Internal Server Error for url: https://nchi48043--ds-detem-exact2026-serve.modal.run/predict",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_error"
+      }
+    },
+    {
+      "query_id": "T1_0027",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_error",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.951,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "started_at": "2026-06-15T20:08:03.005147+07:00",
+      "completed_at": "2026-06-15T20:08:03.005147+07:00",
+      "request_payload": {
+        "query_id": "T1_0027",
+        "type": "type1",
+        "query": "Based on the triage rules, which conclusion is correct?\nA. Mira can be discharged because the rapid test is positive\nB. Mira can receive the standard antiviral dose immediately\nC. Mira does not need respiratory isolation\nD. Mira enters the antiviral protocol and requires dose review",
+        "premises": [
+          "If a patient has a fever and low oxygen saturation, then the patient is placed in respiratory isolation.",
+          "If a patient is in respiratory isolation and has a positive rapid test, then the patient enters the antiviral protocol.",
+          "If a patient enters the antiviral protocol and has a completed renal screen, then the patient receives the standard antiviral dose.",
+          "If a patient has renal impairment, then the patient requires dose adjustment.",
+          "If a patient requires dose adjustment, then the patient should not receive the standard antiviral dose without review.",
+          "Mira has a fever.",
+          "Mira has low oxygen saturation.",
+          "Mira has a positive rapid test.",
+          "Mira has renal impairment."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "D",
+        "aliases": [
+          "D",
+          "Option D",
+          "D. Mira enters the antiviral protocol and requires dose review",
+          "Mira enters the antiviral protocol and requires dose review"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 0.951,
+        "error": "Expecting value: line 1 column 1 (char 0)",
+        "premises_used": [],
+        "status": "api_error",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 0.951,
+        "error": "Expecting value: line 1 column 1 (char 0)",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_error"
+      }
+    },
+    {
+      "query_id": "T1_0035",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_error",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.0,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "started_at": "2026-06-15T20:08:07.162828+07:00",
+      "completed_at": "2026-06-15T20:08:07.162828+07:00",
+      "request_payload": {
+        "query_id": "T1_0035",
+        "type": "type1",
+        "query": "Based on the smart greenhouse rules, which conclusion is supported?\nA. The reservoir lacks water\nB. Chemical treatment is allowed for Greenhouse Basil\nC. Irrigation is unnecessary because a heatwave is active\nD. Autonomous watering is allowed for Greenhouse Basil",
+        "premises": [
+          "If soil moisture is low and a heatwave is active, then irrigation is needed.",
+          "If irrigation is needed and the reservoir has water, then irrigation is scheduled.",
+          "If irrigation is scheduled and sensor calibration is current, then autonomous watering is allowed.",
+          "If pest risk is high, then pesticide review is required.",
+          "If pesticide review is required and agronomist approval is given, then chemical treatment is allowed.",
+          "Greenhouse Basil has low soil moisture.",
+          "A heatwave is active for Greenhouse Basil.",
+          "The Greenhouse Basil reservoir has water.",
+          "The Greenhouse Basil sensor calibration is current.",
+          "Greenhouse Basil has high pest risk."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "D",
+        "aliases": [
+          "D",
+          "Option D",
+          "D. Autonomous watering is allowed for Greenhouse Basil",
+          "Autonomous watering is allowed for Greenhouse Basil"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 1.0,
+        "error": "Expecting value: line 1 column 1 (char 0)",
+        "premises_used": [],
+        "status": "api_error",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 1.0,
+        "error": "Expecting value: line 1 column 1 (char 0)",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_error"
+      }
+    },
+    {
+      "query_id": "T1_0039",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_timeout",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 60.524,
+      "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+      "started_at": "2026-06-15T20:09:10.916849+07:00",
+      "completed_at": "2026-06-15T20:09:10.916849+07:00",
+      "request_payload": {
+        "query_id": "T1_0039",
+        "type": "type1",
+        "query": "Based on the cold-chain rules, which conclusion is logically supported?\nA. Batch Nova is not viable\nB. Batch Nova must be quarantined\nC. Batch Nova can be administered\nD. Batch Nova lacks a complete temperature log",
+        "premises": [
+          "If a vaccine batch stayed between 2 and 8 degrees Celsius and its seal is intact, then the batch is viable.",
+          "If a vaccine batch is viable and its temperature log is complete, then clinic distribution is allowed.",
+          "If clinic distribution is allowed and the recipient clinic is certified, then the batch can be administered.",
+          "If a temperature excursion is recorded, then quarantine is required.",
+          "If no temperature excursion is recorded and the seal is intact, then quarantine is not required.",
+          "Batch Nova stayed between 2 and 8 degrees Celsius.",
+          "Batch Nova has an intact seal.",
+          "Batch Nova has a complete temperature log.",
+          "The recipient clinic for Batch Nova is certified.",
+          "No temperature excursion is recorded for Batch Nova."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "C",
+        "aliases": [
+          "C",
+          "Option C",
+          "C. Batch Nova can be administered",
+          "Batch Nova can be administered"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 60.524,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "premises_used": [],
+        "status": "timeout",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 60.524,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_timeout"
+      }
+    },
+    {
+      "query_id": "T1_0023",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_timeout",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 60.651,
+      "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+      "started_at": "2026-06-15T20:10:14.821743+07:00",
+      "completed_at": "2026-06-15T20:10:14.821743+07:00",
+      "request_payload": {
+        "query_id": "T1_0023",
+        "type": "type1",
+        "query": "Based on the cybersecurity workflow, which statement is correct?\nA. The Atlas case is audit-ready, but formal closure is not established by the premises\nB. The Atlas case is formally closed\nC. The Atlas incident is not contained\nD. The Atlas account still needs password resets",
+        "premises": [
+          "If a server is patched and its logs have been reviewed, then the incident is contained.",
+          "If an incident is contained and all affected passwords have been reset, then the affected account is secured.",
+          "If an affected account is secured and the forensic report has been submitted, then the case is audit-ready.",
+          "If a case is audit-ready and a manager signs off, then the case can be formally closed.",
+          "The Atlas server is patched.",
+          "The Atlas server logs have been reviewed.",
+          "All affected Atlas passwords have been reset.",
+          "The Atlas forensic report has been submitted."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. The Atlas case is audit-ready, but formal closure is not established by the premises",
+          "The Atlas case is audit-ready, but formal closure is not established by the premises"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "answer": null,
+        "duration_seconds": 60.651,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "premises_used": [],
+        "status": "timeout",
+        "unit": null
+      },
+      "result": {
+        "duration_seconds": 60.651,
+        "error": "HTTPSConnectionPool(host='nchi48043--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "api_timeout"
+      }
+    },
+    {
+      "query_id": "T1_0033",
+      "type": "type1",
+      "category": "mcq",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 22.22,
+      "p1_score": 0,
+      "p2_score": 44.44,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 37.09,
+      "error": "",
+      "started_at": "2026-06-15T20:10:54.837591+07:00",
+      "completed_at": "2026-06-15T20:10:54.837591+07:00",
+      "request_payload": {
+        "query_id": "T1_0033",
+        "type": "type1",
+        "query": "Based on the reef management rules, which conclusion follows?\nA. Azure Reef has no restoration priority\nB. Azure Reef's conservation plan is approved\nC. A temporary no-take zone is recommended for Azure Reef\nD. Azure Reef has no stress alert",
+        "premises": [
+          "If a reef shows bleaching signs and has a temperature anomaly, then a stress alert is issued.",
+          "If a reef has a stress alert and coral cover is below 30 percent, then it becomes a restoration priority.",
+          "If a reef is a restoration priority and local fishing pressure is high, then a temporary no-take zone is recommended.",
+          "If a temporary no-take zone is recommended and community consultation is complete, then the conservation plan is approved.",
+          "Azure Reef shows bleaching signs.",
+          "Azure Reef has a temperature anomaly.",
+          "Azure Reef has coral cover below 30 percent.",
+          "Azure Reef has high local fishing pressure."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "C",
+        "aliases": [
+          "C",
+          "Option C",
+          "C. A temporary no-take zone is recommended for Azure Reef",
+          "A temporary no-take zone is recommended for Azure Reef"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "A",
+        "duration_seconds": 37.09,
+        "explanation": "Given that Azure Reef shows bleaching signs and has a temperature anomaly (premise 4 and 5), it meets the condition to issue a stress alert (premise 0). With a stress alert and coral cover below 30 percent (premise 6), Azure Reef would become a restoration priority (premise 1). However, since we have no information about a stress alert being issued or coral cover dropping below 30 percent, we can conclude that Azure Reef does not have a restoration priority.",
+        "premises_used": [
+          0,
+          1
+        ],
+        "query_id": "T1_0033",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 37.09,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 44.44,
+        "sample_score": 22.22,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0046",
+      "type": "type1",
+      "category": "mcq",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": 0.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 35.802,
+      "error": "",
+      "started_at": "2026-06-15T20:11:49.742435+07:00",
+      "completed_at": "2026-06-15T20:11:49.742435+07:00",
+      "request_payload": {
+        "query_id": "T1_0046",
+        "type": "type1",
+        "query": "Which conclusion is supported by the clinic roster premises?\nA. Linh receives a blue access badge\nB. Linh has pharmacy training\nC. The morning triage shift needs 5 volunteers\nD. Linh cannot assist at the triage desk",
+        "premises": [
+          "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+          "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+          "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+          "Linh has first-aid certification.",
+          "Linh completed patient privacy training.",
+          "Linh has morning availability.",
+          "The morning triage shift needs 3 volunteers.",
+          "No premise states that Linh has pharmacy training."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. Linh receives a blue access badge",
+          "Linh receives a blue access badge"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "answer": "C",
+        "duration_seconds": 35.802,
+        "explanation": "MCQ entailment scorer selected option C by comparing proof support for all options.",
+        "premises_used": [
+          6
+        ],
+        "query_id": "T1_0046",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 35.802,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 0.0,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0013",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 37.915,
+      "error": "",
+      "started_at": "2026-06-15T20:12:30.558006+07:00",
+      "completed_at": "2026-06-15T20:12:30.558006+07:00",
+      "request_payload": {
+        "query_id": "T1_0013",
+        "type": "type1",
+        "query": "Which conclusion follows from the premises?\nA. Manuscript Nova fails the reproducibility checklist\nB. Manuscript Nova cannot be peer reviewed\nC. Manuscript Nova lacks methodological transparency\nD. Manuscript Nova is eligible for open science recognition",
+        "premises": [
+          "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+          "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+          "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+          "Manuscript Nova reports a preregistered hypothesis.",
+          "Manuscript Nova releases its analysis code.",
+          "Manuscript Nova does not include a graphical abstract.",
+          "Manuscripts without graphical abstracts can still be peer reviewed."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "D",
+        "aliases": [
+          "D",
+          "Option D",
+          "D. Manuscript Nova is eligible for open science recognition",
+          "Manuscript Nova is eligible for open science recognition"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "answer": "D",
+        "duration_seconds": 37.915,
+        "explanation": "NL proof fallback selected option D because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "query_id": "T1_0013",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 37.915,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0015",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 18.207,
+      "error": "",
+      "started_at": "2026-06-15T20:12:53.004419+07:00",
+      "completed_at": "2026-06-15T20:12:53.004419+07:00",
+      "request_payload": {
+        "query_id": "T1_0015",
+        "type": "type1",
+        "query": "Based on the premises, which conclusion is correct?\nA. Robot Kappa can prepare outbound orders\nB. Robot Kappa can pick inventory items\nC. Robot Kappa has weight verification\nD. Robot Kappa cannot navigate aisles safely",
+        "premises": [
+          "If a warehouse robot has obstacle detection, then it can navigate aisles safely.",
+          "If a robot can navigate aisles safely and has barcode scanning, then it can pick inventory items.",
+          "If a robot can pick inventory items and has weight verification, then it can prepare outbound orders.",
+          "Robot Kappa has obstacle detection.",
+          "Robot Kappa has barcode scanning.",
+          "Robot Kappa lacks weight verification.",
+          "Robot Kappa has a long-life battery."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "B",
+        "aliases": [
+          "B",
+          "Option B",
+          "B. Robot Kappa can pick inventory items",
+          "Robot Kappa can pick inventory items"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "answer": "B",
+        "duration_seconds": 18.207,
+        "explanation": "NL proof fallback selected option B because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "query_id": "T1_0015",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 18.207,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0007",
+      "type": "type1",
+      "category": "mcq",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 83.33,
+      "p1_score": 100.0,
+      "p2_score": 66.67,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 34.875,
+      "error": "",
+      "started_at": "2026-06-15T20:13:31.206287+07:00",
+      "completed_at": "2026-06-15T20:13:31.206287+07:00",
+      "request_payload": {
+        "query_id": "T1_0007",
+        "type": "type1",
+        "query": "Based on the premises, which statement is best supported?\nA. Satellite Vega can support disaster mapping\nB. Satellite Vega can monitor surface temperature and capture daytime images\nC. Satellite Vega can provide emergency response data\nD. Satellite Vega has cloud-penetrating radar",
+        "premises": [
+          "If a satellite has calibrated thermal sensors, then it can monitor surface temperature.",
+          "If a satellite can monitor surface temperature and has cloud-penetrating radar, then it can support disaster mapping.",
+          "If a satellite supports disaster mapping, then it can provide emergency response data.",
+          "Satellite Vega has calibrated thermal sensors.",
+          "Satellite Vega does not have cloud-penetrating radar.",
+          "Satellite Vega has a high-resolution optical camera.",
+          "All satellites with high-resolution optical cameras can capture daytime images."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "B",
+        "aliases": [
+          "B",
+          "Option B",
+          "B. Satellite Vega can monitor surface temperature and capture daytime images",
+          "Satellite Vega can monitor surface temperature and capture daytime images"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      "model_response": {
+        "answer": "B",
+        "duration_seconds": 34.875,
+        "explanation": "MCQ entailment scorer selected option B by comparing proof support for all options.",
+        "premises_used": [
+          0,
+          3
+        ],
+        "query_id": "T1_0007",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 34.875,
+        "error": "",
+        "ok": false,
+        "p1_score": 100.0,
+        "p2_score": 66.67,
+        "sample_score": 83.33,
+        "status": "wrong_premises_used"
+      }
+    },
+    {
+      "query_id": "T1_0041",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 38.413,
+      "error": "",
+      "started_at": "2026-06-15T20:14:13.250296+07:00",
+      "completed_at": "2026-06-15T20:14:13.250296+07:00",
+      "request_payload": {
+        "query_id": "T1_0041",
+        "type": "type1",
+        "query": "Based on the premises, which option is logically supported?\nA. Asha may join Study Alpha\nB. Asha cannot handle participant data\nC. Asha has budget approval\nD. Study Alpha has 20 enrolled participants",
+        "premises": [
+          "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+          "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+          "Every researcher who may join Study Alpha is listed as an active contributor.",
+          "Asha completed ethics training.",
+          "Asha has lab access.",
+          "Asha has supervisor approval.",
+          "Study Alpha has 12 enrolled participants.",
+          "No premise states whether Asha has budget approval."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. Asha may join Study Alpha",
+          "Asha may join Study Alpha"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "answer": "A",
+        "duration_seconds": 38.413,
+        "explanation": "NL proof fallback selected option A because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "query_id": "T1_0041",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 38.413,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0026",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 38.598,
+      "error": "",
+      "started_at": "2026-06-15T20:14:57.182816+07:00",
+      "completed_at": "2026-06-15T20:14:57.182816+07:00",
+      "request_payload": {
+        "query_id": "T1_0026",
+        "type": "type1",
+        "query": "Is MedKit-7 eligible to use the aerial corridor, according to the premises?",
+        "premises": [
+          "If a package is medical and weighs under 2 kilograms, then it receives priority delivery status.",
+          "If a package has priority delivery status and its route is clear, then it can be dispatched.",
+          "If a package can be dispatched and the weather is safe, then it is eligible to use the aerial corridor.",
+          "If a package is eligible to use the aerial corridor and an operator is assigned, then launch is approved.",
+          "If an emergency waiver is approved and an alternate route is mapped, then the route is clear.",
+          "The MedKit-7 package is medical.",
+          "The MedKit-7 package weighs under 2 kilograms.",
+          "An emergency waiver is approved for MedKit-7.",
+          "An alternate route is mapped for MedKit-7.",
+          "The weather is safe for MedKit-7."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "model_response": {
+        "answer": "Yes",
+        "duration_seconds": 38.598,
+        "explanation": "NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "query_id": "T1_0026",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 38.598,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0022",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 34.068,
+      "error": "",
+      "started_at": "2026-06-15T20:15:34.870276+07:00",
+      "completed_at": "2026-06-15T20:15:34.870276+07:00",
+      "request_payload": {
+        "query_id": "T1_0022",
+        "type": "type1",
+        "query": "Does the Amber Amulet qualify for public display, according to the premises?",
+        "premises": [
+          "If an artifact has a humidity-control log and no pest-damage report, then it is storage-ready.",
+          "If an artifact is storage-ready and has a provenance certificate, then it is eligible for exhibition.",
+          "If an artifact is eligible for exhibition and has curator approval, then it can be placed on public display.",
+          "If an artifact is fragile, then it requires low-light protection.",
+          "If an artifact requires low-light protection and can be placed on public display, then it must be displayed in a climate-controlled case.",
+          "The Amber Amulet has a humidity-control log.",
+          "The Amber Amulet has no pest-damage report.",
+          "The Amber Amulet has a provenance certificate.",
+          "The Amber Amulet has curator approval.",
+          "The Amber Amulet is fragile."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "model_response": {
+        "answer": "Yes",
+        "duration_seconds": 34.068,
+        "explanation": "The Amber Amulet meets all the criteria for public display as per the premises. It has a humidity-control log (premise 5), no pest-damage report (premise 6), a provenance certificate (premise 7), and curator approval (premise 8). Since it is storage-ready (from premises 0 and 1) and eligible for exhibition (from premise 2), it can be placed on public display.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "query_id": "T1_0022",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 34.068,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0030",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 18.715,
+      "error": "",
+      "started_at": "2026-06-15T20:15:56.949154+07:00",
+      "completed_at": "2026-06-15T20:15:56.949154+07:00",
+      "request_payload": {
+        "query_id": "T1_0030",
+        "type": "type1",
+        "query": "Does the Harbor microgrid have a high resilience score, according to the premises?",
+        "premises": [
+          "If a solar array is online and the battery bank is charged, then the microgrid can island from the main grid.",
+          "If the microgrid can island and the load forecast is stable, then night service can be maintained.",
+          "If night service can be maintained and the diesel backup has been tested, then the microgrid has a high resilience score.",
+          "If the microgrid has a high resilience score and community notification has been sent, then the emergency hub is ready.",
+          "The Harbor microgrid solar array is online.",
+          "The Harbor microgrid battery bank is charged.",
+          "The Harbor load forecast is stable.",
+          "The Harbor diesel backup has been tested."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "Yes",
+        "duration_seconds": 18.715,
+        "explanation": "The Harbor microgrid solar array is online (premise 4) and the Harbor microgrid battery bank is charged (premise 5). Therefore, the first condition for the microgrid to island from the main grid is met. The Harbor load forecast is stable (premise 6), so the second condition for maintaining night service is met. The Harbor diesel backup has been tested (premise 7), which fulfills the third condition for having a high resilience score. Hence, the Harbor microgrid has a high resilience score.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "query_id": "T1_0030",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 18.715,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0034",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 38.46,
+      "p1_score": 0,
+      "p2_score": 76.92,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 36.222,
+      "error": "",
+      "started_at": "2026-06-15T20:16:36.352144+07:00",
+      "completed_at": "2026-06-15T20:16:36.352144+07:00",
+      "request_payload": {
+        "query_id": "T1_0034",
+        "type": "type1",
+        "query": "Is a temporary no-take zone recommended for Azure Reef, according to the premises?",
+        "premises": [
+          "If a reef shows bleaching signs and has a temperature anomaly, then a stress alert is issued.",
+          "If a reef has a stress alert and coral cover is below 30 percent, then it becomes a restoration priority.",
+          "If a reef is a restoration priority and local fishing pressure is high, then a temporary no-take zone is recommended.",
+          "If a temporary no-take zone is recommended and community consultation is complete, then the conservation plan is approved.",
+          "Azure Reef shows bleaching signs.",
+          "Azure Reef has a temperature anomaly.",
+          "Azure Reef has coral cover below 30 percent.",
+          "Azure Reef has high local fishing pressure."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "Uncertain",
+        "duration_seconds": 36.222,
+        "explanation": "YNU semantic guard found no contradiction proof, so the unsupported No answer is normalized to Uncertain.",
+        "premises_used": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "query_id": "T1_0034",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 36.222,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 76.92,
+        "sample_score": 38.46,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0042",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 19.522,
+      "error": "",
+      "started_at": "2026-06-15T20:16:58.732917+07:00",
+      "completed_at": "2026-06-15T20:16:58.732917+07:00",
+      "request_payload": {
+        "query_id": "T1_0042",
+        "type": "type1",
+        "query": "Is Asha listed as an active contributor?",
+        "premises": [
+          "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+          "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+          "Every researcher who may join Study Alpha is listed as an active contributor.",
+          "Asha completed ethics training.",
+          "Asha has lab access.",
+          "Asha has supervisor approval.",
+          "Study Alpha has 12 enrolled participants.",
+          "No premise states whether Asha has budget approval."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "answer": "Yes",
+        "duration_seconds": 19.522,
+        "explanation": "Asha completed ethics training (3) and has lab access (4). If a researcher completed ethics training and has lab access, then that researcher can handle participant data (0). Asha can handle participant data. If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha (1). Asha has supervisor approval (5). Therefore, Asha may join Study Alpha. Every researcher who may join Study Alpha is listed as an active contributor (2). Hence, Asha is listed as an active contributor.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "query_id": "T1_0042",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 19.522,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0024",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 50.0,
+      "p1_score": 0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 32.287,
+      "error": "",
+      "started_at": "2026-06-15T20:17:34.400521+07:00",
+      "completed_at": "2026-06-15T20:17:34.400521+07:00",
+      "request_payload": {
+        "query_id": "T1_0024",
+        "type": "type1",
+        "query": "Do the premises prove that the Atlas case can be formally closed?",
+        "premises": [
+          "If a server is patched and its logs have been reviewed, then the incident is contained.",
+          "If an incident is contained and all affected passwords have been reset, then the affected account is secured.",
+          "If an affected account is secured and the forensic report has been submitted, then the case is audit-ready.",
+          "If a case is audit-ready and a manager signs off, then the case can be formally closed.",
+          "The Atlas server is patched.",
+          "The Atlas server logs have been reviewed.",
+          "All affected Atlas passwords have been reset.",
+          "The Atlas forensic report has been submitted."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "Yes",
+        "duration_seconds": 32.287,
+        "explanation": "The premises show that the Atlas server is patched (4), its logs have been reviewed (5), all affected passwords have been reset (6), and the forensic report has been submitted (7). According to the premises, if these conditions are met, the case is audit-ready (2) and can be formally closed (3).",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "query_id": "T1_0024",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 32.287,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 100.0,
+        "sample_score": 50.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0028",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 70.0,
+      "p1_score": 100.0,
+      "p2_score": 40.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 29.381,
+      "error": "",
+      "started_at": "2026-06-15T20:18:07.735587+07:00",
+      "completed_at": "2026-06-15T20:18:07.735587+07:00",
+      "request_payload": {
+        "query_id": "T1_0028",
+        "type": "type1",
+        "query": "Do the premises establish that Mira should receive the standard antiviral dose?",
+        "premises": [
+          "If a patient has a fever and low oxygen saturation, then the patient is placed in respiratory isolation.",
+          "If a patient is in respiratory isolation and has a positive rapid test, then the patient enters the antiviral protocol.",
+          "If a patient enters the antiviral protocol and has a completed renal screen, then the patient receives the standard antiviral dose.",
+          "If a patient has renal impairment, then the patient requires dose adjustment.",
+          "If a patient requires dose adjustment, then the patient should not receive the standard antiviral dose without review.",
+          "Mira has a fever.",
+          "Mira has low oxygen saturation.",
+          "Mira has a positive rapid test.",
+          "Mira has renal impairment."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ]
+      },
+      "model_response": {
+        "answer": "No",
+        "duration_seconds": 29.381,
+        "explanation": "Mira has a fever, low oxygen saturation, a positive rapid test, and renal impairment. According to the premises, if a patient requires dose adjustment (due to renal impairment), they should not receive the standard antiviral dose without review.",
+        "premises_used": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "query_id": "T1_0028",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 29.381,
+        "error": "",
+        "ok": false,
+        "p1_score": 100.0,
+        "p2_score": 40.0,
+        "sample_score": 70.0,
+        "status": "wrong_premises_used"
+      }
+    },
+    {
+      "query_id": "T1_0008",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 22.22,
+      "p1_score": 0,
+      "p2_score": 44.44,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 18.195,
+      "error": "",
+      "started_at": "2026-06-15T20:18:49.305897+07:00",
+      "completed_at": "2026-06-15T20:18:49.305897+07:00",
+      "request_payload": {
+        "query_id": "T1_0008",
+        "type": "type1",
+        "query": "Does having thermal sensors and an optical camera guarantee emergency response data in this case?",
+        "premises": [
+          "If a satellite has calibrated thermal sensors, then it can monitor surface temperature.",
+          "If a satellite can monitor surface temperature and has cloud-penetrating radar, then it can support disaster mapping.",
+          "If a satellite supports disaster mapping, then it can provide emergency response data.",
+          "Satellite Vega has calibrated thermal sensors.",
+          "Satellite Vega does not have cloud-penetrating radar.",
+          "Satellite Vega has a high-resolution optical camera.",
+          "All satellites with high-resolution optical cameras can capture daytime images."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "model_response": {
+        "answer": "Uncertain",
+        "duration_seconds": 18.195,
+        "explanation": "The premise states that Satellite Vega has calibrated thermal sensors (3) and a high-resolution optical camera (5). However, it does not mention cloud-penetrating radar (4), which is necessary for disaster mapping (2). Without cloud-penetrating radar, we cannot guarantee that Satellite Vega can support disaster mapping (2), and thus cannot guarantee emergency response data (6).",
+        "premises_used": [
+          1,
+          2
+        ],
+        "query_id": "T1_0008",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 18.195,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 44.44,
+        "sample_score": 22.22,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0016",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 14.331,
+      "error": "",
+      "started_at": "2026-06-15T20:19:08.601478+07:00",
+      "completed_at": "2026-06-15T20:19:08.601478+07:00",
+      "request_payload": {
+        "query_id": "T1_0016",
+        "type": "type1",
+        "query": "Does Robot Kappa satisfy every requirement for preparing outbound orders?",
+        "premises": [
+          "If a warehouse robot has obstacle detection, then it can navigate aisles safely.",
+          "If a robot can navigate aisles safely and has barcode scanning, then it can pick inventory items.",
+          "If a robot can pick inventory items and has weight verification, then it can prepare outbound orders.",
+          "Robot Kappa has obstacle detection.",
+          "Robot Kappa has barcode scanning.",
+          "Robot Kappa lacks weight verification.",
+          "Robot Kappa has a long-life battery."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "answer": "No",
+        "duration_seconds": 14.331,
+        "explanation": "Robot Kappa has obstacle detection (premise 3) and barcode scanning (premise 4), which allows it to navigate aisles safely and scan items (from premise 0 and 1). However, it lacks weight verification (premise 5), which is necessary to prepare outbound orders (from premise 2).",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "query_id": "T1_0016",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 14.331,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0032",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 22.22,
+      "p1_score": 0,
+      "p2_score": 44.44,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 27.543,
+      "error": "",
+      "started_at": "2026-06-15T20:20:08.300381+07:00",
+      "completed_at": "2026-06-15T20:20:08.300381+07:00",
+      "request_payload": {
+        "query_id": "T1_0032",
+        "type": "type1",
+        "query": "Do the premises establish that the River Codex is safe for public release?",
+        "premises": [
+          "If a manuscript is scanned at 600 dpi and its metadata is complete, then it is preservation-ready.",
+          "If a manuscript is preservation-ready and its rights are cleared, then it is eligible for the public portal.",
+          "If a manuscript is eligible for the public portal and OCR has been verified, then it is searchable online.",
+          "If a manuscript contains personal data, then privacy review is required.",
+          "If privacy review is required and redaction is complete, then the manuscript is safe for public release.",
+          "The River Codex was scanned at 600 dpi.",
+          "The River Codex metadata is complete.",
+          "The River Codex rights are cleared.",
+          "The River Codex OCR has been verified.",
+          "The River Codex contains personal data."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          3,
+          4,
+          9
+        ]
+      },
+      "model_response": {
+        "answer": "Uncertain",
+        "duration_seconds": 27.543,
+        "explanation": "The premises provided do not explicitly state whether privacy review has been conducted or if redaction has been completed for the River Codex. Therefore, we cannot determine if the River Codex is safe for public release based on the given information.",
+        "premises_used": [
+          0,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "query_id": "T1_0032",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 27.543,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 44.44,
+        "sample_score": 22.22,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T1_0043",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 16.887,
+      "error": "",
+      "started_at": "2026-06-15T20:20:44.173346+07:00",
+      "completed_at": "2026-06-15T20:20:44.173346+07:00",
+      "request_payload": {
+        "query_id": "T1_0043",
+        "type": "type1",
+        "query": "Does Asha have budget approval?",
+        "premises": [
+          "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+          "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+          "Every researcher who may join Study Alpha is listed as an active contributor.",
+          "Asha completed ethics training.",
+          "Asha has lab access.",
+          "Asha has supervisor approval.",
+          "Study Alpha has 12 enrolled participants.",
+          "No premise states whether Asha has budget approval."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Uncertain",
+        "aliases": [
+          "U",
+          "uncertain"
+        ],
+        "unit": "",
+        "premises_used": [
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "Uncertain",
+        "duration_seconds": 16.887,
+        "explanation": "No premise states whether Asha has budget approval.",
+        "premises_used": [
+          7
+        ],
+        "query_id": "T1_0043",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 16.887,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T1_0048",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 50.0,
+      "p1_score": 0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 22.701,
+      "error": "",
+      "started_at": "2026-06-15T20:21:22.479191+07:00",
+      "completed_at": "2026-06-15T20:21:22.479191+07:00",
+      "request_payload": {
+        "query_id": "T1_0048",
+        "type": "type1",
+        "query": "Does Linh have pharmacy training?",
+        "premises": [
+          "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+          "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+          "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+          "Linh has first-aid certification.",
+          "Linh completed patient privacy training.",
+          "Linh has morning availability.",
+          "The morning triage shift needs 3 volunteers.",
+          "No premise states that Linh has pharmacy training."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Uncertain",
+        "aliases": [
+          "U",
+          "uncertain"
+        ],
+        "unit": "",
+        "premises_used": [
+          7
+        ]
+      },
+      "model_response": {
+        "answer": "No",
+        "duration_seconds": 22.701,
+        "explanation": "No premise states that Linh has pharmacy training.",
+        "premises_used": [
+          7
+        ],
+        "query_id": "T1_0048",
+        "reasoning": {
+          "steps": [],
+          "type": "fol"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 22.701,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": 100.0,
+        "sample_score": 50.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0001",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.158,
+      "error": "",
+      "started_at": "2026-06-15T20:21:31.338955+07:00",
+      "completed_at": "2026-06-15T20:21:31.338955+07:00",
+      "request_payload": {
+        "query_id": "T2_0001",
+        "type": "type2",
+        "query": "A capacitor has capacitance C = 47 μF and is connected to a potential difference U = 12 V. Calculate the energy stored in the capacitor.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "3.38 × 10^-3",
+        "aliases": [],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "0.003384",
+        "duration_seconds": 1.158,
+        "explanation": "Apply Capacitor Energy formula | Formula: W = 0.5*C*U^2 to find W_C = 0.003384 J.",
+        "premises_used": [],
+        "query_id": "T2_0001",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find W_C where C = 47 uF, U = 12 V, voltage = 12 V, capacitance = 47 uF.",
+            "Step 2: Convert C to 4.7e-05 F, capacitance to 4.7e-05 F.",
+            "Step 3: Apply Capacitor Energy formula | Formula: W = 0.5*C*U^2 to find W_C = 0.003384 J."
+          ],
+          "type": "cot"
+        },
+        "unit": "J"
+      },
+      "result": {
+        "duration_seconds": 1.158,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0002",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.96,
+      "error": "",
+      "started_at": "2026-06-15T20:21:35.799469+07:00",
+      "completed_at": "2026-06-15T20:21:35.799469+07:00",
+      "request_payload": {
+        "query_id": "T2_0002",
+        "type": "type2",
+        "query": "A capacitor stores a charge Q = 2.4 mC when connected to a voltage U = 16 V. Calculate the capacitance of the capacitor.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "150",
+        "aliases": [],
+        "unit": "uF",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "0.00015",
+        "duration_seconds": 0.96,
+        "explanation": "Apply Capacitor Charge formula | Formula: Q = C*U to find C = 0.00015 F.",
+        "premises_used": [],
+        "query_id": "T2_0002",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find C where Q = 2.4 mC, U = 16 V, voltage = 16 V.",
+            "Step 2: Convert Q to 0.0024 C.",
+            "Step 3: Apply Capacitor Charge formula | Formula: Q = C*U to find C = 0.00015 F."
+          ],
+          "type": "cot"
+        },
+        "unit": "F"
+      },
+      "result": {
+        "duration_seconds": 0.96,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0003",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 13.002,
+      "error": "",
+      "started_at": "2026-06-15T20:21:52.464833+07:00",
+      "completed_at": "2026-06-15T20:21:52.464833+07:00",
+      "request_payload": {
+        "query_id": "T2_0003",
+        "type": "type2",
+        "query": "Two point charges q1 = +3.0 μC and q2 = -5.0 μC are separated by a distance of 0.30 m in air. Calculate the magnitude of the electrostatic force between them. Use k = 9.0 × 10^9 N·m²/C².",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1.5",
+        "aliases": [],
+        "unit": "N",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1.5",
+        "duration_seconds": 13.002,
+        "explanation": "Apply Coulomb's Law formula | Formula: F = k*|q1*q2|/r^2 to find F = 1.5 N.",
+        "premises_used": [],
+        "query_id": "T2_0003",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find F where q1 = +3.0 uC, q2 = -5.0 uC, k = 9.0e9 Nxm2/C, distance = 0.30 m.",
+            "Step 2: Convert q1 to 3e-06 C, q2 to -5e-06 C.",
+            "Step 3: Apply Coulomb's Law formula | Formula: F = k*|q1*q2|/r^2 to find F = 1.5 N."
+          ],
+          "type": "cot"
+        },
+        "unit": "N"
+      },
+      "result": {
+        "duration_seconds": 13.002,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0004",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_unit",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 27.756,
+      "error": "",
+      "started_at": "2026-06-15T20:22:24.794069+07:00",
+      "completed_at": "2026-06-15T20:22:24.794069+07:00",
+      "request_payload": {
+        "query_id": "T2_0004",
+        "type": "type2",
+        "query": "Two charges +4.0 nC and -4.0 nC are fixed 20 cm apart in air. Calculate the magnitude of the electric field at the midpoint between the charges. Use k = 9.0 × 10^9 N·m²/C².",
+        "premises": []
+      },
+      "expected": {
+        "answer": "7.20 × 10^3",
+        "aliases": [],
+        "unit": "N/C",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "7200",
+        "duration_seconds": 27.756,
+        "explanation": "Use the geometry with distances expressed in meters: r = 0.20 / 2. Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 to compute the contribution from each charge. Apply Vector Superposition | Formula: E_net = sqrt(Ex^2 + Ey^2) or signed component addition, depending on the geometry.",
+        "premises_used": [],
+        "query_id": "T2_0004",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: q1 = 4.0e-9, q2 = -4.0e-9, r = 0.20 / 2.",
+            "Step 2: Use the geometry with distances expressed in meters: r = 0.20 / 2.",
+            "Step 3: Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 to compute the contribution from each charge.",
+            "Step 4: Apply Collinear Vector Addition | Formula: R = A + B because the two vector contributions point in the same direction.",
+            "Step 5: Apply Vector Superposition | Formula: E_net = sqrt(Ex^2 + Ey^2) or signed component addition, depending on the geometry.",
+            "Step 6: Therefore, the net electric field is 7200 V/m."
+          ],
+          "type": "cot"
+        },
+        "unit": "V/m"
+      },
+      "result": {
+        "duration_seconds": 27.756,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_unit"
+      }
+    },
+    {
+      "query_id": "T2_0005",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 23.971,
+      "error": "",
+      "started_at": "2026-06-15T20:23:08.267128+07:00",
+      "completed_at": "2026-06-15T20:23:08.267128+07:00",
+      "request_payload": {
+        "query_id": "T2_0005",
+        "type": "type2",
+        "query": "A point P is 10 cm from a charge q1 = +6.0 nC and 20 cm from a charge q2 = -2.0 nC. Calculate the electric potential at P. Use k = 9.0 × 10^9 N·m²/C².",
+        "premises": []
+      },
+      "expected": {
+        "answer": "450",
+        "aliases": [],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "450",
+        "duration_seconds": 23.971,
+        "explanation": "Use the geometry with distances expressed in meters: r1 = 0.10, r2 = 0.20.",
+        "premises_used": [],
+        "query_id": "T2_0005",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the voltage U where q1 = +6.0 nC, q2 = -2.0 nC, k = 9.0e9 Nxm2/C.",
+            "Step 2: Convert q1 to 6e-09 C, q2 to -2e-09 C.",
+            "Step 3: Use the geometry with distances expressed in meters: r1 = 0.10, r2 = 0.20.",
+            "Step 4: Evaluate the final expression for the required physical quantity.",
+            "Step 5: Therefore, the required result is 450 V."
+          ],
+          "type": "cot"
+        },
+        "unit": "V"
+      },
+      "result": {
+        "duration_seconds": 23.971,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0006",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 20.698,
+      "error": "",
+      "started_at": "2026-06-15T20:23:33.372518+07:00",
+      "completed_at": "2026-06-15T20:23:33.372518+07:00",
+      "request_payload": {
+        "query_id": "T2_0006",
+        "type": "type2",
+        "query": "Two capacitors C1 = 6.0 μF and C2 = 3.0 μF are connected in series across an 18 V battery. Calculate the charge stored on each capacitor.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "36",
+        "aliases": [],
+        "unit": "uC",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "0.000108",
+        "duration_seconds": 20.698,
+        "explanation": "Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 and set up the cancellation condition using vector directions. Solve for the signed charge to obtain 0.000108 C.",
+        "premises_used": [],
+        "query_id": "T2_0006",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the charge Q where C1 = 6.0 uF, C2 = 3.0 uF.",
+            "Step 2: Convert C1 to 6e-06 F, C2 to 3e-06 F.",
+            "Step 3: Evaluate the final expression for the required physical quantity.",
+            "Step 4: Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 and set up the cancellation condition using vector directions.",
+            "Step 5: Solve for the signed charge to obtain 0.000108 C."
+          ],
+          "type": "cot"
+        },
+        "unit": "C"
+      },
+      "result": {
+        "duration_seconds": 20.698,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0007",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 20.464,
+      "error": "",
+      "started_at": "2026-06-15T20:24:11.565905+07:00",
+      "completed_at": "2026-06-15T20:24:11.565905+07:00",
+      "request_payload": {
+        "query_id": "T2_0007",
+        "type": "type2",
+        "query": "A 24 Ω resistor is connected to a 12 V battery for 5 minutes. Calculate the electrical energy converted in the resistor.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1800",
+        "aliases": [],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1800",
+        "duration_seconds": 20.464,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0007",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: R = 24, V = 12, t = 5 * 60.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 1800 J."
+          ],
+          "type": "cot"
+        },
+        "unit": "J"
+      },
+      "result": {
+        "duration_seconds": 20.464,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0008",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 17.187,
+      "error": "",
+      "started_at": "2026-06-15T20:24:35.907209+07:00",
+      "completed_at": "2026-06-15T20:24:35.907209+07:00",
+      "request_payload": {
+        "query_id": "T2_0008",
+        "type": "type2",
+        "query": "Two resistors R1 = 12 Ω and R2 = 18 Ω are connected in series to a 15 V source. Calculate the current in the circuit.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "0.5",
+        "aliases": [],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "0.5",
+        "duration_seconds": 17.187,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0008",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the current I where R1 = 12 ohm, R2 = 18 ohm, U = 15 V.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 0.5 A."
+          ],
+          "type": "cot"
+        },
+        "unit": "A"
+      },
+      "result": {
+        "duration_seconds": 17.187,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0009",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 17.804,
+      "error": "",
+      "started_at": "2026-06-15T20:25:21.232732+07:00",
+      "completed_at": "2026-06-15T20:25:21.232732+07:00",
+      "request_payload": {
+        "query_id": "T2_0009",
+        "type": "type2",
+        "query": "Two resistors R1 = 6 Ω and R2 = 3 Ω are connected in parallel across a 12 V source. Calculate the total current drawn from the source.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "6",
+        "aliases": [],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "6",
+        "duration_seconds": 17.804,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0009",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the current I where R1 = 6 ohm, R2 = 3 ohm, U = 12 V.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 6 A."
+          ],
+          "type": "cot"
+        },
+        "unit": "A"
+      },
+      "result": {
+        "duration_seconds": 17.804,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0010",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.173,
+      "error": "",
+      "started_at": "2026-06-15T20:25:26.289422+07:00",
+      "completed_at": "2026-06-15T20:25:26.289422+07:00",
+      "request_payload": {
+        "query_id": "T2_0010",
+        "type": "type2",
+        "query": "An LC circuit has inductance L = 0.20 H and capacitance C = 50 μF. Calculate the resonant frequency of the circuit.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "50.3",
+        "aliases": [],
+        "unit": "Hz",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "50.3292",
+        "duration_seconds": 1.173,
+        "explanation": "Apply Resonant Frequency formula | Formula: f0 = 1/(2*pi*sqrt(L*C)) to find f = 50.3292 Hz.",
+        "premises_used": [],
+        "query_id": "T2_0010",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find f where L = 0.20 H, C = 50 uF, capacitance = 50 uF.",
+            "Step 2: Convert C to 5e-05 F, capacitance to 5e-05 F.",
+            "Step 3: Apply Resonant Frequency formula | Formula: f0 = 1/(2*pi*sqrt(L*C)) to find f = 50.3292 Hz."
+          ],
+          "type": "cot"
+        },
+        "unit": "Hz"
+      },
+      "result": {
+        "duration_seconds": 1.173,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0011",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 3.205,
+      "error": "",
+      "started_at": "2026-06-15T20:25:33.282247+07:00",
+      "completed_at": "2026-06-15T20:25:33.282247+07:00",
+      "request_payload": {
+        "query_id": "T2_0011",
+        "type": "type2",
+        "query": "An inductor with inductance L = 0.40 H is connected to an AC source of frequency f = 60 Hz. Calculate the inductive reactance.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "151",
+        "aliases": [],
+        "unit": "ohm",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "150.796",
+        "duration_seconds": 3.205,
+        "explanation": "Apply Angular Frequency to find omega = 376.991. Apply Inductive Reactance formula | Formula: X_L = 2*pi*f*L to find X_L = 150.796 ohm.",
+        "premises_used": [],
+        "query_id": "T2_0011",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find X_L where L = 0.40 H, f = 60 Hz, frequency = 60 Hz.",
+            "Step 2: Apply Angular Frequency to find omega = 376.991.",
+            "Step 3: Apply Inductive Reactance formula | Formula: X_L = 2*pi*f*L to find X_L = 150.796 ohm."
+          ],
+          "type": "cot"
+        },
+        "unit": "ohm"
+      },
+      "result": {
+        "duration_seconds": 3.205,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0012",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 29.738,
+      "error": "",
+      "started_at": "2026-06-15T20:26:07.032150+07:00",
+      "completed_at": "2026-06-15T20:26:07.032150+07:00",
+      "request_payload": {
+        "query_id": "T2_0012",
+        "type": "type2",
+        "query": "A car starts with an initial speed of 8 m/s and travels 66 m in 6 s with constant acceleration. Calculate the acceleration of the car.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1",
+        "aliases": [],
+        "unit": "m/s^2",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1.83333",
+        "duration_seconds": 29.738,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0012",
+        "reasoning": {
+          "steps": [
+            "Step 1: Evaluate the final expression for the required physical quantity.",
+            "Step 2: Therefore, the required result is 1.83333 m/s^2."
+          ],
+          "type": "cot"
+        },
+        "unit": "m/s^2"
+      },
+      "result": {
+        "duration_seconds": 29.738,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0013",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 15.173,
+      "error": "",
+      "started_at": "2026-06-15T20:26:31.116367+07:00",
+      "completed_at": "2026-06-15T20:26:31.116367+07:00",
+      "request_payload": {
+        "query_id": "T2_0013",
+        "type": "type2",
+        "query": "A car moving at 20 m/s brakes uniformly to rest with acceleration -4.0 m/s². Calculate the braking distance.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "50",
+        "aliases": [],
+        "unit": "m",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "50",
+        "duration_seconds": 15.173,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0013",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: v = 20.0, a = -4.0.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 50 m."
+          ],
+          "type": "cot"
+        },
+        "unit": "m"
+      },
+      "result": {
+        "duration_seconds": 15.173,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0014",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 9.833,
+      "error": "",
+      "started_at": "2026-06-15T20:26:44.968590+07:00",
+      "completed_at": "2026-06-15T20:26:44.968590+07:00",
+      "request_payload": {
+        "query_id": "T2_0014",
+        "type": "type2",
+        "query": "A person of mass 60 kg stands in an elevator accelerating upward at 1.5 m/s². Calculate the normal force exerted by the elevator floor on the person. Use g = 9.8 m/s².",
+        "premises": []
+      },
+      "expected": {
+        "answer": "678",
+        "aliases": [],
+        "unit": "N",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "90",
+        "duration_seconds": 9.833,
+        "explanation": "Apply Newton's Second Law to find F = 90 N.",
+        "premises_used": [],
+        "query_id": "T2_0014",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find F where g = 9.8 m/s2, mass = 60 kg.",
+            "Step 2: Apply Newton's Second Law to find F = 90 N."
+          ],
+          "type": "cot"
+        },
+        "unit": "N"
+      },
+      "result": {
+        "duration_seconds": 9.833,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0015",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 20.947,
+      "error": "",
+      "started_at": "2026-06-15T20:27:09.207101+07:00",
+      "completed_at": "2026-06-15T20:27:09.207101+07:00",
+      "request_payload": {
+        "query_id": "T2_0015",
+        "type": "type2",
+        "query": "A 2.0 kg object starts from rest. A constant net force of 10 N acts on it over a distance of 5.0 m. Calculate the final speed of the object.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "7.07",
+        "aliases": [],
+        "unit": "m/s",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "Not found",
+        "duration_seconds": 20.947,
+        "explanation": "The required quantity is obtained by converting the givens to SI units, applying the relevant physics formula, and evaluating the final expression.",
+        "premises_used": [],
+        "query_id": "T2_0015",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: m = 2.0, d = 5.0.",
+            "Step 2: Use the geometry with distances expressed in meters: d = 5.0.",
+            "Step 3: Combine the individual force magnitudes according to the geometry to obtain the resultant force.",
+            "Step 4: The attempted calculation could not be completed: No certified structured solver matched.",
+            "Step 5: The attempted calculation could not be completed: The target contract asks for force; output N.",
+            "Step 6: The attempted calculation could not be completed: Validator marked this as a non-retryable target/answer-kind error."
+          ],
+          "type": "cot"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 20.947,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0016",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 26.863,
+      "error": "",
+      "started_at": "2026-06-15T20:27:54.647554+07:00",
+      "completed_at": "2026-06-15T20:27:54.647554+07:00",
+      "request_payload": {
+        "query_id": "T2_0016",
+        "type": "type2",
+        "query": "A ball is thrown vertically upward with an initial speed of 19.6 m/s. Calculate the maximum height reached by the ball. Use g = 9.8 m/s².",
+        "premises": []
+      },
+      "expected": {
+        "answer": "19.6",
+        "aliases": [],
+        "unit": "m",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "h = 19.6",
+        "duration_seconds": 26.863,
+        "explanation": "h = 19.6 m The maximum height is calculated using h = \\frac{v^2}{2g} , where v is the initial velocity and g is the acceleration due to gravity.",
+        "premises_used": [],
+        "query_id": "T2_0016",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the requested quantity where g = 9.8 m/s2, speed = 19.6 m/s.",
+            "Step 2: h = 19.6 m The maximum height is calculated using h = \\frac{v^2}{2g} , where v is the initial velocity and g is the acceleration due to gravity."
+          ],
+          "type": "cot"
+        },
+        "unit": "m"
+      },
+      "result": {
+        "duration_seconds": 26.863,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0017",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 15.471,
+      "error": "",
+      "started_at": "2026-06-15T20:28:13.710243+07:00",
+      "completed_at": "2026-06-15T20:28:13.710243+07:00",
+      "request_payload": {
+        "query_id": "T2_0017",
+        "type": "type2",
+        "query": "How much heat is required to raise the temperature of 0.50 kg of water by 15 °C? Use c = 4200 J/(kg·°C).",
+        "premises": []
+      },
+      "expected": {
+        "answer": "3.15 × 10^4",
+        "aliases": [],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "Not found",
+        "duration_seconds": 15.471,
+        "explanation": "The required quantity is obtained by converting the givens to SI units, applying the relevant physics formula, and evaluating the final expression.",
+        "premises_used": [],
+        "query_id": "T2_0017",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: m = 0.50, c = 4200, delta_T = 15.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: The attempted calculation could not be completed: No certified structured solver matched.",
+            "Step 4: The attempted calculation could not be completed: The target contract asks for a charge; output the signed charge in C, uC, or nC.",
+            "Step 5: The attempted calculation could not be completed: Validator marked this as a non-retryable target/answer-kind error."
+          ],
+          "type": "cot"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 15.471,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0018",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 25.141,
+      "error": "",
+      "started_at": "2026-06-15T20:28:58.129988+07:00",
+      "completed_at": "2026-06-15T20:28:58.129988+07:00",
+      "request_payload": {
+        "query_id": "T2_0018",
+        "type": "type2",
+        "query": "Calculate the heat required to melt 0.20 kg of ice at 0 °C. Use the latent heat of fusion of ice L = 3.34 × 10^5 J/kg.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "6.68 × 10^4",
+        "aliases": [],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "Not found",
+        "duration_seconds": 25.141,
+        "explanation": "The required quantity is obtained by converting the givens to SI units, applying the relevant physics formula, and evaluating the final expression.",
+        "premises_used": [],
+        "query_id": "T2_0018",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: L = 3.34e5, m = 0.20.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: The attempted calculation could not be completed: No certified structured solver matched.",
+            "Step 4: The attempted calculation could not be completed: The target contract asks for a charge; output the signed charge in C, uC, or nC.",
+            "Step 5: The attempted calculation could not be completed: Validator marked this as a non-retryable target/answer-kind error."
+          ],
+          "type": "cot"
+        },
+        "unit": ""
+      },
+      "result": {
+        "duration_seconds": 25.141,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0019",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_unit",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 30.561,
+      "error": "",
+      "started_at": "2026-06-15T20:29:32.249946+07:00",
+      "completed_at": "2026-06-15T20:29:32.249946+07:00",
+      "request_payload": {
+        "query_id": "T2_0019",
+        "type": "type2",
+        "query": "A gas sample contains n = 0.50 mol at temperature T = 300 K in a volume V = 0.010 m³. Calculate the pressure of the gas. Use R = 8.314 J/(mol·K).",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1.25 × 10^5",
+        "aliases": [],
+        "unit": "Pa",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "124710 P",
+        "duration_seconds": 30.561,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0019",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the requested quantity where n = 0.50 mol, T = 300 K, V = 0.010 m, R = 8.314 J/.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 124710 Pa."
+          ],
+          "type": "cot"
+        },
+        "unit": "A"
+      },
+      "result": {
+        "duration_seconds": 30.561,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_unit"
+      }
+    },
+    {
+      "query_id": "T2_0020",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 22.889,
+      "error": "",
+      "started_at": "2026-06-15T20:30:01.410939+07:00",
+      "completed_at": "2026-06-15T20:30:01.410939+07:00",
+      "request_payload": {
+        "query_id": "T2_0020",
+        "type": "type2",
+        "query": "An object is placed 30 cm in front of a converging lens with focal length 20 cm. Calculate the image distance.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "60",
+        "aliases": [],
+        "unit": "cm",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "0.6",
+        "duration_seconds": 22.889,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0020",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify the given SI values from the calculation: focal_length = 20e-2, object_distance = 30e-2.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 0.6 m."
+          ],
+          "type": "cot"
+        },
+        "unit": "m"
+      },
+      "result": {
+        "duration_seconds": 22.889,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0028",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.086,
+      "error": "",
+      "started_at": "2026-06-15T20:30:06.132127+07:00",
+      "completed_at": "2026-06-15T20:30:06.132127+07:00",
+      "request_payload": {
+        "query_id": "T2_0028",
+        "type": "type2",
+        "query": "A lamp carries current I = 0.25 A under voltage U = 12 V. Calculate its power.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "3",
+        "aliases": [],
+        "unit": "W",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "3",
+        "duration_seconds": 1.086,
+        "explanation": "Apply Electric Power formula | Formula: P = U*I to find P = 3 W.",
+        "premises_used": [],
+        "query_id": "T2_0028",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find P where I = 0.25 A, U = 12 V, voltage = 12 V, current = 0.25 A.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I to find P = 3 W."
+          ],
+          "type": "cot"
+        },
+        "unit": "W"
+      },
+      "result": {
+        "duration_seconds": 1.086,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0029",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 14.747,
+      "error": "",
+      "started_at": "2026-06-15T20:30:25.265932+07:00",
+      "completed_at": "2026-06-15T20:30:25.265932+07:00",
+      "request_payload": {
+        "query_id": "T2_0029",
+        "type": "type2",
+        "query": "A charge q = 3 uC moves through a potential difference U = 5 V. Calculate the work done.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "15",
+        "aliases": [],
+        "unit": "uJ",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1.5e-05",
+        "duration_seconds": 14.747,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0029",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the energy W where q = 3 uC, U = 5 V, voltage = 5 V.",
+            "Step 2: Convert q to 3e-06 C.",
+            "Step 3: Evaluate the final expression for the required physical quantity.",
+            "Step 4: Therefore, the required result is 1.5e-05 J."
+          ],
+          "type": "cot"
+        },
+        "unit": "J"
+      },
+      "result": {
+        "duration_seconds": 14.747,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0039",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 20.21,
+      "error": "",
+      "started_at": "2026-06-15T20:31:05.888873+07:00",
+      "completed_at": "2026-06-15T20:31:05.888873+07:00",
+      "request_payload": {
+        "query_id": "T2_0039",
+        "type": "type2",
+        "query": "A conductor has length l = 2 m, cross-sectional area S = 1 mm^2, and resistivity rho = 0.5 ohm*mm^2/m. Calculate its resistance.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1",
+        "aliases": [],
+        "unit": "ohm",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1e+12",
+        "duration_seconds": 20.21,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0039",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the requested quantity where l = 2 m, S = 1 mm^2, rho = 0.5 ohm.",
+            "Step 2: Convert S to 1e-06 m^2.",
+            "Step 3: Evaluate the final expression for the required physical quantity.",
+            "Step 4: Therefore, the required result is 1e+12 ohms."
+          ],
+          "type": "cot"
+        },
+        "unit": "ohm"
+      },
+      "result": {
+        "duration_seconds": 20.21,
+        "error": "",
+        "ok": false,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "sample_score": 0.0,
+        "status": "wrong_answer"
+      }
+    },
+    {
+      "query_id": "T2_0049",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 16.194,
+      "error": "",
+      "started_at": "2026-06-15T20:31:26.958900+07:00",
+      "completed_at": "2026-06-15T20:31:26.958900+07:00",
+      "request_payload": {
+        "query_id": "T2_0049",
+        "type": "type2",
+        "query": "A transformer has primary turns N1 = 200, secondary turns N2 = 800, and primary voltage U1 = 12 V. Calculate the secondary voltage.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "48",
+        "aliases": [],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "48",
+        "duration_seconds": 16.194,
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "query_id": "T2_0049",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the voltage U where N1 = 200, N2 = 800, U1 = 12 V.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 48 V."
+          ],
+          "type": "cot"
+        },
+        "unit": "V"
+      },
+      "result": {
+        "duration_seconds": 16.194,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    },
+    {
+      "query_id": "T2_0050",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.199,
+      "error": "",
+      "started_at": "2026-06-15T20:31:47.851771+07:00",
+      "completed_at": "2026-06-15T20:31:47.851771+07:00",
+      "request_payload": {
+        "query_id": "T2_0050",
+        "type": "type2",
+        "query": "A resistor dissipates P = 9 W when the current is I = 3 A. Calculate its resistance.",
+        "premises": []
+      },
+      "expected": {
+        "answer": "1",
+        "aliases": [],
+        "unit": "ohm",
+        "premises_used": []
+      },
+      "model_response": {
+        "answer": "1",
+        "duration_seconds": 1.199,
+        "explanation": "Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find R = 1 ohm.",
+        "premises_used": [],
+        "query_id": "T2_0050",
+        "reasoning": {
+          "steps": [
+            "Step 1: Identify given parameters with goal to find R where P = 9 W, I = 3 A, current = 3 A.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find R = 1 ohm."
+          ],
+          "type": "cot"
+        },
+        "unit": "ohm"
+      },
+      "result": {
+        "duration_seconds": 1.199,
+        "error": "",
+        "ok": true,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "sample_score": 100.0,
+        "status": "correct"
+      }
+    }
+  ]
+}

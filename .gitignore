@@ -1,0 +1,24 @@
+# Local datasets and generated data (do not publish)
+data/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebook/editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

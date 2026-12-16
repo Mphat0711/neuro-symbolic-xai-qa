@@ -1,0 +1,3485 @@
+{
+  "success": true,
+  "available": true,
+  "eval_round": "round2",
+  "sample_version": "eval-round2-type1-type2-v3",
+  "generated_at": "2026-07-28T19:58:34.334658+07:00",
+  "summary": {
+    "submission_id": 34,
+    "user_id": 16,
+    "team": "UIT-DSDeTem",
+    "username": "ds107forlife",
+    "api_url": "https://nguyenxuanphuc010205--ds-detem-exact2026-serve.modal.run/predict",
+    "filename": "UIT-DSDeTem.zip",
+    "slot_key": "2026-06-22_19-20",
+    "slot_date": "2026-06-22",
+    "slot_label": "19:00-20:00 VNT",
+    "status": "done",
+    "completed": 50,
+    "total": 50,
+    "next_query_id": "",
+    "score": 42.62,
+    "total_points": 42.62,
+    "sample_score_avg": 86.78,
+    "p1_score": 84.0,
+    "p2_score": 86.59,
+    "type1_points": 19.39,
+    "type1_question_count": 25,
+    "type2_points": 24.0,
+    "type2_question_count": 25,
+    "base_points": 43.39,
+    "time_bonus_points": 3.97,
+    "time_bonus_rate": 0.1,
+    "time_bonus_seconds": 60.0,
+    "data_correct_points": 0.0,
+    "data_correct_rate": 0.1,
+    "data_correct_status": "pending",
+    "raw_total_points": 47.36,
+    "penalty_rate": 0.1,
+    "penalty_points": 4.74,
+    "penalty_reason": "10% Round 2 total-score penalty for submissions from 2026-06-22 17:00 VNT to 2026-06-22 18:30 VNT",
+    "late_penalty_applies": true,
+    "scoring_note": "Type 1: 50% P1 + 50% P2. Type 2: 100% P1. Time and data correctness are 10% bonus components added on top of the base score.",
+    "errors": [
+      {
+        "query_id": "T1_0001",
+        "status": "api_timeout",
+        "error": "HTTPSConnectionPool(host='nguyenxuanphuc010205--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)"
+      },
+      {
+        "query_id": "T1_0004",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0005",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0009",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0010",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0012",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0040",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0050",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0051",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0052",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0053",
+        "status": "wrong_answer",
+        "error": ""
+      },
+      {
+        "query_id": "T1_0054",
+        "status": "wrong_premises_used",
+        "error": ""
+      },
+      {
+        "query_id": "T2_0048",
+        "status": "wrong_answer",
+        "error": ""
+      }
+    ],
+    "recent_logs": [
+      {
+        "query_id": "T2_0046",
+        "type": "type2",
+        "category": "physics",
+        "status": "correct",
+        "ok": true,
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 3.454,
+        "error": "",
+        "started_at": "2026-06-22T19:14:45.831591+07:00",
+        "completed_at": "2026-06-22T19:14:45.831591+07:00"
+      },
+      {
+        "query_id": "T2_0047",
+        "type": "type2",
+        "category": "physics",
+        "status": "correct",
+        "ok": true,
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 11.694,
+        "error": "",
+        "started_at": "2026-06-22T19:15:00.805048+07:00",
+        "completed_at": "2026-06-22T19:15:00.805048+07:00"
+      },
+      {
+        "query_id": "T2_0048",
+        "type": "type2",
+        "category": "physics",
+        "status": "wrong_answer",
+        "ok": false,
+        "sample_score": 0,
+        "p1_score": 0,
+        "p2_score": null,
+        "p3_score": null,
+        "p3_judge_id": null,
+        "p3_updated_at": "",
+        "duration_seconds": 5.252,
+        "error": "",
+        "started_at": "2026-06-22T19:15:09.719312+07:00",
+        "completed_at": "2026-06-22T19:15:09.719312+07:00"
+      }
+    ],
+    "last_log": {
+      "query_id": "T2_0048",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 5.252,
+      "error": "",
+      "started_at": "2026-06-22T19:15:09.719312+07:00",
+      "completed_at": "2026-06-22T19:15:09.719312+07:00"
+    },
+    "updated_at": "2026-06-22T19:15:09.719312+07:00"
+  },
+  "logs": [
+    {
+      "query_id": "T1_0001",
+      "type": "type1",
+      "category": "mcq",
+      "status": "api_timeout",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 60.924,
+      "error": "HTTPSConnectionPool(host='nguyenxuanphuc010205--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+      "started_at": "2026-06-22T19:03:34.283881+07:00",
+      "completed_at": "2026-06-22T19:03:34.283881+07:00",
+      "request_payload": {
+        "query_id": "T1_0001",
+        "type": "type1",
+        "query": "Based on the premises, which conclusion is logically supported?\nA. Route Blue-17 qualifies for priority transit funding\nB. Route Blue-17 receives emergency mobility status\nC. Route Blue-17 must operate during severe weather\nD. Route Blue-17 serves at least three hospitals",
+        "premises": [
+          "If a city bus route has real-time tracking and wheelchair-accessible vehicles, then it qualifies for priority transit funding.",
+          "If a route qualifies for priority transit funding and serves at least three hospitals, then it receives emergency mobility status.",
+          "If a route receives emergency mobility status, then it must operate during severe weather.",
+          "Route Blue-17 has real-time tracking.",
+          "Route Blue-17 uses wheelchair-accessible vehicles.",
+          "Route Blue-17 serves two hospitals.",
+          "Route Blue-17 connects to the central train station."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. Route Blue-17 qualifies for priority transit funding",
+          "Route Blue-17 qualifies for priority transit funding"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "status": "timeout",
+        "answer": null,
+        "unit": null,
+        "premises_used": [],
+        "error": "HTTPSConnectionPool(host='nguyenxuanphuc010205--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)",
+        "duration_seconds": 60.924
+      },
+      "result": {
+        "ok": false,
+        "status": "api_timeout",
+        "sample_score": 0.0,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "duration_seconds": 60.924,
+        "error": "HTTPSConnectionPool(host='nguyenxuanphuc010205--ds-detem-exact2026-serve.modal.run', port=443): Read timed out. (read timeout=60.0)"
+      }
+    },
+    {
+      "query_id": "T1_0003",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 18.623,
+      "error": "",
+      "started_at": "2026-06-22T19:04:37.124757+07:00",
+      "completed_at": "2026-06-22T19:04:37.124757+07:00",
+      "request_payload": {
+        "query_id": "T1_0003",
+        "type": "type1",
+        "query": "Based on the premises, which statement is correct?\nA. Module Orion can be released to production\nB. Module Orion is eligible for automated deployment\nC. Module Orion cannot have rollback documentation\nD. Module Orion passed security scanning",
+        "premises": [
+          "If a software module has complete unit tests, then it is eligible for automated deployment.",
+          "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+          "If a module can be released to production, then it must have rollback documentation.",
+          "Module Orion has complete unit tests.",
+          "Module Orion has not passed security scanning.",
+          "Module Orion has rollback documentation.",
+          "Module Orion is written in Rust."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "B",
+        "aliases": [
+          "B",
+          "Option B",
+          "B. Module Orion is eligible for automated deployment",
+          "Module Orion is eligible for automated deployment"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0003",
+        "answer": "B",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option B because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          3
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 18.623
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 18.623,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0004",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 42.86,
+      "p1_score": 0,
+      "p2_score": 85.71,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.881,
+      "error": "",
+      "started_at": "2026-06-22T19:04:41.157469+07:00",
+      "completed_at": "2026-06-22T19:04:41.157469+07:00",
+      "request_payload": {
+        "query_id": "T1_0004",
+        "type": "type1",
+        "query": "Does rollback documentation alone prove that Module Orion can be released to production?",
+        "premises": [
+          "If a software module has complete unit tests, then it is eligible for automated deployment.",
+          "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+          "If a module can be released to production, then it must have rollback documentation.",
+          "Module Orion has complete unit tests.",
+          "Module Orion has not passed security scanning.",
+          "Module Orion has rollback documentation.",
+          "Module Orion is written in Rust."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "No",
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0004",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph. Evidence indices refined by proof_chain_expansion_evidence: [1, 2, 3, 4, 5, 6].",
+        "premises_used": [
+          1,
+          2,
+          5
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.881
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 42.86,
+        "p1_score": 0.0,
+        "p2_score": 85.71,
+        "duration_seconds": 0.881,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0005",
+      "type": "type1",
+      "category": "mcq",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 92.86,
+      "p1_score": 100.0,
+      "p2_score": 85.71,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.848,
+      "error": "",
+      "started_at": "2026-06-22T19:04:46.488309+07:00",
+      "completed_at": "2026-06-22T19:04:46.488309+07:00",
+      "request_payload": {
+        "query_id": "T1_0005",
+        "type": "type1",
+        "query": "Which conclusion follows from the premises?\nA. Site Mira has written records\nB. Site Mira must immediately pause excavation\nC. Site Mira is eligible for cultural heritage review\nD. Site Mira cannot contain animal bones",
+        "premises": [
+          "If an archaeological site has stratified soil layers and preserved pottery, then it is eligible for cultural heritage review.",
+          "If a site is eligible for cultural heritage review and has written records, then it can be proposed for protected status.",
+          "If a site is proposed for protected status, then excavation must pause.",
+          "Site Mira has stratified soil layers.",
+          "Site Mira has preserved pottery.",
+          "No written records have been found for Site Mira.",
+          "Site Mira contains animal bones."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "C",
+        "aliases": [
+          "C",
+          "Option C",
+          "C. Site Mira is eligible for cultural heritage review",
+          "Site Mira is eligible for cultural heritage review"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0005",
+        "answer": "C",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option C because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 1.848
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_premises_used",
+        "sample_score": 92.86,
+        "p1_score": 100.0,
+        "p2_score": 85.71,
+        "duration_seconds": 1.848,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0006",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.876,
+      "error": "",
+      "started_at": "2026-06-22T19:04:50.342228+07:00",
+      "completed_at": "2026-06-22T19:04:50.342228+07:00",
+      "request_payload": {
+        "query_id": "T1_0006",
+        "type": "type1",
+        "query": "Is Site Mira eligible for cultural heritage review, according to the premises?",
+        "premises": [
+          "If an archaeological site has stratified soil layers and preserved pottery, then it is eligible for cultural heritage review.",
+          "If a site is eligible for cultural heritage review and has written records, then it can be proposed for protected status.",
+          "If a site is proposed for protected status, then excavation must pause.",
+          "Site Mira has stratified soil layers.",
+          "Site Mira has preserved pottery.",
+          "No written records have been found for Site Mira.",
+          "Site Mira contains animal bones."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Yes",
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0006",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          0,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.876
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.876,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0009",
+      "type": "type1",
+      "category": "mcq",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 92.86,
+      "p1_score": 100.0,
+      "p2_score": 85.71,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.926,
+      "error": "",
+      "started_at": "2026-06-22T19:05:20.432868+07:00",
+      "completed_at": "2026-06-22T19:05:20.432868+07:00",
+      "request_payload": {
+        "query_id": "T1_0009",
+        "type": "type1",
+        "query": "Which conclusion is logically supported?\nA. Restaurant Lotus qualifies for the green dining label\nB. Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory\nC. Restaurant Lotus appears in the sustainable food guide\nD. Restaurant Lotus uses compostable packaging",
+        "premises": [
+          "If a restaurant sources ingredients locally, then it reduces transport emissions.",
+          "If a restaurant reduces transport emissions and uses compostable packaging, then it qualifies for the green dining label.",
+          "If a restaurant qualifies for the green dining label, then it appears in the city's sustainable food guide.",
+          "Restaurant Lotus sources ingredients locally.",
+          "Restaurant Lotus uses plastic packaging.",
+          "Restaurant Lotus offers a vegetarian menu.",
+          "Every restaurant offering a vegetarian menu can apply for the plant-forward directory."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "B",
+        "aliases": [
+          "B",
+          "Option B",
+          "B. Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory",
+          "Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0009",
+        "answer": "B",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option B because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          3,
+          6
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.926
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_premises_used",
+        "sample_score": 92.86,
+        "p1_score": 100.0,
+        "p2_score": 85.71,
+        "duration_seconds": 0.926,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0010",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 83.33,
+      "p1_score": 100.0,
+      "p2_score": 66.67,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.858,
+      "error": "",
+      "started_at": "2026-06-22T19:05:24.856836+07:00",
+      "completed_at": "2026-06-22T19:05:24.856836+07:00",
+      "request_payload": {
+        "query_id": "T1_0010",
+        "type": "type1",
+        "query": "Can Restaurant Lotus apply for the plant-forward directory, according to the premises?",
+        "premises": [
+          "If a restaurant sources ingredients locally, then it reduces transport emissions.",
+          "If a restaurant reduces transport emissions and uses compostable packaging, then it qualifies for the green dining label.",
+          "If a restaurant qualifies for the green dining label, then it appears in the city's sustainable food guide.",
+          "Restaurant Lotus sources ingredients locally.",
+          "Restaurant Lotus uses plastic packaging.",
+          "Restaurant Lotus offers a vegetarian menu.",
+          "Every restaurant offering a vegetarian menu can apply for the plant-forward directory."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Yes",
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          5,
+          6
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0010",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          6
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.858
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_premises_used",
+        "sample_score": 83.33,
+        "p1_score": 100.0,
+        "p2_score": 66.67,
+        "duration_seconds": 0.858,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0011",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 4.678,
+      "error": "",
+      "started_at": "2026-06-22T19:05:32.675331+07:00",
+      "completed_at": "2026-06-22T19:05:32.675331+07:00",
+      "request_payload": {
+        "query_id": "T1_0011",
+        "type": "type1",
+        "query": "Based on the premises, which statement is logically valid?\nA. Elena is cleared for outpatient surgery\nB. Elena can be discharged the same day\nC. Elena has an escort available\nD. Elena cannot receive reminder calls",
+        "premises": [
+          "If a patient completes pre-surgery screening and has normal blood pressure, then they are cleared for outpatient surgery.",
+          "If a patient is cleared for outpatient surgery and has an escort available, then they can be discharged the same day.",
+          "If a patient can be discharged the same day, then they receive home-care instructions.",
+          "Patient Elena completed pre-surgery screening.",
+          "Patient Elena has normal blood pressure.",
+          "Patient Elena does not have an escort available.",
+          "Patient Elena received a reminder call."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. Elena is cleared for outpatient surgery",
+          "Elena is cleared for outpatient surgery"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0011",
+        "answer": "A",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option A because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 4.678
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 4.678,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0012",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 50.0,
+      "p1_score": 0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.868,
+      "error": "",
+      "started_at": "2026-06-22T19:05:37.120488+07:00",
+      "completed_at": "2026-06-22T19:05:37.120488+07:00",
+      "request_payload": {
+        "query_id": "T1_0012",
+        "type": "type1",
+        "query": "Does Elena meet all stated requirements for same-day discharge?",
+        "premises": [
+          "If a patient completes pre-surgery screening and has normal blood pressure, then they are cleared for outpatient surgery.",
+          "If a patient is cleared for outpatient surgery and has an escort available, then they can be discharged the same day.",
+          "If a patient can be discharged the same day, then they receive home-care instructions.",
+          "Patient Elena completed pre-surgery screening.",
+          "Patient Elena has normal blood pressure.",
+          "Patient Elena does not have an escort available.",
+          "Patient Elena received a reminder call."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "No",
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0012",
+        "answer": "Uncertain",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_partial_uncertain_evidence. Deterministic proof arbiter found no text-level proof or contradiction, so the YNU answer is Uncertain.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.868
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 50.0,
+        "p1_score": 0.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.868,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0014",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.88,
+      "error": "",
+      "started_at": "2026-06-22T19:05:41.137393+07:00",
+      "completed_at": "2026-06-22T19:05:41.137393+07:00",
+      "request_payload": {
+        "query_id": "T1_0014",
+        "type": "type1",
+        "query": "Is Manuscript Nova eligible for open science recognition, according to the premises?",
+        "premises": [
+          "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+          "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+          "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+          "Manuscript Nova reports a preregistered hypothesis.",
+          "Manuscript Nova releases its analysis code.",
+          "Manuscript Nova does not include a graphical abstract.",
+          "Manuscripts without graphical abstracts can still be peer reviewed."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Yes",
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0014",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.88
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.88,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0017",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.86,
+      "error": "",
+      "started_at": "2026-06-22T19:05:45.145207+07:00",
+      "completed_at": "2026-06-22T19:05:45.145207+07:00",
+      "request_payload": {
+        "query_id": "T1_0017",
+        "type": "type1",
+        "query": "Which statement is supported by the premises?\nA. Garden Fern hosts public workshops\nB. Garden Fern qualifies for environmental education funding\nC. Garden Fern supports local biodiversity\nD. Garden Fern does not reduce municipal water use",
+        "premises": [
+          "If a community garden collects rainwater, then it reduces municipal water use.",
+          "If a garden reduces municipal water use and grows native plants, then it supports local biodiversity.",
+          "If a garden supports local biodiversity and hosts public workshops, then it qualifies for environmental education funding.",
+          "Garden Fern collects rainwater.",
+          "Garden Fern grows native plants.",
+          "Garden Fern does not host public workshops.",
+          "Garden Fern has compost bins."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "C",
+        "aliases": [
+          "C",
+          "Option C",
+          "C. Garden Fern supports local biodiversity",
+          "Garden Fern supports local biodiversity"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0017",
+        "answer": "C",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. MCQ entailment scorer selected option C by comparing proof support for all options.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.86
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.86,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0018",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.823,
+      "error": "",
+      "started_at": "2026-06-22T19:05:48.908222+07:00",
+      "completed_at": "2026-06-22T19:05:48.908222+07:00",
+      "request_payload": {
+        "query_id": "T1_0018",
+        "type": "type1",
+        "query": "Does Garden Fern support local biodiversity, according to the premises?",
+        "premises": [
+          "If a community garden collects rainwater, then it reduces municipal water use.",
+          "If a garden reduces municipal water use and grows native plants, then it supports local biodiversity.",
+          "If a garden supports local biodiversity and hosts public workshops, then it qualifies for environmental education funding.",
+          "Garden Fern collects rainwater.",
+          "Garden Fern grows native plants.",
+          "Garden Fern does not host public workshops.",
+          "Garden Fern has compost bins."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Yes",
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0018",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.823
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.823,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0029",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.851,
+      "error": "",
+      "started_at": "2026-06-22T19:06:17.474925+07:00",
+      "completed_at": "2026-06-22T19:06:17.474925+07:00",
+      "request_payload": {
+        "query_id": "T1_0029",
+        "type": "type1",
+        "query": "Based on the microgrid readiness rules, which conclusion is supported?\nA. The Harbor microgrid can maintain night service and has a high resilience score\nB. The Harbor emergency hub is ready\nC. The Harbor microgrid cannot island from the main grid\nD. The Harbor battery bank still needs charging",
+        "premises": [
+          "If a solar array is online and the battery bank is charged, then the microgrid can island from the main grid.",
+          "If the microgrid can island and the load forecast is stable, then night service can be maintained.",
+          "If night service can be maintained and the diesel backup has been tested, then the microgrid has a high resilience score.",
+          "If the microgrid has a high resilience score and community notification has been sent, then the emergency hub is ready.",
+          "The Harbor microgrid solar array is online.",
+          "The Harbor microgrid battery bank is charged.",
+          "The Harbor load forecast is stable.",
+          "The Harbor diesel backup has been tested."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "A",
+        "aliases": [
+          "A",
+          "Option A",
+          "A. The Harbor microgrid can maintain night service and has a high resilience score",
+          "The Harbor microgrid can maintain night service and has a high resilience score"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0029",
+        "answer": "A",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option A because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.851
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.851,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0036",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.917,
+      "error": "",
+      "started_at": "2026-06-22T19:06:22.898665+07:00",
+      "completed_at": "2026-06-22T19:06:22.898665+07:00",
+      "request_payload": {
+        "query_id": "T1_0036",
+        "type": "type1",
+        "query": "Do the premises establish that chemical treatment is allowed for Greenhouse Basil?",
+        "premises": [
+          "If soil moisture is low and a heatwave is active, then irrigation is needed.",
+          "If irrigation is needed and the reservoir has water, then irrigation is scheduled.",
+          "If irrigation is scheduled and sensor calibration is current, then autonomous watering is allowed.",
+          "If pest risk is high, then pesticide review is required.",
+          "If pesticide review is required and agronomist approval is given, then chemical treatment is allowed.",
+          "Greenhouse Basil has low soil moisture.",
+          "A heatwave is active for Greenhouse Basil.",
+          "The Greenhouse Basil reservoir has water.",
+          "The Greenhouse Basil sensor calibration is current.",
+          "Greenhouse Basil has high pest risk."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "No",
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          3,
+          4,
+          9
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0036",
+        "answer": "No",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_missing_condition_no. Deterministic proof arbiter found no text-level proof or contradiction, so the YNU answer is Uncertain.",
+        "premises_used": [
+          3,
+          4,
+          9
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.917
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.917,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0037",
+      "type": "type1",
+      "category": "mcq",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.921,
+      "error": "",
+      "started_at": "2026-06-22T19:06:27.474192+07:00",
+      "completed_at": "2026-06-22T19:06:27.474192+07:00",
+      "request_payload": {
+        "query_id": "T1_0037",
+        "type": "type1",
+        "query": "Based on the spacecraft habitat rules, which conclusion is correct?\nA. Oxygen reserves are below threshold\nB. Module Lyra is uninhabitable\nC. Immediate maintenance EVA is required\nD. Crew can remain for an extended shift, and external EVA is suspended",
+        "premises": [
+          "If a habitat module has a functional CO2 scrubber and oxygen reserves above threshold, then it is habitable.",
+          "If a habitat module is habitable and its radiation shield is deployed, then crew can remain for an extended shift.",
+          "If crew can remain for an extended shift and the docking port is sealed, then maintenance EVA can be postponed.",
+          "If a micrometeor alert is active, then external EVA is suspended.",
+          "Module Lyra has a functional CO2 scrubber.",
+          "Module Lyra has oxygen reserves above threshold.",
+          "Module Lyra has its radiation shield deployed.",
+          "Module Lyra docking port is sealed.",
+          "A micrometeor alert is active for Module Lyra."
+        ],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "answer": "D",
+        "aliases": [
+          "D",
+          "Option D",
+          "D. Crew can remain for an extended shift, and external EVA is suspended",
+          "Crew can remain for an extended shift, and external EVA is suspended"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0037",
+        "answer": "D",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved MCQ via generic_mcq_proof_evidence. NL proof fallback selected option D because its text is supported by the forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.921
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.921,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0038",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.877,
+      "error": "",
+      "started_at": "2026-06-22T19:06:31.672835+07:00",
+      "completed_at": "2026-06-22T19:06:31.672835+07:00",
+      "request_payload": {
+        "query_id": "T1_0038",
+        "type": "type1",
+        "query": "Can crew remain for an extended shift in Module Lyra, according to the premises?",
+        "premises": [
+          "If a habitat module has a functional CO2 scrubber and oxygen reserves above threshold, then it is habitable.",
+          "If a habitat module is habitable and its radiation shield is deployed, then crew can remain for an extended shift.",
+          "If crew can remain for an extended shift and the docking port is sealed, then maintenance EVA can be postponed.",
+          "If a micrometeor alert is active, then external EVA is suspended.",
+          "Module Lyra has a functional CO2 scrubber.",
+          "Module Lyra has oxygen reserves above threshold.",
+          "Module Lyra has its radiation shield deployed.",
+          "Module Lyra docking port is sealed.",
+          "A micrometeor alert is active for Module Lyra."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "Yes",
+        "aliases": [
+          "Yes",
+          "Y",
+          "yes"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0038",
+        "answer": "Yes",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_proof_yes. NL proof fallback derived `Yes` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.877
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 0.877,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0040",
+      "type": "type1",
+      "category": "yes_no_uncertain",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 92.86,
+      "p1_score": 100.0,
+      "p2_score": 85.71,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.873,
+      "error": "",
+      "started_at": "2026-06-22T19:06:36.965909+07:00",
+      "completed_at": "2026-06-22T19:06:36.965909+07:00",
+      "request_payload": {
+        "query_id": "T1_0040",
+        "type": "type1",
+        "query": "Is quarantine required for Batch Nova, according to the premises?",
+        "premises": [
+          "If a vaccine batch stayed between 2 and 8 degrees Celsius and its seal is intact, then the batch is viable.",
+          "If a vaccine batch is viable and its temperature log is complete, then clinic distribution is allowed.",
+          "If clinic distribution is allowed and the recipient clinic is certified, then the batch can be administered.",
+          "If a temperature excursion is recorded, then quarantine is required.",
+          "If no temperature excursion is recorded and the seal is intact, then quarantine is not required.",
+          "Batch Nova stayed between 2 and 8 degrees Celsius.",
+          "Batch Nova has an intact seal.",
+          "Batch Nova has a complete temperature log.",
+          "The recipient clinic for Batch Nova is certified.",
+          "No temperature excursion is recorded for Batch Nova."
+        ],
+        "options": [
+          "Yes",
+          "No",
+          "Uncertain"
+        ]
+      },
+      "expected": {
+        "answer": "No",
+        "aliases": [
+          "No",
+          "N",
+          "no"
+        ],
+        "unit": "",
+        "premises_used": [
+          4,
+          6,
+          9
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0040",
+        "answer": "No",
+        "unit": "",
+        "explanation": "Generic Task1 proof layer resolved the YNU case via generic_ynu_blocker_no. NL proof fallback derived `No` by matching the question statement against a forward-chained premise graph.",
+        "premises_used": [
+          3,
+          4,
+          6,
+          9
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 0.873
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_premises_used",
+        "sample_score": 92.86,
+        "p1_score": 100.0,
+        "p2_score": 85.71,
+        "duration_seconds": 0.873,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0044",
+      "type": "type1",
+      "category": "number",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 6.257,
+      "error": "",
+      "started_at": "2026-06-22T19:06:46.886908+07:00",
+      "completed_at": "2026-06-22T19:06:46.886908+07:00",
+      "request_payload": {
+        "query_id": "T1_0044",
+        "type": "type1",
+        "query": "How many enrolled participants does Study Alpha have?",
+        "premises": [
+          "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+          "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+          "Every researcher who may join Study Alpha is listed as an active contributor.",
+          "Asha completed ethics training.",
+          "Asha has lab access.",
+          "Asha has supervisor approval.",
+          "Study Alpha has 12 enrolled participants.",
+          "No premise states whether Asha has budget approval."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "12",
+        "aliases": [
+          "12"
+        ],
+        "unit": "",
+        "premises_used": [
+          6
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0044",
+        "answer": "12",
+        "unit": "",
+        "explanation": "The answer is directly stated by the numeric premise. The premise directly states 'Study Alpha has 12 enrolled participants.' which answers the question.",
+        "premises_used": [
+          6
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 6.257
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 6.257,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0045",
+      "type": "type1",
+      "category": "text",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 8.307,
+      "error": "",
+      "started_at": "2026-06-22T19:07:01.085954+07:00",
+      "completed_at": "2026-06-22T19:07:01.085954+07:00",
+      "request_payload": {
+        "query_id": "T1_0045",
+        "type": "type1",
+        "query": "Which researcher may join Study Alpha?",
+        "premises": [
+          "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+          "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+          "Every researcher who may join Study Alpha is listed as an active contributor.",
+          "Asha completed ethics training.",
+          "Asha has lab access.",
+          "Asha has supervisor approval.",
+          "Study Alpha has 12 enrolled participants.",
+          "No premise states whether Asha has budget approval."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "Asha",
+        "aliases": [
+          "Asha"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0045",
+        "answer": "Asha",
+        "unit": "",
+        "explanation": "The proof graph supports Asha as the entity satisfying the open question. Asha meets all the conditions to join Study Alpha: she completed ethics training (premise 3), has lab access (premise 4), can handle participant data (premise 0), and has supervisor approval (premise 5). Premise 1 states that if a researcher can handle participant data and has supervisor approval, they may join Study Alpha.",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 8.307
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 8.307,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0049",
+      "type": "type1",
+      "category": "number",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 5.689,
+      "error": "",
+      "started_at": "2026-06-22T19:08:24.722840+07:00",
+      "completed_at": "2026-06-22T19:08:24.722840+07:00",
+      "request_payload": {
+        "query_id": "T1_0049",
+        "type": "type1",
+        "query": "How many volunteers does the morning triage shift need?",
+        "premises": [
+          "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+          "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+          "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+          "Linh has first-aid certification.",
+          "Linh completed patient privacy training.",
+          "Linh has morning availability.",
+          "The morning triage shift needs 3 volunteers.",
+          "No premise states that Linh has pharmacy training."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "3",
+        "aliases": [
+          "3"
+        ],
+        "unit": "",
+        "premises_used": [
+          6
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0049",
+        "answer": "3",
+        "unit": "",
+        "explanation": "The answer is directly stated by the numeric premise. The premise directly states 'The morning triage shift needs 3 volunteers.' This is the exact answer to the question.",
+        "premises_used": [
+          6
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 5.689
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": 100.0,
+        "duration_seconds": 5.689,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0050",
+      "type": "type1",
+      "category": "text",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 16.67,
+      "p1_score": 0,
+      "p2_score": 33.33,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 17.232,
+      "error": "",
+      "started_at": "2026-06-22T19:08:45.007804+07:00",
+      "completed_at": "2026-06-22T19:08:45.007804+07:00",
+      "request_payload": {
+        "query_id": "T1_0050",
+        "type": "type1",
+        "query": "Which volunteer is assigned to the morning triage shift?",
+        "premises": [
+          "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+          "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+          "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+          "Linh has first-aid certification.",
+          "Linh completed patient privacy training.",
+          "Linh has morning availability.",
+          "The morning triage shift needs 3 volunteers.",
+          "No premise states that Linh has pharmacy training."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "Linh",
+        "aliases": [
+          "Linh"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0050",
+        "answer": "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+        "unit": "",
+        "explanation": "The answer is grounded in the most relevant descriptive premise.",
+        "premises_used": [
+          1
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 17.232
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 16.67,
+        "p1_score": 0.0,
+        "p2_score": 33.33,
+        "duration_seconds": 17.232,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0051",
+      "type": "type1",
+      "category": "number",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 50.0,
+      "p1_score": 0,
+      "p2_score": 100.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 5.57,
+      "error": "",
+      "started_at": "2026-06-22T19:08:53.797163+07:00",
+      "completed_at": "2026-06-22T19:08:53.797163+07:00",
+      "request_payload": {
+        "query_id": "T1_0051",
+        "type": "type1",
+        "query": "How many hospitals does Route Blue-17 serve?",
+        "premises": [
+          "If a city bus route has real-time tracking and wheelchair-accessible vehicles, then it qualifies for priority transit funding.",
+          "If a route qualifies for priority transit funding and serves at least three hospitals, then it receives emergency mobility status.",
+          "If a route receives emergency mobility status, then it must operate during severe weather.",
+          "Route Blue-17 has real-time tracking.",
+          "Route Blue-17 uses wheelchair-accessible vehicles.",
+          "Route Blue-17 serves two hospitals.",
+          "Route Blue-17 connects to the central train station."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "2",
+        "aliases": [
+          "2",
+          "two",
+          "Two"
+        ],
+        "unit": "",
+        "premises_used": [
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0051",
+        "answer": "17",
+        "unit": "",
+        "explanation": "The answer is directly stated by the numeric premise. The premise directly states that 'Route Blue-17 serves two hospitals.' This is the exact answer to the question.",
+        "premises_used": [
+          5
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 5.57
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 50.0,
+        "p1_score": 0.0,
+        "p2_score": 100.0,
+        "duration_seconds": 5.57,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0052",
+      "type": "type1",
+      "category": "text",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 33.33,
+      "p1_score": 0,
+      "p2_score": 66.67,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 13.124,
+      "error": "",
+      "started_at": "2026-06-22T19:09:40.258989+07:00",
+      "completed_at": "2026-06-22T19:09:40.258989+07:00",
+      "request_payload": {
+        "query_id": "T1_0052",
+        "type": "type1",
+        "query": "Which software module is eligible for automated deployment?",
+        "premises": [
+          "If a software module has complete unit tests, then it is eligible for automated deployment.",
+          "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+          "If a module can be released to production, then it must have rollback documentation.",
+          "Module Orion has complete unit tests.",
+          "Module Orion has not passed security scanning.",
+          "Module Orion has rollback documentation.",
+          "Module Orion is written in Rust."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "Module Orion",
+        "aliases": [
+          "Module Orion",
+          "Orion",
+          "module Orion"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          3
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0052",
+        "answer": "If a software module has complete unit tests, then it is eligible for automated deployment.",
+        "unit": "",
+        "explanation": "The answer is grounded in the most relevant descriptive premise.",
+        "premises_used": [
+          0
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 13.124
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 33.33,
+        "p1_score": 0.0,
+        "p2_score": 66.67,
+        "duration_seconds": 13.124,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0053",
+      "type": "type1",
+      "category": "text",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 14.29,
+      "p1_score": 0,
+      "p2_score": 28.57,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 15.202,
+      "error": "",
+      "started_at": "2026-06-22T19:09:58.723837+07:00",
+      "completed_at": "2026-06-22T19:09:58.723837+07:00",
+      "request_payload": {
+        "query_id": "T1_0053",
+        "type": "type1",
+        "query": "Which volunteer receives a blue access badge?",
+        "premises": [
+          "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+          "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+          "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+          "Linh has first-aid certification.",
+          "Linh completed patient privacy training.",
+          "Linh has morning availability.",
+          "The morning triage shift needs 3 volunteers.",
+          "No premise states that Linh has pharmacy training."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "Linh",
+        "aliases": [
+          "Linh",
+          "Volunteer Linh",
+          "volunteer Linh"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0053",
+        "answer": "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+        "unit": "",
+        "explanation": "The answer is grounded in the most relevant descriptive premise.",
+        "premises_used": [
+          2
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 15.202
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 14.29,
+        "p1_score": 0.0,
+        "p2_score": 28.57,
+        "duration_seconds": 15.202,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T1_0054",
+      "type": "type1",
+      "category": "text",
+      "status": "wrong_premises_used",
+      "ok": false,
+      "sample_score": 70.0,
+      "p1_score": 100.0,
+      "p2_score": 40.0,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 8.312,
+      "error": "",
+      "started_at": "2026-06-22T19:10:34.265546+07:00",
+      "completed_at": "2026-06-22T19:10:34.265546+07:00",
+      "request_payload": {
+        "query_id": "T1_0054",
+        "type": "type1",
+        "query": "Which manuscript passes the reproducibility checklist?",
+        "premises": [
+          "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+          "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+          "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+          "Manuscript Nova reports a preregistered hypothesis.",
+          "Manuscript Nova releases its analysis code.",
+          "Manuscript Nova does not include a graphical abstract.",
+          "Manuscripts without graphical abstracts can still be peer reviewed."
+        ],
+        "options": []
+      },
+      "expected": {
+        "answer": "Manuscript Nova",
+        "aliases": [
+          "Manuscript Nova",
+          "Nova"
+        ],
+        "unit": "",
+        "premises_used": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "model_response": {
+        "query_id": "T1_0054",
+        "answer": "Manuscript Nova",
+        "unit": "",
+        "explanation": "Manuscript Nova reports a preregistered hypothesis (premise 3) and releases its analysis code (premise 4). According to premise 1, if a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist. Since Manuscript Nova meets both conditions, it passes the reproducibility checklist.",
+        "premises_used": [
+          3
+        ],
+        "reasoning": {
+          "type": "fol",
+          "steps": []
+        },
+        "duration_seconds": 8.312
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_premises_used",
+        "sample_score": 70.0,
+        "p1_score": 100.0,
+        "p2_score": 40.0,
+        "duration_seconds": 8.312,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0021",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 1.079,
+      "error": "",
+      "started_at": "2026-06-22T19:10:38.442287+07:00",
+      "completed_at": "2026-06-22T19:10:38.442287+07:00",
+      "request_payload": {
+        "query_id": "T2_0021",
+        "type": "type2",
+        "query": "A resistor R = 6 ohm is connected to a voltage U = 12 V. Calculate the current through the resistor.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "2",
+        "aliases": [
+          "2"
+        ],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0021",
+        "answer": "2",
+        "unit": "A",
+        "explanation": "Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 24 W. Apply Electric Power formula | Formula: P = U*I to find I = 2 A.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find I where R = 6 ohm, U = 12 V, voltage = 12 V.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 24 W.",
+            "Step 3: Apply Electric Power formula | Formula: P = U*I to find I = 2 A."
+          ]
+        },
+        "duration_seconds": 1.079
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 1.079,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0022",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.901,
+      "error": "",
+      "started_at": "2026-06-22T19:10:42.718218+07:00",
+      "completed_at": "2026-06-22T19:10:42.718218+07:00",
+      "request_payload": {
+        "query_id": "T2_0022",
+        "type": "type2",
+        "query": "Two resistors R1 = 4 ohm and R2 = 6 ohm are connected in series. Calculate the equivalent resistance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "10",
+        "aliases": [
+          "10"
+        ],
+        "unit": "ohm",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0022",
+        "answer": "10",
+        "unit": "ohm",
+        "explanation": "Apply Two Series Resistors Equivalent Resistance to find R_eq = 10 ohm.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find R_eq where R1 = 4 ohm, R2 = 6 ohm.",
+            "Step 2: Apply Two Series Resistors Equivalent Resistance to find R_eq = 10 ohm."
+          ]
+        },
+        "duration_seconds": 0.901
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.901,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0023",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.895,
+      "error": "",
+      "started_at": "2026-06-22T19:10:48.304763+07:00",
+      "completed_at": "2026-06-22T19:10:48.304763+07:00",
+      "request_payload": {
+        "query_id": "T2_0023",
+        "type": "type2",
+        "query": "Two resistors R1 = 6 ohm and R2 = 3 ohm are connected in parallel. Calculate the equivalent resistance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "2",
+        "aliases": [
+          "2"
+        ],
+        "unit": "ohm",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0023",
+        "answer": "2",
+        "unit": "ohm",
+        "explanation": "Apply Two Parallel Resistors Equivalent Resistance to find R_eq = 2 ohm.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find R_eq where R1 = 6 ohm, R2 = 3 ohm.",
+            "Step 2: Apply Two Parallel Resistors Equivalent Resistance to find R_eq = 2 ohm."
+          ]
+        },
+        "duration_seconds": 0.895
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.895,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0024",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.884,
+      "error": "",
+      "started_at": "2026-06-22T19:10:52.882355+07:00",
+      "completed_at": "2026-06-22T19:10:52.882355+07:00",
+      "request_payload": {
+        "query_id": "T2_0024",
+        "type": "type2",
+        "query": "A capacitor C = 4 uF is charged to a voltage U = 10 V. Calculate the charge stored on the capacitor.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "40",
+        "aliases": [
+          "40"
+        ],
+        "unit": "uC",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0024",
+        "answer": "4e-05",
+        "unit": "C",
+        "explanation": "Apply Capacitor Charge formula | Formula: Q = C*U to find Q = 4e-05 C.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find Q where C = 4 uF, U = 10 V, voltage = 10 V.",
+            "Step 2: Convert C to 4e-06 F.",
+            "Step 3: Apply Capacitor Charge formula | Formula: Q = C*U to find Q = 4e-05 C."
+          ]
+        },
+        "duration_seconds": 0.884
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.884,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0025",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.807,
+      "error": "",
+      "started_at": "2026-06-22T19:10:57.016186+07:00",
+      "completed_at": "2026-06-22T19:10:57.016186+07:00",
+      "request_payload": {
+        "query_id": "T2_0025",
+        "type": "type2",
+        "query": "A capacitor C = 2 uF is connected to a voltage U = 5 V. Calculate the energy stored.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "2.5e-5",
+        "aliases": [
+          "2.5e-5"
+        ],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0025",
+        "answer": "2.5e-05",
+        "unit": "J",
+        "explanation": "Apply Capacitor Energy formula | Formula: W = 0.5*C*U^2 to find W_C = 2.5e-05 J.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find W_C where C = 2 uF, U = 5 V, voltage = 5 V.",
+            "Step 2: Convert C to 2e-06 F.",
+            "Step 3: Apply Capacitor Energy formula | Formula: W = 0.5*C*U^2 to find W_C = 2.5e-05 J."
+          ]
+        },
+        "duration_seconds": 0.807
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.807,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0026",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.875,
+      "error": "",
+      "started_at": "2026-06-22T19:11:27.159240+07:00",
+      "completed_at": "2026-06-22T19:11:27.159240+07:00",
+      "request_payload": {
+        "query_id": "T2_0026",
+        "type": "type2",
+        "query": "A current I = 0.50 A flows through a resistor R = 8 ohm. Calculate the voltage across the resistor.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "4",
+        "aliases": [
+          "4"
+        ],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0026",
+        "answer": "4",
+        "unit": "V",
+        "explanation": "Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 2 W. Apply Electric Power formula | Formula: P = U*I to find U = 4 V.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find U where I = 0.50 A, R = 8 ohm, current = 0.50 A.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 2 W.",
+            "Step 3: Apply Electric Power formula | Formula: P = U*I to find U = 4 V."
+          ]
+        },
+        "duration_seconds": 0.875
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.875,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0027",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.844,
+      "error": "",
+      "started_at": "2026-06-22T19:11:30.820516+07:00",
+      "completed_at": "2026-06-22T19:11:30.820516+07:00",
+      "request_payload": {
+        "query_id": "T2_0027",
+        "type": "type2",
+        "query": "A device uses power P = 24 W at voltage U = 12 V. Calculate the current.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "2",
+        "aliases": [
+          "2"
+        ],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0027",
+        "answer": "2",
+        "unit": "A",
+        "explanation": "Apply Electric Power formula | Formula: P = U*I to find I = 2 A.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find I where P = 24 W, U = 12 V, voltage = 12 V.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I to find I = 2 A."
+          ]
+        },
+        "duration_seconds": 0.844
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.844,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0030",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.854,
+      "error": "",
+      "started_at": "2026-06-22T19:11:35.020062+07:00",
+      "completed_at": "2026-06-22T19:11:35.020062+07:00",
+      "request_payload": {
+        "query_id": "T2_0030",
+        "type": "type2",
+        "query": "A uniform electric field has magnitude E = 200 N/C. A charge q = 4 uC is placed in the field. Calculate the force magnitude.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "8e-4",
+        "aliases": [
+          "8e-4"
+        ],
+        "unit": "N",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0030",
+        "answer": "0.0008",
+        "unit": "N",
+        "explanation": "Apply Electric Force formula | Formula: F_e = |q|*E to find F = 0.0008 N.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find F where E = 200 N/C, q = 4 uC.",
+            "Step 2: Convert q to 4e-06 C.",
+            "Step 3: Apply Electric Force formula | Formula: F_e = |q|*E to find F = 0.0008 N."
+          ]
+        },
+        "duration_seconds": 0.854
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.854,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0031",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.896,
+      "error": "",
+      "started_at": "2026-06-22T19:11:39.386787+07:00",
+      "completed_at": "2026-06-22T19:11:39.386787+07:00",
+      "request_payload": {
+        "query_id": "T2_0031",
+        "type": "type2",
+        "query": "Two charges q1 = 2 uC and q2 = 3 uC are separated by r = 0.30 m in air. Use k = 9e9. Calculate the force magnitude.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "0.6",
+        "aliases": [
+          "0.6"
+        ],
+        "unit": "N",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0031",
+        "answer": "0.6",
+        "unit": "N",
+        "explanation": "Apply Coulomb's Law formula | Formula: F = k*|q1*q2|/r^2 to find F = 0.6 N.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find F where q1 = 2 uC, q2 = 3 uC, r = 0.30 m, k = 9e9, distance = 0.30 m.",
+            "Step 2: Convert q1 to 2e-06 C, q2 to 3e-06 C.",
+            "Step 3: Apply Coulomb's Law formula | Formula: F = k*|q1*q2|/r^2 to find F = 0.6 N."
+          ]
+        },
+        "duration_seconds": 0.896
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.896,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0032",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 7.612,
+      "error": "",
+      "started_at": "2026-06-22T19:11:50.641066+07:00",
+      "completed_at": "2026-06-22T19:11:50.641066+07:00",
+      "request_payload": {
+        "query_id": "T2_0032",
+        "type": "type2",
+        "query": "A charge q = 5 nC is at distance r = 0.10 m from point P. Use k = 9e9. Calculate the electric potential at P.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "450",
+        "aliases": [
+          "450"
+        ],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0032",
+        "answer": "450",
+        "unit": "V",
+        "explanation": "Use the geometry with distances expressed in meters: r = 0.10.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the voltage U where q = 5 nC, r = 0.10 m, k = 9e9, distance = 0.10 m.",
+            "Step 2: Convert q to 5e-09 C.",
+            "Step 3: Use the geometry with distances expressed in meters: r = 0.10.",
+            "Step 4: Evaluate the final expression for the required physical quantity.",
+            "Step 5: Therefore, the required result is 450 V."
+          ]
+        },
+        "duration_seconds": 7.612
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 7.612,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0033",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.873,
+      "error": "",
+      "started_at": "2026-06-22T19:11:55.106695+07:00",
+      "completed_at": "2026-06-22T19:11:55.106695+07:00",
+      "request_payload": {
+        "query_id": "T2_0033",
+        "type": "type2",
+        "query": "A point charge q = 4 nC creates an electric field at distance r = 0.20 m. Use k = 9e9. Calculate the field magnitude.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "900",
+        "aliases": [
+          "900"
+        ],
+        "unit": "N/C",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0033",
+        "answer": "900",
+        "unit": "V/m",
+        "explanation": "Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 to find E = 900 V/m.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find E where q = 4 nC, r = 0.20 m, k = 9e9, distance = 0.20 m.",
+            "Step 2: Convert q to 4e-09 C.",
+            "Step 3: Apply Point-Charge Electric Field formula | Formula: E = k*|q|/r^2 to find E = 900 V/m."
+          ]
+        },
+        "duration_seconds": 0.873
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.873,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0034",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 4.312,
+      "error": "",
+      "started_at": "2026-06-22T19:12:02.670231+07:00",
+      "completed_at": "2026-06-22T19:12:02.670231+07:00",
+      "request_payload": {
+        "query_id": "T2_0034",
+        "type": "type2",
+        "query": "A wire has resistance R = 10 ohm and current I = 0.30 A for t = 20 s. Calculate the heat produced.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "18",
+        "aliases": [
+          "18"
+        ],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0034",
+        "answer": "18",
+        "unit": "J",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the energy W where R = 10 ohm, I = 0.30 A, t = 20 s, current = 0.30 A, resistance = 10 ohm.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 18 J."
+          ]
+        },
+        "duration_seconds": 4.312
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 4.312,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0035",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 7.276,
+      "error": "",
+      "started_at": "2026-06-22T19:12:39.032826+07:00",
+      "completed_at": "2026-06-22T19:12:39.032826+07:00",
+      "request_payload": {
+        "query_id": "T2_0035",
+        "type": "type2",
+        "query": "A battery transfers energy E = 180 J while moving charge q = 15 C. Calculate the voltage.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "12",
+        "aliases": [
+          "12"
+        ],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0035",
+        "answer": "12",
+        "unit": "V",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the voltage U where E = 180 J, q = 15 C.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 12 V."
+          ]
+        },
+        "duration_seconds": 7.276
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 7.276,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0036",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 3.156,
+      "error": "",
+      "started_at": "2026-06-22T19:12:45.267922+07:00",
+      "completed_at": "2026-06-22T19:12:45.267922+07:00",
+      "request_payload": {
+        "query_id": "T2_0036",
+        "type": "type2",
+        "query": "A charge q = 24 C passes a point in t = 6 s. Calculate the electric current.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "4",
+        "aliases": [
+          "4"
+        ],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0036",
+        "answer": "4",
+        "unit": "A",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the current I where q = 24 C, t = 6 s.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 4 A."
+          ]
+        },
+        "duration_seconds": 3.156
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 3.156,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0037",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.847,
+      "error": "",
+      "started_at": "2026-06-22T19:12:49.307925+07:00",
+      "completed_at": "2026-06-22T19:12:49.307925+07:00",
+      "request_payload": {
+        "query_id": "T2_0037",
+        "type": "type2",
+        "query": "A capacitor stores charge Q = 60 uC at voltage U = 12 V. Calculate its capacitance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "5",
+        "aliases": [
+          "5"
+        ],
+        "unit": "uF",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0037",
+        "answer": "5e-06",
+        "unit": "F",
+        "explanation": "Apply Capacitor Charge formula | Formula: Q = C*U to find C = 5e-06 F.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find C where Q = 60 uC, U = 12 V, voltage = 12 V.",
+            "Step 2: Convert Q to 6e-05 C.",
+            "Step 3: Apply Capacitor Charge formula | Formula: Q = C*U to find C = 5e-06 F."
+          ]
+        },
+        "duration_seconds": 0.847
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.847,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0038",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.837,
+      "error": "",
+      "started_at": "2026-06-22T19:12:53.310648+07:00",
+      "completed_at": "2026-06-22T19:12:53.310648+07:00",
+      "request_payload": {
+        "query_id": "T2_0038",
+        "type": "type2",
+        "query": "A parallel-plate capacitor has C = 8 uF and charge Q = 32 uC. Calculate the voltage across it.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "4",
+        "aliases": [
+          "4"
+        ],
+        "unit": "V",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0038",
+        "answer": "4",
+        "unit": "V",
+        "explanation": "Apply Capacitor Charge formula | Formula: Q = C*U to find U = 4 V.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find U where C = 8 uF, Q = 32 uC.",
+            "Step 2: Convert C to 8e-06 F, Q to 3.2e-05 C.",
+            "Step 3: Apply Capacitor Charge formula | Formula: Q = C*U to find U = 4 V."
+          ]
+        },
+        "duration_seconds": 0.837
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.837,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0040",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.886,
+      "error": "",
+      "started_at": "2026-06-22T19:12:57.982336+07:00",
+      "completed_at": "2026-06-22T19:12:57.982336+07:00",
+      "request_payload": {
+        "query_id": "T2_0040",
+        "type": "type2",
+        "query": "A circuit has total voltage U = 18 V and equivalent resistance R = 9 ohm. Calculate the total current.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "2",
+        "aliases": [
+          "2"
+        ],
+        "unit": "A",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0040",
+        "answer": "2",
+        "unit": "A",
+        "explanation": "Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 36 W. Apply Electric Power formula | Formula: P = U*I to find I = 2 A.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find I where U = 18 V, R = 9 ohm, voltage = 18 V, resistance = 9 ohm.",
+            "Step 2: Apply Electric Power formula | Formula: P = U*I = I^2*R = U^2/R to find P = 36 W.",
+            "Step 3: Apply Electric Power formula | Formula: P = U*I to find I = 2 A."
+          ]
+        },
+        "duration_seconds": 0.886
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.886,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0041",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 5.372,
+      "error": "",
+      "started_at": "2026-06-22T19:13:06.135250+07:00",
+      "completed_at": "2026-06-22T19:13:06.135250+07:00",
+      "request_payload": {
+        "query_id": "T2_0041",
+        "type": "type2",
+        "query": "Two identical capacitors C = 6 uF are connected in parallel. Calculate the equivalent capacitance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "12",
+        "aliases": [
+          "12"
+        ],
+        "unit": "uF",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0041",
+        "answer": "1.2e-05",
+        "unit": "F",
+        "explanation": "Apply Parallel Capacitor Equivalent Capacitance to find C_eq = 1.2e-05 F.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find C_eq where C = 6 uF.",
+            "Step 2: Convert C to 6e-06 F.",
+            "Step 3: Apply Parallel Capacitor Equivalent Capacitance to find C_eq = 1.2e-05 F."
+          ]
+        },
+        "duration_seconds": 5.372
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 5.372,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0042",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 6.1,
+      "error": "",
+      "started_at": "2026-06-22T19:13:39.634133+07:00",
+      "completed_at": "2026-06-22T19:13:39.634133+07:00",
+      "request_payload": {
+        "query_id": "T2_0042",
+        "type": "type2",
+        "query": "Two identical capacitors C = 6 uF are connected in series. Calculate the equivalent capacitance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "3",
+        "aliases": [
+          "3"
+        ],
+        "unit": "uF",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0042",
+        "answer": "3e-06",
+        "unit": "F",
+        "explanation": "Apply Series Capacitor Equivalent Capacitance to find C_eq = 3e-06 F.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find C_eq where C = 6 uF.",
+            "Step 2: Convert C to 6e-06 F.",
+            "Step 3: Apply Series Capacitor Equivalent Capacitance to find C_eq = 3e-06 F."
+          ]
+        },
+        "duration_seconds": 6.1
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 6.1,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0043",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 8.616,
+      "error": "",
+      "started_at": "2026-06-22T19:13:51.390810+07:00",
+      "completed_at": "2026-06-22T19:13:51.390810+07:00",
+      "request_payload": {
+        "query_id": "T2_0043",
+        "type": "type2",
+        "query": "A spring with constant k = 200 N/m is compressed by x = 0.05 m. Calculate the elastic potential energy.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "0.25",
+        "aliases": [
+          "0.25"
+        ],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0043",
+        "answer": "0.25",
+        "unit": "J",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the energy W where k = 200 N/m, x = 0.05 m.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 0.25 J."
+          ]
+        },
+        "duration_seconds": 8.616
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 8.616,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0044",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 0.88,
+      "error": "",
+      "started_at": "2026-06-22T19:13:56.070498+07:00",
+      "completed_at": "2026-06-22T19:13:56.070498+07:00",
+      "request_payload": {
+        "query_id": "T2_0044",
+        "type": "type2",
+        "query": "An object of mass m = 2 kg accelerates at a = 3 m/s^2. Calculate the net force.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "6",
+        "aliases": [
+          "6"
+        ],
+        "unit": "N",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0044",
+        "answer": "6",
+        "unit": "N",
+        "explanation": "Apply Newton's Second Law to find F = 6 N.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find F where m = 2 kg, a = 3 m/s^2, mass = 2 kg.",
+            "Step 2: Apply Newton's Second Law to find F = 6 N."
+          ]
+        },
+        "duration_seconds": 0.88
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 0.88,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0045",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 7.034,
+      "error": "",
+      "started_at": "2026-06-22T19:14:06.281721+07:00",
+      "completed_at": "2026-06-22T19:14:06.281721+07:00",
+      "request_payload": {
+        "query_id": "T2_0045",
+        "type": "type2",
+        "query": "An object moves with speed v = 15 m/s for t = 4 s. Calculate the distance traveled.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "60",
+        "aliases": [
+          "60"
+        ],
+        "unit": "m",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0045",
+        "answer": "60",
+        "unit": "m",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the requested distance where v = 15 m/s, t = 4 s, speed = 15 m/s.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 60 m."
+          ]
+        },
+        "duration_seconds": 7.034
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 7.034,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0046",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 3.454,
+      "error": "",
+      "started_at": "2026-06-22T19:14:45.831591+07:00",
+      "completed_at": "2026-06-22T19:14:45.831591+07:00",
+      "request_payload": {
+        "query_id": "T2_0046",
+        "type": "type2",
+        "query": "A wave has frequency f = 50 Hz and wavelength lambda = 0.40 m. Calculate the wave speed.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "20",
+        "aliases": [
+          "20"
+        ],
+        "unit": "m/s",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0046",
+        "answer": "20",
+        "unit": "m/s",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the requested quantity where f = 50 Hz, lambda = 0.40 m, frequency = 50 Hz.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 20 m/s."
+          ]
+        },
+        "duration_seconds": 3.454
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 3.454,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0047",
+      "type": "type2",
+      "category": "physics",
+      "status": "correct",
+      "ok": true,
+      "sample_score": 100.0,
+      "p1_score": 100.0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 11.694,
+      "error": "",
+      "started_at": "2026-06-22T19:15:00.805048+07:00",
+      "completed_at": "2026-06-22T19:15:00.805048+07:00",
+      "request_payload": {
+        "query_id": "T2_0047",
+        "type": "type2",
+        "query": "A gas has pressure P = 1.0e5 Pa and volume V = 0.020 m^3. Calculate the work done during expansion at constant pressure to V = 0.030 m^3.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "1000",
+        "aliases": [
+          "1000"
+        ],
+        "unit": "J",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0047",
+        "answer": "1000",
+        "unit": "J",
+        "explanation": "Evaluate the final expression for the required physical quantity.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find the energy W where P = 1.0e5 Pa, V = 0.020 m, V = 0.030 m.",
+            "Step 2: Evaluate the final expression for the required physical quantity.",
+            "Step 3: Therefore, the required result is 1000 J."
+          ]
+        },
+        "duration_seconds": 11.694
+      },
+      "result": {
+        "ok": true,
+        "status": "correct",
+        "sample_score": 100.0,
+        "p1_score": 100.0,
+        "p2_score": null,
+        "duration_seconds": 11.694,
+        "error": ""
+      }
+    },
+    {
+      "query_id": "T2_0048",
+      "type": "type2",
+      "category": "physics",
+      "status": "wrong_answer",
+      "ok": false,
+      "sample_score": 0,
+      "p1_score": 0,
+      "p2_score": null,
+      "p3_score": null,
+      "p3_judge_id": null,
+      "p3_updated_at": "",
+      "duration_seconds": 5.252,
+      "error": "",
+      "started_at": "2026-06-22T19:15:09.719312+07:00",
+      "completed_at": "2026-06-22T19:15:09.719312+07:00",
+      "request_payload": {
+        "query_id": "T2_0048",
+        "type": "type2",
+        "query": "A lens has focal length f = 15 cm and object distance u = 30 cm. Calculate the image distance.",
+        "premises": [],
+        "options": []
+      },
+      "expected": {
+        "answer": "30",
+        "aliases": [
+          "30"
+        ],
+        "unit": "cm",
+        "premises_used": []
+      },
+      "model_response": {
+        "query_id": "T2_0048",
+        "answer": "0.150754",
+        "unit": "m",
+        "explanation": "Apply Thin Lens Formula to find d_i = 0.150754 m.",
+        "premises_used": [],
+        "reasoning": {
+          "type": "cot",
+          "steps": [
+            "Step 1: Identify given parameters with goal to find d_i where f = 15 cm, u = 30 cm, distance = 30 cm.",
+            "Step 2: Convert f to 0.15 m, u to 0.3 m, distance to 0.3 m.",
+            "Step 3: Apply Thin Lens Formula to find d_i = 0.150754 m."
+          ]
+        },
+        "duration_seconds": 5.252
+      },
+      "result": {
+        "ok": false,
+        "status": "wrong_answer",
+        "sample_score": 0.0,
+        "p1_score": 0.0,
+        "p2_score": null,
+        "duration_seconds": 5.252,
+        "error": ""
+      }
+    }
+  ]
+}
