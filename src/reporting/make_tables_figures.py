@@ -67,7 +67,7 @@ def report_baseline_errors(logs_dir: Path, tables_dir: Path, figures_dir: Path) 
 
 
 def report_premise_selection(logs_dir: Path, tables_dir: Path, figures_dir: Path) -> None:
-    files = sorted(logs_dir.glob("*_summary.json"))
+    files = sorted(list(logs_dir.glob("*_summary.json")) + list(logs_dir.glob("*/summary.json")))
     if not files:
         return
 
@@ -76,7 +76,7 @@ def report_premise_selection(logs_dir: Path, tables_dir: Path, figures_dir: Path
         if not isinstance(data, list) or not data:
             continue
         df = pd.DataFrame(data)
-        stem = fp.stem.replace("_summary", "")
+        stem = fp.parent.name if fp.name == "summary.json" else fp.stem.replace("_summary", "")
         _save_table(
             df,
             tables_dir,
@@ -99,7 +99,7 @@ def report_premise_selection(logs_dir: Path, tables_dir: Path, figures_dir: Path
 
 
 def report_explanation(logs_dir: Path, tables_dir: Path, figures_dir: Path) -> None:
-    files = sorted(logs_dir.glob("*_summary.json"))
+    files = sorted(list(logs_dir.glob("*_summary.json")) + list(logs_dir.glob("*/summary.json")))
     if not files:
         return
 
@@ -108,7 +108,7 @@ def report_explanation(logs_dir: Path, tables_dir: Path, figures_dir: Path) -> N
         if not isinstance(data, list) or not data:
             continue
         df = pd.DataFrame(data)
-        stem = fp.stem.replace("_summary", "")
+        stem = fp.parent.name if fp.name == "summary.json" else fp.stem.replace("_summary", "")
         _save_table(
             df,
             tables_dir,

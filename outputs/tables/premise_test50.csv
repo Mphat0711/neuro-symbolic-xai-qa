@@ -1,0 +1,2 @@
+﻿method,num_samples,answer_acc,premise_precision,premise_recall,premise_f1,premise_em,exact_star
+NL-guided (TF-IDF + Entity),50,0.0,62.2,84.84,67.58,0.0,33.79

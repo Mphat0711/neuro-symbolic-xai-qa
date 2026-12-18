@@ -1,0 +1,200 @@
+{"query_id": "dev_000_q0", "correct": false, "pred_premises": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "gold_premises": [0, 1, 3, 4, 6, 7, 8, 9, 10], "latency_s": 0.0014}
+{"query_id": "dev_000_q1", "correct": false, "pred_premises": [4, 5, 6, 7, 8, 9, 10], "gold_premises": [0, 1, 3, 4, 6, 7, 8, 9, 10], "latency_s": 0.0003}
+{"query_id": "dev_001_q0", "correct": false, "pred_premises": [1, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 3, 4, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_001_q1", "correct": false, "pred_premises": [2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 4, 5, 6], "latency_s": 0.0002}
+{"query_id": "dev_002_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7], "latency_s": 0.0003}
+{"query_id": "dev_002_q1", "correct": false, "pred_premises": [3, 4, 5, 6, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7], "latency_s": 0.0002}
+{"query_id": "dev_003_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7], "latency_s": 0.0003}
+{"query_id": "dev_003_q1", "correct": false, "pred_premises": [3, 4, 5, 6, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7], "latency_s": 0.0003}
+{"query_id": "dev_004_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 3, 4, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_004_q1", "correct": false, "pred_premises": [2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7], "latency_s": 0.0002}
+{"query_id": "dev_005_q0", "correct": false, "pred_premises": [0, 1, 2, 6, 7], "gold_premises": [1, 2, 5, 6, 7], "latency_s": 0.0002}
+{"query_id": "dev_005_q1", "correct": false, "pred_premises": [2, 5, 6, 7], "gold_premises": [1, 2, 5, 6, 7], "latency_s": 0.0002}
+{"query_id": "dev_006_q0", "correct": false, "pred_premises": [0, 1, 2], "gold_premises": [0, 1, 2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_006_q1", "correct": false, "pred_premises": [1, 2, 3], "gold_premises": [0, 1, 2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_007_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [1, 2, 4], "latency_s": 0.0002}
+{"query_id": "dev_007_q1", "correct": false, "pred_premises": [2, 3, 4], "gold_premises": [1, 2, 4], "latency_s": 0.0001}
+{"query_id": "dev_008_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [0, 2, 3, 6], "latency_s": 0.0004}
+{"query_id": "dev_008_q1", "correct": false, "pred_premises": [0, 1, 2, 4], "gold_premises": [0, 2, 3, 4, 6], "latency_s": 0.0003}
+{"query_id": "dev_009_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [0, 2, 3], "latency_s": 0.0002}
+{"query_id": "dev_009_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [0, 1, 2, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_010_q0", "correct": false, "pred_premises": [0, 2, 3, 4], "gold_premises": [0, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_010_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [0, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_011_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [1, 2, 6], "latency_s": 0.0002}
+{"query_id": "dev_011_q1", "correct": false, "pred_premises": [0, 1, 6], "gold_premises": [1, 2, 6], "latency_s": 0.0002}
+{"query_id": "dev_012_q0", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [0, 1, 2, 3], "latency_s": 0.0002}
+{"query_id": "dev_012_q1", "correct": false, "pred_premises": [1, 2, 3], "gold_premises": [0, 1, 2, 3], "latency_s": 0.0001}
+{"query_id": "dev_013_q0", "correct": false, "pred_premises": [0, 1, 2, 4, 5, 6, 7], "gold_premises": [2, 6], "latency_s": 0.0003}
+{"query_id": "dev_013_q1", "correct": false, "pred_premises": [2, 4, 5, 6, 7], "gold_premises": [2, 6], "latency_s": 0.0002}
+{"query_id": "dev_014_q0", "correct": false, "pred_premises": [2], "gold_premises": [0, 2], "latency_s": 0.0001}
+{"query_id": "dev_014_q1", "correct": false, "pred_premises": [5], "gold_premises": [0, 5], "latency_s": 0.0001}
+{"query_id": "dev_015_q0", "correct": false, "pred_premises": [4], "gold_premises": [4, 5], "latency_s": 0.0002}
+{"query_id": "dev_015_q1", "correct": false, "pred_premises": [1], "gold_premises": [0, 1, 3], "latency_s": 0.0001}
+{"query_id": "dev_016_q0", "correct": false, "pred_premises": [0, 1, 4, 5, 6, 7], "gold_premises": [0, 1, 3, 6, 7], "latency_s": 0.0004}
+{"query_id": "dev_016_q1", "correct": false, "pred_premises": [2, 6, 7, 9], "gold_premises": [3, 6, 7], "latency_s": 0.0003}
+{"query_id": "dev_017_q0", "correct": false, "pred_premises": [1, 2, 3, 7], "gold_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "latency_s": 0.0003}
+{"query_id": "dev_017_q1", "correct": false, "pred_premises": [8], "gold_premises": [0, 2, 6], "latency_s": 0.0003}
+{"query_id": "dev_018_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8], "gold_premises": [1, 3, 7], "latency_s": 0.0004}
+{"query_id": "dev_018_q1", "correct": false, "pred_premises": [1, 4, 5, 7], "gold_premises": [1, 7], "latency_s": 0.0004}
+{"query_id": "dev_019_q0", "correct": false, "pred_premises": [1, 2, 3, 4, 5, 6, 9], "gold_premises": [1, 3, 8], "latency_s": 0.0005}
+{"query_id": "dev_019_q1", "correct": false, "pred_premises": [0, 2, 5, 7, 9], "gold_premises": [1, 6, 7, 8, 9], "latency_s": 0.0004}
+{"query_id": "dev_020_q0", "correct": false, "pred_premises": [0, 1, 3, 4, 5, 6], "gold_premises": [0], "latency_s": 0.0003}
+{"query_id": "dev_020_q1", "correct": false, "pred_premises": [0, 4, 5, 6, 7, 8, 9], "gold_premises": [8, 9], "latency_s": 0.0004}
+{"query_id": "dev_021_q0", "correct": false, "pred_premises": [0, 1, 2, 4, 5, 7], "gold_premises": [7], "latency_s": 0.0003}
+{"query_id": "dev_021_q1", "correct": false, "pred_premises": [0, 3, 4, 5, 6, 7, 8, 9], "gold_premises": [8, 9], "latency_s": 0.0002}
+{"query_id": "dev_022_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "gold_premises": [3, 4, 9], "latency_s": 0.0003}
+{"query_id": "dev_022_q1", "correct": false, "pred_premises": [3, 4, 5, 6, 7, 8, 9], "gold_premises": [3, 4, 9], "latency_s": 0.0003}
+{"query_id": "dev_023_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 7, 8], "gold_premises": [3, 4], "latency_s": 0.0003}
+{"query_id": "dev_023_q1", "correct": false, "pred_premises": [1, 7, 8], "gold_premises": [0, 1, 5, 6, 7, 8], "latency_s": 0.0002}
+{"query_id": "dev_024_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 2], "latency_s": 0.0004}
+{"query_id": "dev_024_q1", "correct": false, "pred_premises": [0, 11], "gold_premises": [0, 1, 2, 3, 4], "latency_s": 0.0003}
+{"query_id": "dev_025_q0", "correct": false, "pred_premises": [1, 2, 3, 4, 5, 7, 8, 9, 10, 11], "gold_premises": [1, 7], "latency_s": 0.0004}
+{"query_id": "dev_025_q1", "correct": false, "pred_premises": [0, 5, 11], "gold_premises": [0, 1, 2], "latency_s": 0.0003}
+{"query_id": "dev_026_q0", "correct": false, "pred_premises": [0, 1, 3, 4, 5, 8, 9, 10, 11], "gold_premises": [8, 9, 10], "latency_s": 0.0004}
+{"query_id": "dev_026_q1", "correct": false, "pred_premises": [1, 8, 11], "gold_premises": [1, 2, 3], "latency_s": 0.0003}
+{"query_id": "dev_027_q0", "correct": false, "pred_premises": [0, 1, 2, 4, 5, 6, 7, 8, 9, 11], "gold_premises": [7, 8, 9], "latency_s": 0.0004}
+{"query_id": "dev_027_q1", "correct": false, "pred_premises": [2, 5, 6, 7, 8, 11], "gold_premises": [2, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_028_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 10], "gold_premises": [2], "latency_s": 0.0003}
+{"query_id": "dev_028_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 6, 7, 10], "gold_premises": [3, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_029_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "gold_premises": [0, 5], "latency_s": 0.0003}
+{"query_id": "dev_029_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "gold_premises": [0, 5, 4, 6], "latency_s": 0.0003}
+{"query_id": "dev_030_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "gold_premises": [5, 11], "latency_s": 0.0003}
+{"query_id": "dev_030_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "gold_premises": [7, 10], "latency_s": 0.0003}
+{"query_id": "dev_031_q0", "correct": false, "pred_premises": [0, 1, 5, 6, 7], "gold_premises": [3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_031_q1", "correct": false, "pred_premises": [0], "gold_premises": [], "latency_s": 0.0002}
+{"query_id": "dev_032_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gold_premises": [4, 11], "latency_s": 0.0003}
+{"query_id": "dev_032_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gold_premises": [-1], "latency_s": 0.0003}
+{"query_id": "dev_033_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 7, 8, 9, 10, 11], "gold_premises": [11], "latency_s": 0.0003}
+{"query_id": "dev_033_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 8, 9, 10, 11], "gold_premises": [1, 9], "latency_s": 0.0003}
+{"query_id": "dev_034_q0", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [0, 1, 2, 3], "latency_s": 0.0001}
+{"query_id": "dev_034_q1", "correct": false, "pred_premises": [0, 2, 3], "gold_premises": [0, 1, 2, 3], "latency_s": 0.0001}
+{"query_id": "dev_035_q0", "correct": false, "pred_premises": [0, 1, 2, 4], "gold_premises": [2, 3, 4], "latency_s": 0.0004}
+{"query_id": "dev_035_q1", "correct": false, "pred_premises": [1, 2, 3, 4], "gold_premises": [2, 3, 4], "latency_s": 0.0006}
+{"query_id": "dev_036_q0", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [1, 2, 3], "latency_s": 0.0003}
+{"query_id": "dev_036_q1", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [1, 3], "latency_s": 0.0002}
+{"query_id": "dev_037_q0", "correct": false, "pred_premises": [0, 1, 2, 4, 5], "gold_premises": [0, 3, 4, 5], "latency_s": 0.0004}
+{"query_id": "dev_037_q1", "correct": false, "pred_premises": [0, 1, 2, 4, 5], "gold_premises": [0, 3, 5], "latency_s": 0.0002}
+{"query_id": "dev_038_q0", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [0, 1, 3], "latency_s": 0.0002}
+{"query_id": "dev_038_q1", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [0, 1, 3], "latency_s": 0.0001}
+{"query_id": "dev_039_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [0, 1, 2, 3, 5], "latency_s": 0.0002}
+{"query_id": "dev_039_q1", "correct": false, "pred_premises": [0, 1, 3, 4, 5], "gold_premises": [3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_040_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [2, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_040_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_041_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [2, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_041_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_042_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [2, 4], "latency_s": 0.0004}
+{"query_id": "dev_042_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [2, 4], "latency_s": 0.0002}
+{"query_id": "dev_043_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6], "gold_premises": [2, 3], "latency_s": 0.0003}
+{"query_id": "dev_043_q1", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6], "gold_premises": [2, 3], "latency_s": 0.0002}
+{"query_id": "dev_044_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [2, 3], "latency_s": 0.0003}
+{"query_id": "dev_044_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [2, 3], "latency_s": 0.0002}
+{"query_id": "dev_045_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 6], "gold_premises": [1, 2, 3], "latency_s": 0.0003}
+{"query_id": "dev_045_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 6], "gold_premises": [1, 2, 3], "latency_s": 0.0002}
+{"query_id": "dev_046_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [1, 2, 4], "latency_s": 0.0003}
+{"query_id": "dev_046_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [1, 2, 4], "latency_s": 0.0002}
+{"query_id": "dev_047_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 4], "latency_s": 0.0003}
+{"query_id": "dev_047_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [0, 1, 4], "latency_s": 0.0002}
+{"query_id": "dev_048_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 4, 5], "latency_s": 0.0003}
+{"query_id": "dev_048_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_049_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 6], "latency_s": 0.0003}
+{"query_id": "dev_049_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 6], "latency_s": 0.0003}
+{"query_id": "dev_050_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 3, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_050_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 3, 5, 6], "latency_s": 0.0002}
+{"query_id": "dev_051_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 4], "latency_s": 0.0003}
+{"query_id": "dev_051_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 6], "latency_s": 0.0002}
+{"query_id": "dev_052_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [0, 4], "latency_s": 0.0002}
+{"query_id": "dev_052_q1", "correct": false, "pred_premises": [1, 2], "gold_premises": [2], "latency_s": 0.0001}
+{"query_id": "dev_053_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 3, 4], "latency_s": 0.0003}
+{"query_id": "dev_053_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [0, 1, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_054_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 3, 4], "latency_s": 0.0003}
+{"query_id": "dev_054_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 3, 4], "latency_s": 0.0005}
+{"query_id": "dev_055_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 2, 3, 5], "latency_s": 0.0004}
+{"query_id": "dev_055_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 2, 3, 5], "latency_s": 0.0002}
+{"query_id": "dev_056_q0", "correct": false, "pred_premises": [1, 2, 6, 7, 8], "gold_premises": [1, 6], "latency_s": 0.0004}
+{"query_id": "dev_056_q1", "correct": false, "pred_premises": [1, 6, 8], "gold_premises": [1, 8], "latency_s": 0.0003}
+{"query_id": "dev_057_q0", "correct": false, "pred_premises": [2], "gold_premises": [0, 3], "latency_s": 0.0003}
+{"query_id": "dev_057_q1", "correct": false, "pred_premises": [3, 4, 6, 7, 8], "gold_premises": [4, 9], "latency_s": 0.0002}
+{"query_id": "dev_058_q0", "correct": false, "pred_premises": [1, 2, 3, 7], "gold_premises": [2, 4, 9], "latency_s": 0.0003}
+{"query_id": "dev_058_q1", "correct": false, "pred_premises": [1, 3, 7, 8], "gold_premises": [1, 3], "latency_s": 0.0002}
+{"query_id": "dev_059_q0", "correct": false, "pred_premises": [2], "gold_premises": [0, 2], "latency_s": 0.0003}
+{"query_id": "dev_059_q1", "correct": false, "pred_premises": [8], "gold_premises": [8, 9], "latency_s": 0.0002}
+{"query_id": "dev_060_q0", "correct": false, "pred_premises": [1, 2, 3, 4, 6, 7, 8, 9], "gold_premises": [3, 7], "latency_s": 0.0003}
+{"query_id": "dev_060_q1", "correct": false, "pred_premises": [0, 6], "gold_premises": [6, 8], "latency_s": 0.0003}
+{"query_id": "dev_061_q0", "correct": false, "pred_premises": [0, 1, 4, 5, 7, 8], "gold_premises": [1, 7], "latency_s": 0.0003}
+{"query_id": "dev_061_q1", "correct": false, "pred_premises": [0, 6, 8], "gold_premises": [6, 8], "latency_s": 0.0003}
+{"query_id": "dev_062_q0", "correct": false, "pred_premises": [0, 1, 2, 4, 5], "gold_premises": [0, 2], "latency_s": 0.0003}
+{"query_id": "dev_062_q1", "correct": false, "pred_premises": [4, 5], "gold_premises": [4, 5], "latency_s": 0.0003}
+{"query_id": "dev_063_q0", "correct": false, "pred_premises": [0, 1, 3, 5, 7], "gold_premises": [1, 3], "latency_s": 0.0003}
+{"query_id": "dev_063_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [2, 4], "latency_s": 0.0003}
+{"query_id": "dev_064_q0", "correct": false, "pred_premises": [3, 4, 7, 8], "gold_premises": [4, 7], "latency_s": 0.0003}
+{"query_id": "dev_064_q1", "correct": false, "pred_premises": [0, 1, 5, 6, 7, 8], "gold_premises": [0, 6], "latency_s": 0.0006}
+{"query_id": "dev_065_q0", "correct": false, "pred_premises": [0, 2, 4, 5, 6, 7, 8], "gold_premises": [6, 7], "latency_s": 0.0003}
+{"query_id": "dev_065_q1", "correct": false, "pred_premises": [0, 7], "gold_premises": [2], "latency_s": 0.0002}
+{"query_id": "dev_066_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [0, 1, 2, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_066_q1", "correct": false, "pred_premises": [0, 2, 3, 4], "gold_premises": [1, 3, 4], "latency_s": 0.0001}
+{"query_id": "dev_067_q0", "correct": false, "pred_premises": [0, 3], "gold_premises": [0, 1, 3], "latency_s": 0.0002}
+{"query_id": "dev_067_q1", "correct": false, "pred_premises": [0, 1, 3], "gold_premises": [0, 1, 3], "latency_s": 0.0001}
+{"query_id": "dev_068_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [1, 2, 5], "latency_s": 0.0002}
+{"query_id": "dev_068_q1", "correct": false, "pred_premises": [2, 3, 4, 5, 6], "gold_premises": [2, 5], "latency_s": 0.0001}
+{"query_id": "dev_069_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6], "gold_premises": [2, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_069_q1", "correct": false, "pred_premises": [2, 5, 6], "gold_premises": [2, 5], "latency_s": 0.0001}
+{"query_id": "dev_070_q0", "correct": false, "pred_premises": [0, 1, 2, 4], "gold_premises": [2, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_070_q1", "correct": false, "pred_premises": [1, 2, 4], "gold_premises": [1, 2, 4], "latency_s": 0.0001}
+{"query_id": "dev_071_q0", "correct": false, "pred_premises": [2, 3, 4, 6, 7], "gold_premises": [1, 3, 7], "latency_s": 0.0003}
+{"query_id": "dev_071_q1", "correct": false, "pred_premises": [2, 3, 6, 7], "gold_premises": [1, 3, 7], "latency_s": 0.0002}
+{"query_id": "dev_072_q0", "correct": false, "pred_premises": [1, 2, 3], "gold_premises": [0, 2, 3], "latency_s": 0.0002}
+{"query_id": "dev_072_q1", "correct": false, "pred_premises": [0, 1, 3, 4], "gold_premises": [0, 1, 3], "latency_s": 0.0001}
+{"query_id": "dev_073_q0", "correct": false, "pred_premises": [0, 1, 2, 4], "gold_premises": [0, 1, 4], "latency_s": 0.0001}
+{"query_id": "dev_073_q1", "correct": false, "pred_premises": [0, 2, 3, 4], "gold_premises": [0, 1, 4], "latency_s": 0.0001}
+{"query_id": "dev_074_q0", "correct": false, "pred_premises": [0, 2, 4, 5, 6], "gold_premises": [1, 2, 4], "latency_s": 0.0002}
+{"query_id": "dev_074_q1", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6], "gold_premises": [1, 2, 6], "latency_s": 0.0004}
+{"query_id": "dev_075_q0", "correct": false, "pred_premises": [2, 6], "gold_premises": [0, 2, 3, 4, 5, 6], "latency_s": 0.0005}
+{"query_id": "dev_075_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 6], "gold_premises": [0, 3, 4, 5, 6], "latency_s": 0.0002}
+{"query_id": "dev_076_q0", "correct": false, "pred_premises": [0, 2, 4, 5, 11, 12, 13], "gold_premises": [1, 2, 4, 5, 7, 14], "latency_s": 0.0003}
+{"query_id": "dev_076_q1", "correct": false, "pred_premises": [1, 7, 14], "gold_premises": [1, 2, 4, 5, 7, 14], "latency_s": 0.0003}
+{"query_id": "dev_077_q0", "correct": false, "pred_premises": [1, 4, 5, 6, 7, 8, 9, 10], "gold_premises": [5, 7, 8, 9], "latency_s": 0.0005}
+{"query_id": "dev_077_q1", "correct": false, "pred_premises": [1, 2, 4, 7, 11], "gold_premises": [1, 4, 5, 6], "latency_s": 0.0004}
+{"query_id": "dev_078_q0", "correct": false, "pred_premises": [3, 4, 5, 7, 9, 13], "gold_premises": [5, 7, 9, 13], "latency_s": 0.0005}
+{"query_id": "dev_078_q1", "correct": false, "pred_premises": [0, 2, 4, 11, 13], "gold_premises": [2, 3, 11], "latency_s": 0.0004}
+{"query_id": "dev_079_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 14], "gold_premises": [8], "latency_s": 0.0005}
+{"query_id": "dev_079_q1", "correct": false, "pred_premises": [0], "gold_premises": [11], "latency_s": 0.0004}
+{"query_id": "dev_080_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 6], "gold_premises": [2, 4, 6], "latency_s": 0.0003}
+{"query_id": "dev_080_q1", "correct": false, "pred_premises": [0, 2, 3, 4, 5], "gold_premises": [2, 3], "latency_s": 0.0002}
+{"query_id": "dev_081_q0", "correct": false, "pred_premises": [0, 1, 3], "gold_premises": [0, 1, 2], "latency_s": 0.0002}
+{"query_id": "dev_081_q1", "correct": false, "pred_premises": [0, 5], "gold_premises": [0, 1, 5], "latency_s": 0.0001}
+{"query_id": "dev_082_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 6], "gold_premises": [2, 4], "latency_s": 0.0003}
+{"query_id": "dev_082_q1", "correct": false, "pred_premises": [0, 3, 4, 6], "gold_premises": [0, 2, 3], "latency_s": 0.0002}
+{"query_id": "dev_083_q0", "correct": false, "pred_premises": [0, 1, 2, 3], "gold_premises": [0, 3], "latency_s": 0.0002}
+{"query_id": "dev_083_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [0, 4], "latency_s": 0.0002}
+{"query_id": "dev_084_q0", "correct": false, "pred_premises": [0, 2, 4], "gold_premises": [2, 3, 4], "latency_s": 0.0001}
+{"query_id": "dev_084_q1", "correct": false, "pred_premises": [1, 2, 4], "gold_premises": [0, 2, 3, 4], "latency_s": 0.0002}
+{"query_id": "dev_085_q0", "correct": false, "pred_premises": [0, 1, 2, 5], "gold_premises": [2], "latency_s": 0.0003}
+{"query_id": "dev_085_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4], "gold_premises": [2], "latency_s": 0.0003}
+{"query_id": "dev_086_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 5, 6], "gold_premises": [0, 1], "latency_s": 0.0002}
+{"query_id": "dev_086_q1", "correct": false, "pred_premises": [1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_087_q0", "correct": false, "pred_premises": [0, 1, 3, 4, 5], "gold_premises": [1, 5], "latency_s": 0.0002}
+{"query_id": "dev_087_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [1, 3, 4, 6], "latency_s": 0.0002}
+{"query_id": "dev_088_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 5, 6], "gold_premises": [4, 5], "latency_s": 0.0001}
+{"query_id": "dev_088_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 2, 4, 5, 6], "latency_s": 0.0002}
+{"query_id": "dev_089_q0", "correct": false, "pred_premises": [0, 2, 3, 6, 7], "gold_premises": [0, 3], "latency_s": 0.0002}
+{"query_id": "dev_089_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 2, 3, 5, 6], "latency_s": 0.0002}
+{"query_id": "dev_090_q0", "correct": false, "pred_premises": [0, 2, 4], "gold_premises": [0, 2, 5], "latency_s": 0.0001}
+{"query_id": "dev_090_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_091_q0", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 5], "latency_s": 0.0002}
+{"query_id": "dev_091_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 2, 3, 4, 5], "latency_s": 0.0002}
+{"query_id": "dev_092_q0", "correct": false, "pred_premises": [1, 2, 4, 5, 6], "gold_premises": [0, 1, 4], "latency_s": 0.0002}
+{"query_id": "dev_092_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 4, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_093_q0", "correct": false, "pred_premises": [0, 1, 3, 4, 5], "gold_premises": [0, 3], "latency_s": 0.0002}
+{"query_id": "dev_093_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5], "gold_premises": [0, 1, 3, 4, 5], "latency_s": 0.0006}
+{"query_id": "dev_094_q0", "correct": false, "pred_premises": [0, 4, 5, 6], "gold_premises": [0, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_094_q1", "correct": false, "pred_premises": [1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 4, 5, 6], "latency_s": 0.0003}
+{"query_id": "dev_095_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 6, 7], "gold_premises": [2, 4], "latency_s": 0.0002}
+{"query_id": "dev_095_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7], "gold_premises": [0, 1, 3, 5, 7], "latency_s": 0.0002}
+{"query_id": "dev_096_q0", "correct": false, "pred_premises": [0, 1, 2, 4], "gold_premises": [0, 1], "latency_s": 0.0002}
+{"query_id": "dev_096_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6], "gold_premises": [0, 1, 2, 4], "latency_s": 0.0006}
+{"query_id": "dev_097_q0", "correct": false, "pred_premises": [0, 2, 3, 7, 8], "gold_premises": [0, 1, 2], "latency_s": 0.0003}
+{"query_id": "dev_097_q1", "correct": false, "pred_premises": [0, 1, 2, 3, 4, 5, 6, 7, 8], "gold_premises": [0, 1, 6, 7, 8], "latency_s": 0.0003}
+{"query_id": "dev_098_q0", "correct": false, "pred_premises": [0, 2, 3, 4, 5], "gold_premises": [0, 2, 5], "latency_s": 0.0002}
+{"query_id": "dev_098_q1", "correct": false, "pred_premises": [0, 2, 3, 4, 5], "gold_premises": [2, 5], "latency_s": 0.0002}
+{"query_id": "dev_099_q0", "correct": false, "pred_premises": [0, 2, 3, 5, 6, 8, 9, 10], "gold_premises": [0, 5, 9], "latency_s": 0.0004}
+{"query_id": "dev_099_q1", "correct": false, "pred_premises": [0, 1, 3, 4, 6, 8, 9, 10], "gold_premises": [0, 1], "latency_s": 0.0003}

@@ -1,0 +1,10 @@
+[
+  {
+    "method": "B. Symbolic Trace (No-LLM)",
+    "num_samples": 100,
+    "step_validity": 28.0,
+    "proof_validity": 28.0,
+    "premise_coverage": 25.45,
+    "bertscore_f1": 2.02
+  }
+]

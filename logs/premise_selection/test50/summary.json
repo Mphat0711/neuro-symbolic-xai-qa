@@ -1,0 +1,12 @@
+[
+  {
+    "method": "NL-guided (TF-IDF + Entity)",
+    "num_samples": 50,
+    "answer_acc": 0.0,
+    "premise_precision": 62.2,
+    "premise_recall": 84.84,
+    "premise_f1": 67.58,
+    "premise_em": 0.0,
+    "exact_star": 33.79
+  }
+]
