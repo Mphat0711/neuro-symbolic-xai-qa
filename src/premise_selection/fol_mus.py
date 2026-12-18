@@ -65,8 +65,10 @@ def select_fol_unsat_core(
     if query_type == "YNU" and target_fol:
         return verifier.verify_ynu(target_fol)
     if query_type == "MCQ" and opt_fols:
-        ans, used, _ = verifier.verify_mcq(opt_fols)
-        return ans, used
+        chosen, details = verifier.verify_mcq(opt_fols)
+        if chosen and chosen in details:
+            return chosen, details[chosen][1]
+        return "fallback_needed", []
     if query_type == "OPEN" and target_fol:
         answers, used = verifier.verify_open(target_fol)
         return (answers[0] if answers else "fallback_needed"), used
