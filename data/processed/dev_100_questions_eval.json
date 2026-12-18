@@ -1,0 +1,3975 @@
+[
+  {
+    "id": "dev_000_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (completed_core_curriculum(x) ∧ passed_science_assessment(x) → qualified_for_advanced_courses(x))",
+      "∀x (qualified_for_advanced_courses(x) ∧ completed_research_methodology(x) → eligible_for_international_program(x))",
+      "∀x (passed_language_proficiency(x) → eligible_for_international_program(x))",
+      "∀x (eligible_for_international_program(x) ∧ completed_capstone_project(x) → awarded_honors_diploma(x))",
+      "∀x (awarded_honors_diploma(x) ∧ completed_community_service(x) → qualifies_for_scholarship(x))",
+      "∀x (awarded_honors_diploma(x) ∧ received_faculty_recommendation(x) → qualifies_for_scholarship(x))",
+      "completed_core_curriculum(Sophia)",
+      "passed_science_assessment(Sophia)",
+      "completed_research_methodology(Sophia)",
+      "completed_capstone_project(Sophia)",
+      "completed_community_service(Sophia)"
+    ],
+    "preds": {
+      "completed_core_curriculum": 1,
+      "passed_science_assessment": 1,
+      "qualified_for_advanced_courses": 1,
+      "completed_research_methodology": 1,
+      "eligible_for_international_program": 1,
+      "passed_language_proficiency": 1,
+      "completed_capstone_project": 1,
+      "awarded_honors_diploma": 1,
+      "completed_community_service": 1,
+      "qualifies_for_scholarship": 1,
+      "received_faculty_recommendation": 1
+    },
+    "consts": [
+      "Sophia"
+    ],
+    "stem": "Based on the above premises, which is the strongest conclusion?",
+    "options": {
+      "A": "Sophia qualifies for the university scholarship",
+      "B": "Sophia needs a faculty recommendation to qualify for the scholarship",
+      "C": "Sophia is eligible for the international program",
+      "D": "Sophia needs to pass the language proficiency exam to get an honors diploma"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_000_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (completed_core_curriculum(x) ∧ passed_science_assessment(x) → qualified_for_advanced_courses(x))",
+      "∀x (qualified_for_advanced_courses(x) ∧ completed_research_methodology(x) → eligible_for_international_program(x))",
+      "∀x (passed_language_proficiency(x) → eligible_for_international_program(x))",
+      "∀x (eligible_for_international_program(x) ∧ completed_capstone_project(x) → awarded_honors_diploma(x))",
+      "∀x (awarded_honors_diploma(x) ∧ completed_community_service(x) → qualifies_for_scholarship(x))",
+      "∀x (awarded_honors_diploma(x) ∧ received_faculty_recommendation(x) → qualifies_for_scholarship(x))",
+      "completed_core_curriculum(Sophia)",
+      "passed_science_assessment(Sophia)",
+      "completed_research_methodology(Sophia)",
+      "completed_capstone_project(Sophia)",
+      "completed_community_service(Sophia)"
+    ],
+    "preds": {
+      "completed_core_curriculum": 1,
+      "passed_science_assessment": 1,
+      "qualified_for_advanced_courses": 1,
+      "completed_research_methodology": 1,
+      "eligible_for_international_program": 1,
+      "passed_language_proficiency": 1,
+      "completed_capstone_project": 1,
+      "awarded_honors_diploma": 1,
+      "completed_community_service": 1,
+      "qualifies_for_scholarship": 1,
+      "received_faculty_recommendation": 1
+    },
+    "consts": [
+      "Sophia"
+    ],
+    "question": "Does Sophia qualify for the university scholarship, according to the premises?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_001_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (completed_required_courses(x) → eligible_for_graduation(x))",
+      "∀x (eligible_for_graduation(x) ∧ gpa_above_3_5(x) → graduates_with_honors(x))",
+      "∀x (graduates_with_honors(x) ∧ completed_thesis(x) → academic_distinction(x))",
+      "∀x (academic_distinction(x) → qualifies_for_fellowship(x))",
+      "completed_required_courses(John)",
+      "gpa_above_3_5(John)",
+      "completed_thesis(John)"
+    ],
+    "preds": {
+      "completed_required_courses": 1,
+      "eligible_for_graduation": 1,
+      "gpa_above_3_5": 1,
+      "graduates_with_honors": 1,
+      "completed_thesis": 1,
+      "academic_distinction": 1,
+      "qualifies_for_fellowship": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "stem": "Based on the above premises, which conclusion logically follows?",
+    "options": {
+      "A": "John qualifies for the graduate fellowship program",
+      "B": "John needs faculty recommendation for the fellowship",
+      "C": "John must complete an internship to qualify",
+      "D": "John’s GPA is insufficient for honors"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_001_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (completed_required_courses(x) → eligible_for_graduation(x))",
+      "∀x (eligible_for_graduation(x) ∧ gpa_above_3_5(x) → graduates_with_honors(x))",
+      "∀x (graduates_with_honors(x) ∧ completed_thesis(x) → academic_distinction(x))",
+      "∀x (academic_distinction(x) → qualifies_for_fellowship(x))",
+      "completed_required_courses(John)",
+      "gpa_above_3_5(John)",
+      "completed_thesis(John)"
+    ],
+    "preds": {
+      "completed_required_courses": 1,
+      "eligible_for_graduation": 1,
+      "gpa_above_3_5": 1,
+      "graduates_with_honors": 1,
+      "completed_thesis": 1,
+      "academic_distinction": 1,
+      "qualifies_for_fellowship": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "question": "Does John receive academic distinction, according to the premises?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_002_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (completed_pedagogical_training(x) → can_teach_undergraduate(x))",
+      "∀x (can_teach_undergraduate(x) ∧ holds_phd(x) → can_supervise_graduate(x))",
+      "∀x (can_supervise_graduate(x) ∧ has_at_least_three_publications(x) → can_serve_curriculum_committees(x))",
+      "∀x (can_serve_curriculum_committees(x) ∧ has_positive_evaluation(x) → can_propose_courses(x))",
+      "completed_pedagogical_training(John)",
+      "holds_phd(John)",
+      "has_at_least_three_publications(John)",
+      "has_positive_evaluation(John)"
+    ],
+    "preds": {
+      "completed_pedagogical_training": 1,
+      "can_teach_undergraduate": 1,
+      "holds_phd": 1,
+      "can_supervise_graduate": 1,
+      "has_at_least_three_publications": 1,
+      "can_serve_curriculum_committees": 1,
+      "has_positive_evaluation": 1,
+      "can_propose_courses": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "stem": "Based on the premises, what is the correct conclusion about Professor John?",
+    "options": {
+      "A": "He can teach undergraduate courses but cannot supervise graduates",
+      "B": "He can serve on curriculum committees but cannot propose courses",
+      "C": "He can propose new courses",
+      "D": "He needs more publications to serve on committees"
+    },
+    "gold": "C"
+  },
+  {
+    "id": "dev_002_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (completed_pedagogical_training(x) → can_teach_undergraduate(x))",
+      "∀x (can_teach_undergraduate(x) ∧ holds_phd(x) → can_supervise_graduate(x))",
+      "∀x (can_supervise_graduate(x) ∧ has_at_least_three_publications(x) → can_serve_curriculum_committees(x))",
+      "∀x (can_serve_curriculum_committees(x) ∧ has_positive_evaluation(x) → can_propose_courses(x))",
+      "completed_pedagogical_training(John)",
+      "holds_phd(John)",
+      "has_at_least_three_publications(John)",
+      "has_positive_evaluation(John)"
+    ],
+    "preds": {
+      "completed_pedagogical_training": 1,
+      "can_teach_undergraduate": 1,
+      "holds_phd": 1,
+      "can_supervise_graduate": 1,
+      "has_at_least_three_publications": 1,
+      "can_serve_curriculum_committees": 1,
+      "has_positive_evaluation": 1,
+      "can_propose_courses": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "question": "Does Professor John meet all requirements to propose new courses, according to the premises?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_003_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (taught_min_five_years(x) → eligible_extended_library(x))",
+      "∀x (eligible_extended_library(x) ∧ has_publications(x) → can_access_restricted_archives(x))",
+      "∀x (can_access_restricted_archives(x) ∧ completed_ethics_training(x) → can_submit_research_proposals(x))",
+      "∀x (can_submit_research_proposals(x) ∧ has_departmental_endorsement(x) → can_apply_collaborative_projects(x))",
+      "taught_min_five_years(John)",
+      "has_publications(John)",
+      "completed_ethics_training(John)",
+      "has_departmental_endorsement(John)"
+    ],
+    "preds": {
+      "taught_min_five_years": 1,
+      "eligible_extended_library": 1,
+      "has_publications": 1,
+      "can_access_restricted_archives": 1,
+      "completed_ethics_training": 1,
+      "can_submit_research_proposals": 1,
+      "has_departmental_endorsement": 1,
+      "can_apply_collaborative_projects": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "stem": "Based on the premises, what is the correct conclusion about Professor John?",
+    "options": {
+      "A": "He can access restricted archives but cannot submit proposals",
+      "B": "He can apply for collaborative research projects",
+      "C": "He needs more publications to access archives",
+      "D": "He is eligible for extended library access but cannot apply for projects"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "dev_003_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (taught_min_five_years(x) → eligible_extended_library(x))",
+      "∀x (eligible_extended_library(x) ∧ has_publications(x) → can_access_restricted_archives(x))",
+      "∀x (can_access_restricted_archives(x) ∧ completed_ethics_training(x) → can_submit_research_proposals(x))",
+      "∀x (can_submit_research_proposals(x) ∧ has_departmental_endorsement(x) → can_apply_collaborative_projects(x))",
+      "taught_min_five_years(John)",
+      "has_publications(John)",
+      "completed_ethics_training(John)",
+      "has_departmental_endorsement(John)"
+    ],
+    "preds": {
+      "taught_min_five_years": 1,
+      "eligible_extended_library": 1,
+      "has_publications": 1,
+      "can_access_restricted_archives": 1,
+      "completed_ethics_training": 1,
+      "can_submit_research_proposals": 1,
+      "has_departmental_endorsement": 1,
+      "can_apply_collaborative_projects": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "question": "Does the logical chain demonstrate that Professor John meets all requirements for collaborative research projects?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_004_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (passed_vehicle_inspection(x) ∧ has_appropriate_license(x) → can_transport_standard_goods(x))",
+      "∀x (can_transport_standard_goods(x) ∧ completed_hazmat_training(x) ∧ received_safety_endorsement(x) → can_transport_hazardous_materials(x))",
+      "∀x (can_transport_hazardous_materials(x) ∧ has_interstate_permit(x) → can_cross_state_lines(x))",
+      "passed_vehicle_inspection(John)",
+      "has_appropriate_license(John)",
+      "completed_hazmat_training(John)",
+      "¬received_safety_endorsement(John)",
+      "has_interstate_permit(John)"
+    ],
+    "preds": {
+      "passed_vehicle_inspection": 1,
+      "has_appropriate_license": 1,
+      "can_transport_standard_goods": 1,
+      "completed_hazmat_training": 1,
+      "received_safety_endorsement": 1,
+      "can_transport_hazardous_materials": 1,
+      "has_interstate_permit": 1,
+      "can_cross_state_lines": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "question": "Does John meet all requirements to cross state lines with hazardous cargo, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_005_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x ∀d (faculty_member(x) ∧ has_degree(x, d) ∧ higher(d, BA) → teach_undergrad(x))",
+      "∀x ∀d (faculty_member(x) ∧ has_degree(x, d) ∧ higher(d, MSc) → teach_graduate(x))",
+      "∀x (teach_graduate(x) → research_mentor(x))",
+      "∀a ∀b ∀c (higher(a, b) ∧ higher(b, c) → higher(a, c))",
+      "higher(MSc, BA)",
+      "higher(PhD, MSc)",
+      "faculty_member(dr_john)",
+      "has_degree(dr_john, PhD)"
+    ],
+    "preds": {
+      "faculty_member": 1,
+      "has_degree": 2,
+      "higher": 2,
+      "teach_undergrad": 1,
+      "teach_graduate": 1,
+      "research_mentor": 1
+    },
+    "consts": [
+      "BA",
+      "MSc",
+      "PhD",
+      "dr_john"
+    ],
+    "question": "Does Dr. John’s PhD qualification make him eligible to be a research mentor, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_006_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀c (well_structured(c) ∧ has_exercises(c) → enhances_engagement(c))",
+      "∀c (enhances_engagement(c) ∧ advanced_resources(c) → enhances_critical_thinking(c))",
+      "∀f (pedagogical_training(f) ∧ curriculum_development(f) → well_structured(curriculum))",
+      "pedagogical_training(faculty) ∧ curriculum_development(faculty)",
+      "has_exercises(curriculum)",
+      "advanced_resources(curriculum)"
+    ],
+    "preds": {
+      "well_structured": 1,
+      "has_exercises": 1,
+      "enhances_engagement": 1,
+      "advanced_resources": 1,
+      "enhances_critical_thinking": 1,
+      "pedagogical_training": 1,
+      "curriculum_development": 1
+    },
+    "consts": [
+      "curriculum",
+      "faculty"
+    ],
+    "stem": "Based on the premises, what can we conclude about the curriculum?",
+    "options": {
+      "A": "It enhances student engagement but not critical thinking",
+      "B": "It enhances critical thinking",
+      "C": "It needs more resources to enhance critical thinking",
+      "D": "It is well-structured but lacks exercises"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "dev_006_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀c (well_structured(c) ∧ has_exercises(c) → enhances_engagement(c))",
+      "∀c (enhances_engagement(c) ∧ advanced_resources(c) → enhances_critical_thinking(c))",
+      "∀f (pedagogical_training(f) ∧ curriculum_development(f) → well_structured(curriculum))",
+      "pedagogical_training(faculty) ∧ curriculum_development(faculty)",
+      "has_exercises(curriculum)",
+      "advanced_resources(curriculum)"
+    ],
+    "preds": {
+      "well_structured": 1,
+      "has_exercises": 1,
+      "enhances_engagement": 1,
+      "advanced_resources": 1,
+      "enhances_critical_thinking": 1,
+      "pedagogical_training": 1,
+      "curriculum_development": 1
+    },
+    "consts": [
+      "curriculum",
+      "faculty"
+    ],
+    "question": "Does the combination of faculty priorities and curriculum features lead to enhanced critical thinking, according to the premises?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_007_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (complete(x, A) → enroll(x, B))",
+      "∀x (enroll(x, B) ∧ pass(x, B) → enroll(x, C))",
+      "∀x (enroll(x, C) → eligible_internship(x))",
+      "complete(david, A)",
+      "enroll(david, B) ∧ pass(david, B)"
+    ],
+    "preds": {
+      "complete": 2,
+      "enroll": 2,
+      "pass": 2,
+      "eligible_internship": 1
+    },
+    "consts": [
+      "A",
+      "B",
+      "C",
+      "david"
+    ],
+    "stem": "Based on the prerequisites, what is David’s current eligibility status?",
+    "options": {
+      "A": "Eligible for Course C but not the internship",
+      "B": "Eligible for the internship program",
+      "C": "Needs to pass Course B first",
+      "D": "Only eligible for Course B"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "dev_007_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (complete(x, A) → enroll(x, B))",
+      "∀x (enroll(x, B) ∧ pass(x, B) → enroll(x, C))",
+      "∀x (enroll(x, C) → eligible_internship(x))",
+      "complete(david, A)",
+      "enroll(david, B) ∧ pass(david, B)"
+    ],
+    "preds": {
+      "complete": 2,
+      "enroll": 2,
+      "pass": 2,
+      "eligible_internship": 1
+    },
+    "consts": [
+      "A",
+      "B",
+      "C",
+      "david"
+    ],
+    "question": "Does the logical progression demonstrate that David meets all requirements for the internship?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_008_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "safety_orientation(Alex)",
+      "membership_duration(Alex) = 8",
+      "paid_annual_fee(Alex)",
+      "∀x (valid_membership(x) ∧ safety_orientation(x) → use_equipment(x))",
+      "∀x (use_equipment(x) ∧ has_trainer(x) → book_training(x))",
+      "∀x (membership_duration(x) ≥ 6 → eligible_trainer(x))",
+      "∀x (paid_annual_fee(x) → valid_membership(x))"
+    ],
+    "preds": {
+      "safety_orientation": 1,
+      "membership_duration": 1,
+      "paid_annual_fee": 1,
+      "valid_membership": 1,
+      "use_equipment": 1,
+      "has_trainer": 1,
+      "book_training": 1,
+      "eligible_trainer": 1
+    },
+    "consts": [
+      "Alex"
+    ],
+    "stem": "Based on Alex's status, which statement is correct?",
+    "options": {
+      "A": "Alex can use equipment but cannot book training without a trainer",
+      "B": "Alex can book personal training sessions if assigned a trainer",
+      "C": "Alex needs a longer membership duration",
+      "D": "Alex must pay additional fees"
+    },
+    "gold": "C"
+  },
+  {
+    "id": "dev_008_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "safety_orientation(Alex)",
+      "membership_duration(Alex) = 8",
+      "paid_annual_fee(Alex)",
+      "∀x (valid_membership(x) ∧ safety_orientation(x) → use_equipment(x))",
+      "∀x (use_equipment(x) ∧ has_trainer(x) → book_training(x))",
+      "∀x (membership_duration(x) ≥ 6 → eligible_trainer(x))",
+      "∀x (paid_annual_fee(x) → valid_membership(x))"
+    ],
+    "preds": {
+      "safety_orientation": 1,
+      "membership_duration": 1,
+      "paid_annual_fee": 1,
+      "valid_membership": 1,
+      "use_equipment": 1,
+      "has_trainer": 1,
+      "book_training": 1,
+      "eligible_trainer": 1
+    },
+    "consts": [
+      "Alex"
+    ],
+    "question": "Does Alex meet all requirements for booking training sessions, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_009_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (active_status(x) ∧ completed_courses(x) ≥ 5 → eligible_advanced(x))",
+      "∀x (eligible_advanced(x) → requires_approval(x))",
+      "active_status(sarah)",
+      "completed_courses(sarah) = 4",
+      "has_approval(sarah)"
+    ],
+    "preds": {
+      "active_status": 1,
+      "completed_courses": 1,
+      "eligible_advanced": 1,
+      "requires_approval": 1,
+      "has_approval": 1
+    },
+    "consts": [
+      "sarah"
+    ],
+    "stem": "Based on the requirements, which statement about Sarah is correct?",
+    "options": {
+      "A": "She can take advanced classes because she has approval",
+      "B": "She cannot take advanced classes due to insufficient completed courses",
+      "C": "She is eligible but lacks approval",
+      "D": "Her active status alone qualifies her"
+    },
+    "gold": "D"
+  },
+  {
+    "id": "dev_009_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (active_status(x) ∧ completed_courses(x) ≥ 5 → eligible_advanced(x))",
+      "∀x (eligible_advanced(x) → requires_approval(x))",
+      "active_status(sarah)",
+      "completed_courses(sarah) = 4",
+      "has_approval(sarah)"
+    ],
+    "preds": {
+      "active_status": 1,
+      "completed_courses": 1,
+      "eligible_advanced": 1,
+      "requires_approval": 1,
+      "has_approval": 1
+    },
+    "consts": [
+      "sarah"
+    ],
+    "question": "Does Sarah meet all requirements to take advanced classes, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_010_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (has_degree(x, PhD) → teach_graduate(x))",
+      "higher(PhD, MSc)",
+      "∀x ∀d (higher(d, MSc) ∧ has_degree(x, d) → supervise_masters(x))",
+      "∀x (teach_graduate(x) → supervise_research(x))",
+      "has_degree(John, PhD)"
+    ],
+    "preds": {
+      "has_degree": 2,
+      "teach_graduate": 1,
+      "higher": 2,
+      "supervise_masters": 1,
+      "supervise_research": 1
+    },
+    "consts": [
+      "John",
+      "MSc",
+      "PhD"
+    ],
+    "question": "Can Professor John supervise graduate-level research based on his PhD qualification, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_011_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (has_degree(x, MSc) → teach_undergrad(x))",
+      "∀x ∀d (higher(d, MSc) ∧ has_degree(x, d) → teach_undergrad(x))",
+      "higher(PhD, MSc)",
+      "higher(MSc, BSc)",
+      "∀a ∀b ∀c (higher(a, b) ∧ higher(b, c) → higher(a, c))",
+      "∀x (department_head(x) → ∃d (has_degree(x, d) ∧ higher(d, BSc)))",
+      "department_head(John) ∧ has_degree(John, PhD)"
+    ],
+    "preds": {
+      "has_degree": 2,
+      "teach_undergrad": 1,
+      "higher": 2,
+      "department_head": 1
+    },
+    "consts": [
+      "BSc",
+      "John",
+      "MSc",
+      "PhD"
+    ],
+    "question": "Can Dr. John teach undergraduate courses, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_012_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x ∀h (clinical_hours(x, h) ∧ h ≥ 500 → advanced_practice(x))",
+      "clinical_hours(john, 600)",
+      "registered_nurse(john)",
+      "∀x (registered_nurse(x) ∧ advanced_practice(x) → can_prescribe(x))"
+    ],
+    "preds": {
+      "clinical_hours": 2,
+      "advanced_practice": 1,
+      "registered_nurse": 1,
+      "can_prescribe": 1
+    },
+    "consts": [
+      "john"
+    ],
+    "stem": "Based on Nurse John's qualifications, which statement is correct?",
+    "options": {
+      "A": "He can prescribe medication",
+      "B": "He needs more clinical hours",
+      "C": "He isn't registered",
+      "D": "He can't prescribe without additional certification"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_012_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x ∀h (clinical_hours(x, h) ∧ h ≥ 500 → advanced_practice(x))",
+      "clinical_hours(john, 600)",
+      "registered_nurse(john)",
+      "∀x (registered_nurse(x) ∧ advanced_practice(x) → can_prescribe(x))"
+    ],
+    "preds": {
+      "clinical_hours": 2,
+      "advanced_practice": 1,
+      "registered_nurse": 1,
+      "can_prescribe": 1
+    },
+    "consts": [
+      "john"
+    ],
+    "question": "Can Nurse John prescribe medication, according to the premises?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_013_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (science_program(x) ∧ passed(x, Chem101) → can_enroll(x, OrganicChem))",
+      "∀x (enrolled(x, OrganicChem) ∧ completed(x, LabSafety) → lab_access(x))",
+      "∀x (completed(x, OrganicChem) → can_take(x, Biochemistry))",
+      "∀a ∀b ∀c (prereq(a, b) ∧ prereq(b, c) → prereq(a, c))",
+      "science_program(Minh)",
+      "passed(Minh, Chem101)",
+      "completed(Minh, OrganicChem)",
+      "completed(Minh, LabSafety)"
+    ],
+    "preds": {
+      "science_program": 1,
+      "passed": 2,
+      "can_enroll": 2,
+      "enrolled": 2,
+      "completed": 2,
+      "lab_access": 1,
+      "can_take": 2,
+      "prereq": 2
+    },
+    "consts": [
+      "Biochemistry",
+      "Chem101",
+      "LabSafety",
+      "Minh",
+      "OrganicChem"
+    ],
+    "question": "Does Minh qualify to take Biochemistry based on her completed coursework, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_014_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (UpdateEmail(x))",
+      "∀x (Trained(x))",
+      "∀x (UpdateEmail(x) → Paid(x))",
+      "∀x (Questionnaire(x))",
+      "∀x (SubmittedPaper(x))",
+      "∀x (UpdateEmail(x) → Registered(x))"
+    ],
+    "preds": {
+      "UpdateEmail": 1,
+      "Trained": 1,
+      "Paid": 1,
+      "Questionnaire": 1,
+      "SubmittedPaper": 1,
+      "Registered": 1
+    },
+    "consts": [],
+    "question": "Have all employees paid?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_014_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (UpdateEmail(x))",
+      "∀x (Trained(x))",
+      "∀x (UpdateEmail(x) → Paid(x))",
+      "∀x (Questionnaire(x))",
+      "∀x (SubmittedPaper(x))",
+      "∀x (UpdateEmail(x) → Registered(x))"
+    ],
+    "preds": {
+      "UpdateEmail": 1,
+      "Trained": 1,
+      "Paid": 1,
+      "Questionnaire": 1,
+      "SubmittedPaper": 1,
+      "Registered": 1
+    },
+    "consts": [],
+    "question": "Are all employees registered?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_015_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ResearchBackground(x) → StrongQualifications(x))",
+      "∀x (StrongQualifications(x) → SeniorRoleSuitability(x))",
+      "∀x (DevelopmentProgram(x))",
+      "∀x (ResearchBackground(x))",
+      "∀x (PromotionEligible(x) → Bonus(x))",
+      "∀x (PromotionEligible(x))"
+    ],
+    "preds": {
+      "ResearchBackground": 1,
+      "StrongQualifications": 1,
+      "SeniorRoleSuitability": 1,
+      "DevelopmentProgram": 1,
+      "PromotionEligible": 1,
+      "Bonus": 1
+    },
+    "consts": [],
+    "question": "Do all employees receive a bonus?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_015_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ResearchBackground(x) → StrongQualifications(x))",
+      "∀x (StrongQualifications(x) → SeniorRoleSuitability(x))",
+      "∀x (DevelopmentProgram(x))",
+      "∀x (ResearchBackground(x))",
+      "∀x (PromotionEligible(x) → Bonus(x))",
+      "∀x (PromotionEligible(x))"
+    ],
+    "preds": {
+      "ResearchBackground": 1,
+      "StrongQualifications": 1,
+      "SeniorRoleSuitability": 1,
+      "DevelopmentProgram": 1,
+      "PromotionEligible": 1,
+      "Bonus": 1
+    },
+    "consts": [],
+    "question": "Are all employees suitable for a senior role?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_016_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀s (study(s, quantum_mechanics) ≥ 15 → understand(s, superposition))",
+      "∀s (understand(s, superposition) → explain(s, quantum_measurement))",
+      "∀s (explain(s, quantum_measurement) → write_paper(s) ∨ give_presentation(s))",
+      "∀s (¬give_presentation(s) → write_paper(s))",
+      "∀s (study(s, quantum_mechanics) < 8 → struggle(s, superposition))",
+      "∀s (professor_requires(s, presentation) → give_presentation(s) ∨ justified_reason(s))",
+      "∀s (write_paper(s) ∧ original_work(s) → academic_recognition(s))",
+      "∀s (academic_recognition(s) ∧ field(s, quantum_mechanics) → qualify_scholarship(s))",
+      "∀e (experiment(e, entanglement) → ∀s (must_analyze(s, e)))",
+      "∀s (¬write_paper(s) ∧ ¬give_presentation(s) → fail(s, quantum_mechanics))"
+    ],
+    "preds": {
+      "study": 2,
+      "understand": 2,
+      "explain": 2,
+      "write_paper": 1,
+      "give_presentation": 1,
+      "struggle": 2,
+      "professor_requires": 2,
+      "justified_reason": 1,
+      "original_work": 1,
+      "academic_recognition": 1,
+      "field": 2,
+      "qualify_scholarship": 1,
+      "experiment": 2,
+      "must_analyze": 2,
+      "fail": 2
+    },
+    "consts": [
+      "entanglement",
+      "presentation",
+      "quantum_measurement",
+      "quantum_mechanics",
+      "superposition"
+    ],
+    "question": "Is producing original research while avoiding presentations sufficient to qualify for a scholarship, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_017_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀t (perceived_effort_gap(t) → procrastination(t))",
+      "∀t (has_deadline(t) → more_likely_complete_on_time(t))",
+      "∀s (uses_active_recall(s) → retains_more(s))",
+      "∀p (uses_pomodoro(p) → increased_focus(p))",
+      "∀t (public_commitment(t) → more_likely_complete(t))",
+      "∀t (large_task(t) → reduce_resistance(break_into_steps(t)))",
+      "∀s (sufficient_sleep(s) → better_memory_consolidation(s))",
+      "∀s (high_stress(s) → decreased_cognitive_performance(s))",
+      "∀s (prioritizes_urgent(s) → learning_suffers(s))",
+      "∀p (sees_progress(p) → increased_motivation(p))"
+    ],
+    "preds": {
+      "perceived_effort_gap": 1,
+      "procrastination": 1,
+      "has_deadline": 1,
+      "more_likely_complete_on_time": 1,
+      "uses_active_recall": 1,
+      "retains_more": 1,
+      "uses_pomodoro": 1,
+      "increased_focus": 1,
+      "public_commitment": 1,
+      "more_likely_complete": 1,
+      "large_task": 1,
+      "reduce_resistance": 1,
+      "break_into_steps": 1,
+      "sufficient_sleep": 1,
+      "better_memory_consolidation": 1,
+      "high_stress": 1,
+      "decreased_cognitive_performance": 1,
+      "prioritizes_urgent": 1,
+      "learning_suffers": 1,
+      "sees_progress": 1,
+      "increased_motivation": 1
+    },
+    "consts": [],
+    "question": "Which premises directly support the conclusion about decreased learning efficiency?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_018_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬engage(x) → ¬understand(x))",
+      "∀x (complete(x))",
+      "∃x (enrolled(x))",
+      "∃x (understand(x))",
+      "∀x (attend(x) → complete(x))",
+      "∀x (¬engage(x) → ¬attend(x))",
+      "∃x (enrolled(x) → (attend(x) → complete(x)))",
+      "∀x (complete(x) → attend(x))",
+      "∀x (¬complete(x) → ¬understand(x))",
+      "∀x (engage(x) → achieve(x))"
+    ],
+    "preds": {
+      "engage": 1,
+      "understand": 1,
+      "complete": 1,
+      "enrolled": 1,
+      "attend": 1,
+      "achieve": 1
+    },
+    "consts": [],
+    "question": "According to the above premises, is the following statement true?\nStatement: All students attend lectures regularly.",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_019_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬Motivated(x) → ¬Pass(x))",
+      "∀x (Submit(x))",
+      "∃x (Registered(x))",
+      "∃x (Pass(x))",
+      "∀x (Participate(x) → Submit(x))",
+      "∀x (¬Motivated(x) → ¬Participate(x))",
+      "∀x (Submit(x) → Pass(x))",
+      "∀x (Registered(x) → Motivated(x))",
+      "∀x (Pass(x) → Graduate(x))",
+      "∀x (Graduate(x) → Success(x))"
+    ],
+    "preds": {
+      "Motivated": 1,
+      "Pass": 1,
+      "Submit": 1,
+      "Registered": 1,
+      "Participate": 1,
+      "Graduate": 1,
+      "Success": 1
+    },
+    "consts": [],
+    "question": "According to the premises, is the following statement true?\nStatement: If a student is registered for an advanced course, they will achieve success.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_020_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬Practice(x) → ¬Solve(x))",
+      "∀x (Attend(x))",
+      "∃x (Enrolled(x))",
+      "∃x (Solve(x))",
+      "∀x (AskQuestions(x) → Attend(x))",
+      "∀x (¬Practice(x) → ¬AskQuestions(x))",
+      "∀x (Solve(x) → Pass(x))",
+      "∀x (Enrolled(x) → Motivated(x))",
+      "∀x (Pass(x) → Graduate(x))",
+      "∀x (Graduate(x) → Excel(x))"
+    ],
+    "preds": {
+      "Practice": 1,
+      "Solve": 1,
+      "Attend": 1,
+      "Enrolled": 1,
+      "AskQuestions": 1,
+      "Pass": 1,
+      "Motivated": 1,
+      "Graduate": 1,
+      "Excel": 1
+    },
+    "consts": [],
+    "question": "According to the premises, is the following statement true?\nStatement: If a student passes the math exam, they will excel in mathematics.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_021_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬Hardworking(x) → ¬Successful(x))",
+      "∀x (Punctual(x))",
+      "∃x (Experienced(x))",
+      "∃x (Successful(x))",
+      "∀x (Responsible(x) → Punctual(x))",
+      "∀x (¬Hardworking(x) → ¬Responsible(x))",
+      "∀x (Efficient(x) → Promoted(x))",
+      "∀x (Experienced(x) → Hardworking(x))",
+      "∀x (Promoted(x) → Recognized(x))",
+      "∀x (Recognized(x) → Leader(x))"
+    ],
+    "preds": {
+      "Hardworking": 1,
+      "Successful": 1,
+      "Punctual": 1,
+      "Experienced": 1,
+      "Responsible": 1,
+      "Efficient": 1,
+      "Promoted": 1,
+      "Recognized": 1,
+      "Leader": 1
+    },
+    "consts": [],
+    "question": "According to the premises, is the following statement true?\nStatement: If a person is promoted, they will become a leader in their organization.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_022_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (HasGPA(x))",
+      "∀x (¬AttendsLectures(x) → ¬ImprovesGPA(x))",
+      "∀x (SubmitsAssignments(x) → ImprovesGPA(x))",
+      "∃x (HonorRoll(x))",
+      "∀x (HighGPA(x) → EligibleForScholarship(x))",
+      "∀x (HighGPA(x) → HonorRoll(x))",
+      "∀x ((HighGPA(x) → HonorRoll(x)) → (AttendsLectures(x) → ImprovesGPA(x)))",
+      "∃x (AttendsLectures(x))",
+      "∃x (EligibleForScholarship(x))",
+      "∀x (HonorRoll(x) → HighGPA(x))"
+    ],
+    "preds": {
+      "HasGPA": 1,
+      "AttendsLectures": 1,
+      "ImprovesGPA": 1,
+      "SubmitsAssignments": 1,
+      "HonorRoll": 1,
+      "HighGPA": 1,
+      "EligibleForScholarship": 1
+    },
+    "consts": [],
+    "question": "According to the premises, is the following statement true?\nStatement: There exists at least one student on the honor roll who is eligible for a scholarship.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_023_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ImprovesGrades(x) → HighGrades(x))",
+      "∀x (HighGrades(x) → ScholarshipEligible(x))",
+      "∀x (HighGrades(x) → HighAchiever(x))",
+      "∀x (AttendsLectures(x) → UnderstandsMaterial(x))",
+      "∀x (UnderstandsMaterial(x) → PerformsWellExams(x))",
+      "∀x (ScholarshipEligible(x) → ReducedTuitionFee(x))",
+      "∀x (ReducedTuitionFee(x) → LessFinancialBurden(x))",
+      "∀x (LessFinancialBurden(x) → MoreStudyTime(x))",
+      "∀x (MoreStudyTime(x) → ImprovesGrades(x))"
+    ],
+    "preds": {
+      "ImprovesGrades": 1,
+      "HighGrades": 1,
+      "ScholarshipEligible": 1,
+      "HighAchiever": 1,
+      "AttendsLectures": 1,
+      "UnderstandsMaterial": 1,
+      "PerformsWellExams": 1,
+      "ReducedTuitionFee": 1,
+      "LessFinancialBurden": 1,
+      "MoreStudyTime": 1
+    },
+    "consts": [],
+    "question": "Is the following statement true according to the premises?\nStatement: There exists a positive feedback loop where improved grades lead to scholarship eligibility which leads to more study time and further grade improvement.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_024_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AttendsLectures(x) → UnderstandsMaterial(x))",
+      "∀x (UnderstandsMaterial(x) → PerformsWellExams(x))",
+      "∀x (PerformsWellExams(x) → HighGPA(x))",
+      "∀x (HighGPA(x) → AcademicAwardsEligible(x))",
+      "∀x (AcademicAwardsEligible(x) → FinancialBenefits(x))",
+      "∀x (ParticipatesResearch(x) → GainsPracticalExperience(x))",
+      "∀x (GainsPracticalExperience(x) → HigherChanceInternship(x))",
+      "∀x (SecuresInternship(x) → ImprovesJobProspects(x))",
+      "∀x (NetworksProfessors(x) → StrongRecommendationLetters(x))",
+      "∀x (StrongRecommendationLetters(x) → BetterGraduateSchoolOpportunities(x))",
+      "∀x (BetterGraduateSchoolOpportunities(x) → CanPursueAdvancedEducation(x))",
+      "∀x (CanPursueAdvancedEducation(x) → IncreasesEarningPotential(x))"
+    ],
+    "preds": {
+      "AttendsLectures": 1,
+      "UnderstandsMaterial": 1,
+      "PerformsWellExams": 1,
+      "HighGPA": 1,
+      "AcademicAwardsEligible": 1,
+      "FinancialBenefits": 1,
+      "ParticipatesResearch": 1,
+      "GainsPracticalExperience": 1,
+      "HigherChanceInternship": 1,
+      "SecuresInternship": 1,
+      "ImprovesJobProspects": 1,
+      "NetworksProfessors": 1,
+      "StrongRecommendationLetters": 1,
+      "BetterGraduateSchoolOpportunities": 1,
+      "CanPursueAdvancedEducation": 1,
+      "IncreasesEarningPotential": 1
+    },
+    "consts": [],
+    "question": "Does attending lectures initiate a causal chain leading to increased earning potential, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_025_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AppliesInternships(x) → ChanceSecuresInternship(x))",
+      "∀x (SecuresInternship(x) → GainsPracticalExperience(x))",
+      "∀x (GainsPracticalExperience(x) → ImprovesJobProspects(x))",
+      "∀x (PerformsWellInternship(x) → MayReceiveFullTimeJob(x))",
+      "∀x (ReceivesFullTimeJob(x) → SmoothWorkforceTransition(x))",
+      "∀x (MultipleInternships(x) → BuildsStrongResume(x))",
+      "∀x (BuildsStrongResume(x) → HigherChanceGettingHired(x))",
+      "∀x (IndustryConnections(x) → HigherChanceSecuringInternship(x))",
+      "∀x (HasMentor(x) → ReceivesCareerGuidance(x))",
+      "∀x (ReceivesCareerGuidance(x) → MakesInformedCareerDecisions(x))",
+      "∀x (MakesInformedCareerDecisions(x) → BetterCareerGrowth(x))",
+      "∀x (BetterCareerGrowth(x) → IncreasesEarningPotential(x))"
+    ],
+    "preds": {
+      "AppliesInternships": 1,
+      "ChanceSecuresInternship": 1,
+      "SecuresInternship": 1,
+      "GainsPracticalExperience": 1,
+      "ImprovesJobProspects": 1,
+      "PerformsWellInternship": 1,
+      "MayReceiveFullTimeJob": 1,
+      "ReceivesFullTimeJob": 1,
+      "SmoothWorkforceTransition": 1,
+      "MultipleInternships": 1,
+      "BuildsStrongResume": 1,
+      "HigherChanceGettingHired": 1,
+      "IndustryConnections": 1,
+      "HigherChanceSecuringInternship": 1,
+      "HasMentor": 1,
+      "ReceivesCareerGuidance": 1,
+      "MakesInformedCareerDecisions": 1,
+      "BetterCareerGrowth": 1,
+      "IncreasesEarningPotential": 1
+    },
+    "consts": [],
+    "question": "Is there a logical chain from applying for internships to increasing one’s earning potential, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_026_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (BuildsStrongResume(x) → HigherChanceJob(x))",
+      "∀x (AttendsCareerWorkshops(x) → ImprovesJobApplicationSkills(x))",
+      "∀x (ImprovesJobApplicationSkills(x) → PerformsBetterInterviews(x))",
+      "∀x (PerformsBetterInterviews(x) → HigherChanceGettingHired(x))",
+      "∀x (ParticipatesInternships(x) → GainsWorkExperience(x))",
+      "∀x (GainsWorkExperience(x) → EnhancesEmployability(x))",
+      "∀x (HasNetworkingSkills(x) → ConnectsPotentialEmployers(x))",
+      "∀x (ConnectsPotentialEmployers(x) → ReceivesJobOpportunities(x))",
+      "∀x (HasCareerMentor(x) → ReceivesCareerGuidance(x))",
+      "∀x (ReceivesCareerGuidance(x) → MakesInformedCareerChoices(x))",
+      "∀x (MakesInformedCareerChoices(x) → BetterCareerGrowth(x))",
+      "∀x (BetterCareerGrowth(x) → AchievesFinancialStability(x))"
+    ],
+    "preds": {
+      "BuildsStrongResume": 1,
+      "HigherChanceJob": 1,
+      "AttendsCareerWorkshops": 1,
+      "ImprovesJobApplicationSkills": 1,
+      "PerformsBetterInterviews": 1,
+      "HigherChanceGettingHired": 1,
+      "ParticipatesInternships": 1,
+      "GainsWorkExperience": 1,
+      "EnhancesEmployability": 1,
+      "HasNetworkingSkills": 1,
+      "ConnectsPotentialEmployers": 1,
+      "ReceivesJobOpportunities": 1,
+      "HasCareerMentor": 1,
+      "ReceivesCareerGuidance": 1,
+      "MakesInformedCareerChoices": 1,
+      "BetterCareerGrowth": 1,
+      "AchievesFinancialStability": 1
+    },
+    "consts": [],
+    "question": "Is there a logical path from attending career workshops to achieving financial stability, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_027_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (ReceivesFinancialAid(x))",
+      "∀x (Student(x) → CanApplyFinancialAid(x))",
+      "∀x (LowFamilyIncome(x) → QualifiesNeedBasedAid(x))",
+      "∀x (¬LowFamilyIncome(x) → ¬QualifiesNeedBasedAid(x))",
+      "∀x (Student(x) → CanSeekFinancialAidCounseling(x))",
+      "∀x (AppliesFinancialAid(x) → IncreasesChanceFinancialSupport(x))",
+      "∀x (ReceivesFinancialAid(x) → ReducedTuitionBurden(x))",
+      "∀x (ReducedTuitionBurden(x) → LessFinancialStress(x))",
+      "∀x (LessFinancialStress(x) → BetterStudyFocus(x))",
+      "∀x (BetterStudyFocus(x) → ImprovesAcademicPerformance(x))",
+      "∀x (ImprovesAcademicPerformance(x) → EligibleMeritScholarship(x))",
+      "∀x (¬ReceivesFinancialAid(x) → MayTakeStudentLoans(x))"
+    ],
+    "preds": {
+      "ReceivesFinancialAid": 1,
+      "Student": 1,
+      "CanApplyFinancialAid": 1,
+      "LowFamilyIncome": 1,
+      "QualifiesNeedBasedAid": 1,
+      "CanSeekFinancialAidCounseling": 1,
+      "AppliesFinancialAid": 1,
+      "IncreasesChanceFinancialSupport": 1,
+      "ReducedTuitionBurden": 1,
+      "LessFinancialStress": 1,
+      "BetterStudyFocus": 1,
+      "ImprovesAcademicPerformance": 1,
+      "EligibleMeritScholarship": 1,
+      "MayTakeStudentLoans": 1
+    },
+    "consts": [],
+    "question": "Based on the premises, is the following rule enforced?\nRule: If a student applies for financial aid, and they have a low family income, they increase their chances of receiving support and reducing tuition burden.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_028_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (LearningPython(x))",
+      "∀x (Student(x) → AccessPythonResources(x))",
+      "∀x (PracticesPython(x) → ImprovesCodingSkills(x))",
+      "∀x (¬PracticesPython(x) → ¬ImprovesCodingSkills(x))",
+      "∀x (Student(x) → CanJoinCodingChallenges(x))",
+      "∀x (SolvesChallenges(x) → GainsProblemSolvingSkills(x))",
+      "∀x (GainsProblemSolvingSkills(x) → ProficientPython(x))",
+      "∀x (ProficientPython(x) → QualifiesInternship(x))",
+      "∀x (GetsInternship(x) → GainsRealWorldExperience(x))",
+      "∀x (GainsRealWorldExperience(x) → ImprovesJobProspects(x))",
+      "∀x (¬PracticesCoding(x) → StrugglesTechnicalInterviews(x))",
+      "∀x (ParticipatesOpenSource(x) → BuildsStrongPortfolio(x))"
+    ],
+    "preds": {
+      "LearningPython": 1,
+      "Student": 1,
+      "AccessPythonResources": 1,
+      "PracticesPython": 1,
+      "ImprovesCodingSkills": 1,
+      "CanJoinCodingChallenges": 1,
+      "SolvesChallenges": 1,
+      "GainsProblemSolvingSkills": 1,
+      "ProficientPython": 1,
+      "QualifiesInternship": 1,
+      "GetsInternship": 1,
+      "GainsRealWorldExperience": 1,
+      "ImprovesJobProspects": 1,
+      "PracticesCoding": 1,
+      "StrugglesTechnicalInterviews": 1,
+      "ParticipatesOpenSource": 1,
+      "BuildsStrongPortfolio": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the statement true?\nStatement: If a student never practices coding, they will still become proficient in Python.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_029_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ConnectedToNetwork(x))",
+      "∀x (SensorEnabled(x))",
+      "∃x (RobustInOutdoorConditions(x))",
+      "∀x (¬ConnectedToNetwork(x) → ¬RobustInOutdoorConditions(x))",
+      "∀x (¬ProvidesAccurateData(x) → ¬FieldTested(x))",
+      "∀x (¬ProvidesAccurateData(x) → ¬ConnectedToNetwork(x))",
+      "∀x (¬FieldTested(x) → ¬EnergyEfficient(x))",
+      "∀x ((¬ConnectedToNetwork(x) → ¬RobustInOutdoorConditions(x)) → ∀y (SensorEnabled(y)))",
+      "∀x (¬SensorEnabled(x) → ¬ConnectedToNetwork(x))",
+      "∀x (ProvidesAccurateData(x) → RobustInOutdoorConditions(x))"
+    ],
+    "preds": {
+      "ConnectedToNetwork": 1,
+      "SensorEnabled": 1,
+      "RobustInOutdoorConditions": 1,
+      "ProvidesAccurateData": 1,
+      "FieldTested": 1,
+      "EnergyEfficient": 1
+    },
+    "consts": [],
+    "question": "Does every IoT device provide accurate data?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_029_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ConnectedToNetwork(x))",
+      "∀x (SensorEnabled(x))",
+      "∃x (RobustInOutdoorConditions(x))",
+      "∀x (¬ConnectedToNetwork(x) → ¬RobustInOutdoorConditions(x))",
+      "∀x (¬ProvidesAccurateData(x) → ¬FieldTested(x))",
+      "∀x (¬ProvidesAccurateData(x) → ¬ConnectedToNetwork(x))",
+      "∀x (¬FieldTested(x) → ¬EnergyEfficient(x))",
+      "∀x ((¬ConnectedToNetwork(x) → ¬RobustInOutdoorConditions(x)) → ∀y (SensorEnabled(y)))",
+      "∀x (¬SensorEnabled(x) → ¬ConnectedToNetwork(x))",
+      "∀x (ProvidesAccurateData(x) → RobustInOutdoorConditions(x))"
+    ],
+    "preds": {
+      "ConnectedToNetwork": 1,
+      "SensorEnabled": 1,
+      "RobustInOutdoorConditions": 1,
+      "ProvidesAccurateData": 1,
+      "FieldTested": 1,
+      "EnergyEfficient": 1
+    },
+    "consts": [],
+    "question": "Are all IoT devices energy-efficient?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_030_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Engaging(x) → Stable(x))",
+      "∀x (¬Stable(x) → ¬Smooth(x))",
+      "∀x (¬Tested(x) → ¬Engaging(x))",
+      "∀x (Stable(x) → Smooth(x))",
+      "∃x (Engaging(x))",
+      "∀x (Performance(x) → Tested(x))",
+      "∀x (Smooth(x))",
+      "∀x ((¬Tested(x) → ¬Engaging(x)) → ¬∀y (Engaging(y) → Stable(y)))",
+      "¬(∃x (Performance(x)) → ∃x (Engaging(x)))",
+      "∀x (Smooth(x) → Performance(x))",
+      "∀x (Stable(x))",
+      "∀x (Performance(x))",
+      "∀x (¬Graphical(x) → ¬Engaging(x))",
+      "∀x (Performance(x) → Stable(x))"
+    ],
+    "preds": {
+      "Engaging": 1,
+      "Stable": 1,
+      "Smooth": 1,
+      "Tested": 1,
+      "Performance": 1,
+      "Graphical": 1
+    },
+    "consts": [],
+    "question": "Are all VR games thoroughly tested?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_030_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Engaging(x) → Stable(x))",
+      "∀x (¬Stable(x) → ¬Smooth(x))",
+      "∀x (¬Tested(x) → ¬Engaging(x))",
+      "∀x (Stable(x) → Smooth(x))",
+      "∃x (Engaging(x))",
+      "∀x (Performance(x) → Tested(x))",
+      "∀x (Smooth(x))",
+      "∀x ((¬Tested(x) → ¬Engaging(x)) → ¬∀y (Engaging(y) → Stable(y)))",
+      "¬(∃x (Performance(x)) → ∃x (Engaging(x)))",
+      "∀x (Smooth(x) → Performance(x))",
+      "∀x (Stable(x))",
+      "∀x (Performance(x))",
+      "∀x (¬Graphical(x) → ¬Engaging(x))",
+      "∀x (Performance(x) → Stable(x))"
+    ],
+    "preds": {
+      "Engaging": 1,
+      "Stable": 1,
+      "Smooth": 1,
+      "Tested": 1,
+      "Performance": 1,
+      "Graphical": 1
+    },
+    "consts": [],
+    "question": "Is the following statement true? \"If a VR game is not thoroughly tested, then it is not engaging, which means any engaging VR game is stable.\"",
+    "gold": "No"
+  },
+  {
+    "id": "dev_031_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (DetectsAttack(x) → Secure(x))",
+      "∀x (¬Secure(x) → ¬DetectsAttack(x))",
+      "∃x (¬DetectsAttack(x))",
+      "∀x (MachineLearning(x))",
+      "∀x (MachineLearning(x) → DetectsAttack(x))",
+      "∃x (MachineLearning(x) ∧ ¬Secure(x))",
+      "∀x (MachineLearning(x) ∧ ¬DetectsAttack(x) → ¬Secure(x))",
+      "∀x (MachineLearning(x) ∧ DetectsAttack(x) → Secure(x))"
+    ],
+    "preds": {
+      "DetectsAttack": 1,
+      "Secure": 1,
+      "MachineLearning": 1
+    },
+    "consts": [],
+    "question": "Are all biometric systems secure?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_031_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (DetectsAttack(x) → Secure(x))",
+      "∀x (¬Secure(x) → ¬DetectsAttack(x))",
+      "∃x (¬DetectsAttack(x))",
+      "∀x (MachineLearning(x))",
+      "∀x (MachineLearning(x) → DetectsAttack(x))",
+      "∃x (MachineLearning(x) ∧ ¬Secure(x))",
+      "∀x (MachineLearning(x) ∧ ¬DetectsAttack(x) → ¬Secure(x))",
+      "∀x (MachineLearning(x) ∧ DetectsAttack(x) → Secure(x))"
+    ],
+    "preds": {
+      "DetectsAttack": 1,
+      "Secure": 1,
+      "MachineLearning": 1
+    },
+    "consts": [],
+    "question": "Are all biometric systems portable?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_032_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬WellTested(x) → ¬Optimized(x))",
+      "∀x (EasyToMaintain(x))",
+      "∀x (FollowsPEP8(x))",
+      "∀x (EasyToMaintain(x) → WellTested(x))",
+      "∃x (WellTested(x))",
+      "∀x (WellTested(x))",
+      "∀x (¬FollowsPEP8(x) → ¬WellTested(x))",
+      "∀x (¬Optimized(x) → ¬WellTested(x))",
+      "∀x (EasyToMaintain(x) → FollowsPEP8(x))",
+      "∀x (WellTested(x) → FollowsPEP8(x))",
+      "∀x (EasyToMaintain(x) → WellTested(x))",
+      "∀x (CleanReadableCode(x))",
+      "∀x (WellTested(x) → Optimized(x))"
+    ],
+    "preds": {
+      "WellTested": 1,
+      "Optimized": 1,
+      "EasyToMaintain": 1,
+      "FollowsPEP8": 1,
+      "CleanReadableCode": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the statement true?\nStatement: If a Python code is optimized, then it is well-tested.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_033_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬Balanced(x) → ¬StoichiometricallyCorrect(x))",
+      "∀x (ChemicalEquation(x) → FollowsConservationOfMass(x))",
+      "∀x (ChemicalReaction(x) → InvolvesEnergyChange(x))",
+      "∀x (Balanced(x) → StoichiometricallyCorrect(x))",
+      "∃x (Exothermic(x))",
+      "∀x (Exothermic(x) ∨ Endothermic(x))",
+      "∀x (InvolvesEnergyChange(x) → Exothermic(x) ∨ Endothermic(x))",
+      "∀x (Exothermic(x) → ReleasesHeat(x))",
+      "∀x (Balanced(x) → FollowsConservationOfMass(x))",
+      "∀x (InvolvesEnergyChange(x) → Balanced(x))",
+      "∀x (FollowsConservationOfMass(x))",
+      "∀x (StoichiometricallyCorrect(x) → Balanced(x))"
+    ],
+    "preds": {
+      "Balanced": 1,
+      "StoichiometricallyCorrect": 1,
+      "ChemicalEquation": 1,
+      "FollowsConservationOfMass": 1,
+      "ChemicalReaction": 1,
+      "InvolvesEnergyChange": 1,
+      "Exothermic": 1,
+      "Endothermic": 1,
+      "ReleasesHeat": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a chemical reaction occurs, then it is balanced.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_034_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (StudyHard(x) → PassTest(x))",
+      "∀x (PassTest(x) → Graduate(x))",
+      "∀x (Graduate(x) → Happy(x))",
+      "∀x (Bob(x) → StudyHard(x))"
+    ],
+    "preds": {
+      "StudyHard": 1,
+      "PassTest": 1,
+      "Graduate": 1,
+      "Happy": 1,
+      "Bob": 1
+    },
+    "consts": [],
+    "question": "Based on the premises, is the following statement true?\nStatement: Bob will be happy because he studies hard and graduates the school.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_035_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AtBK(x) → ∃d (SocialWorkDays(x, d) ∧ d ≥ 15))",
+      "∀x (AtBK(x) ∧ ¬∃d (SocialWorkDays(x, d) ∧ d ≥ 15) → ¬Graduate(x))",
+      "∀x (AtBK(x) ∧ ¬Graduate(x) ∧ TimeSpent(x) ≥ 6 → OutOfSchool(x))",
+      "∀x (OutOfSchool(x) → StudyMore(x))",
+      "AtBK(John)"
+    ],
+    "preds": {
+      "AtBK": 1,
+      "SocialWorkDays": 2,
+      "Graduate": 1,
+      "TimeSpent": 1,
+      "OutOfSchool": 1,
+      "StudyMore": 1
+    },
+    "consts": [
+      "John"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: John has to study more if he does not graduate within 6 years and is out of school.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_036_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x ∀s (Student(x) ∧ Subject(s) → ∃m ∃p ∃f (Score(x, s, Midterm, m) ∧ Score(x, s, Project, p) ∧ Score(x, s, Final, f)))",
+      "∀x ∀s ∀m ∀p ∀f (Score(x, s, Midterm, m) ∧ Score(x, s, Project, p) ∧ Score(x, s, Final, f) ∧ Average(x, s, m + p + f / 3) ≥ 8 → Grade(x, s, A))",
+      "∀s (Grade(Mary, s, A))",
+      "∀s (Score(Mary, s, Midterm, 7) ∧ Score(Mary, s, Project, 10) ∧ Score(Mary, s, Final, 9))"
+    ],
+    "preds": {
+      "Student": 1,
+      "Subject": 1,
+      "Score": 4,
+      "Average": 3,
+      "Grade": 3
+    },
+    "consts": [
+      "A",
+      "Final",
+      "Mary",
+      "Midterm",
+      "Project"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: Mary got an A grade because her average score from the midterm, project, and final exams was higher than 8.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_037_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (Freshman(x) → Register(x, PE1) ∧ Register(x, PE2))",
+      "∀x (¬Pass(x, PE1) → ¬Register(x, PE2))",
+      "∀x (Register(x, PE1) → ¬RegisterTwice(x, PE1))",
+      "∀x (Pass(x, PE1) ∧ Pass(x, PE2) → GraduateCondition(x))",
+      "Freshman(PeterGriffin)",
+      "Pass(PeterGriffin, PE1)"
+    ],
+    "preds": {
+      "Freshman": 1,
+      "Register": 2,
+      "Pass": 2,
+      "RegisterTwice": 2,
+      "GraduateCondition": 1
+    },
+    "consts": [
+      "PE1",
+      "PE2",
+      "PeterGriffin"
+    ],
+    "stem": "Based on the premises, which of the following can be inferred?",
+    "options": {
+      "A": "Peter Griffin can register for PE2 because he passed PE1.",
+      "B": "Peter Griffin cannot graduate until he registers for PE2 and passes it.",
+      "C": "Peter Griffin has already graduated because he passed PE1.",
+      "D": "Peter Griffin must take PE1 again because he is a freshman."
+    },
+    "gold": "D"
+  },
+  {
+    "id": "dev_037_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Freshman(x) → Register(x, PE1) ∧ Register(x, PE2))",
+      "∀x (¬Pass(x, PE1) → ¬Register(x, PE2))",
+      "∀x (Register(x, PE1) → ¬RegisterTwice(x, PE1))",
+      "∀x (Pass(x, PE1) ∧ Pass(x, PE2) → GraduateCondition(x))",
+      "Freshman(PeterGriffin)",
+      "Pass(PeterGriffin, PE1)"
+    ],
+    "preds": {
+      "Freshman": 1,
+      "Register": 2,
+      "Pass": 2,
+      "RegisterTwice": 2,
+      "GraduateCondition": 1
+    },
+    "consts": [
+      "PE1",
+      "PE2",
+      "PeterGriffin"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: Peter Griffin can graduate after registering for PE2 and passing both PE1 and PE2.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_038_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AtBK(x) ∧ StudySchedule(x) → RegisterDorm(x))",
+      "∀x (StudySchedule(x) ↔ RegisterSubject(x) ∨ FirstSemester(x))",
+      "∀x (Fail(x) ∨ Dropout(x) → ¬RegisterDorm(x))",
+      "FirstSemester(Tuan)"
+    ],
+    "preds": {
+      "AtBK": 1,
+      "StudySchedule": 1,
+      "RegisterDorm": 1,
+      "RegisterSubject": 1,
+      "FirstSemester": 1,
+      "Fail": 1,
+      "Dropout": 1
+    },
+    "consts": [
+      "Tuan"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: Tuan can register for the BK dormitory because he is in the first semester and has a studying schedule.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_039_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (AtBK(x) ∧ LabMember(x) → Guidance(x))",
+      "∀x (LabMember(x) → Training(x))",
+      "∀x (Training(x) → Knowledge(x))",
+      "∀x (Guidance(x) ∧ Knowledge(x) → ScienceArticle(x))",
+      "∀x ∀a (ScienceArticle(x) ∧ Published(x, a) → PlusPoint(x))",
+      "LabMember(Kahne)"
+    ],
+    "preds": {
+      "AtBK": 1,
+      "LabMember": 1,
+      "Guidance": 1,
+      "Training": 1,
+      "Knowledge": 1,
+      "ScienceArticle": 1,
+      "Published": 2,
+      "PlusPoint": 1
+    },
+    "consts": [
+      "Kahne"
+    ],
+    "stem": "Based on the premises, which of the following can be inferred?",
+    "options": {
+      "A": "Kahne will not receive guidance because they are not a BK student.",
+      "B": "Kahne can write a science article if they receive guidance and broaden their knowledge through training.",
+      "C": "Kahne will not get plus points in their graduation thesis because they have not published an article.",
+      "D": "Kahne needs to complete more training before they can write the article, even though they are a lab member."
+    },
+    "gold": "D"
+  },
+  {
+    "id": "dev_039_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AtBK(x) ∧ LabMember(x) → Guidance(x))",
+      "∀x (LabMember(x) → Training(x))",
+      "∀x (Training(x) → Knowledge(x))",
+      "∀x (Guidance(x) ∧ Knowledge(x) → ScienceArticle(x))",
+      "∀x ∀a (ScienceArticle(x) ∧ Published(x, a) → PlusPoint(x))",
+      "LabMember(Kahne)"
+    ],
+    "preds": {
+      "AtBK": 1,
+      "LabMember": 1,
+      "Guidance": 1,
+      "Training": 1,
+      "Knowledge": 1,
+      "ScienceArticle": 1,
+      "Published": 2,
+      "PlusPoint": 1
+    },
+    "consts": [
+      "Kahne"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: Kahne will receive plus points for their graduation thesis if they write a science article and it is successfully published.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_040_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (FastProcessor(x) → RunsComplexSoftware(x))",
+      "∀x (EnoughRAM(x) → SupportsMultitasking(x))",
+      "∀x (RunsComplexSoftware(x) ∧ SupportsMultitasking(x) → StrongCoolingUnit(x))",
+      "∀x (RemainsStable(x) → StrongCoolingUnit(x))",
+      "RunsComplexSoftware(Titan)",
+      "SupportsMultitasking(Titan)"
+    ],
+    "preds": {
+      "FastProcessor": 1,
+      "RunsComplexSoftware": 1,
+      "EnoughRAM": 1,
+      "SupportsMultitasking": 1,
+      "StrongCoolingUnit": 1,
+      "RemainsStable": 1
+    },
+    "consts": [
+      "Titan"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: The Titan computer remains stable during heavy use because it runs complex software and supports multitasking efficiently.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_041_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (LargeDatasets(x) → HighAccuracy(x))",
+      "∀x (PowerfulGPU(x) → ProcessesQuickly(x))",
+      "∀x (HighAccuracy(x) ∧ ProcessesQuickly(x) → ExtensiveTuning(x))",
+      "∀x (ConsistentPerformance(x) → ExtensiveTuning(x))",
+      "HighAccuracy(AlphaNet)",
+      "ProcessesQuickly(AlphaNet)"
+    ],
+    "preds": {
+      "LargeDatasets": 1,
+      "HighAccuracy": 1,
+      "PowerfulGPU": 1,
+      "ProcessesQuickly": 1,
+      "ExtensiveTuning": 1,
+      "ConsistentPerformance": 1
+    },
+    "consts": [
+      "AlphaNet"
+    ],
+    "question": "Based on the premises, is the following statement true?\nStatement: The AlphaNet model performs consistently on new data because it achieves high accuracy and processes data quickly.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_042_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬CompliedWithRule(x) → ¬AllowedToAttendClass(x))",
+      "∀x (AllowedToAttendClass(x))",
+      "∀x (ReceivedWarning(x) → AcknowledgedPolicy(x))",
+      "∀x (∀y (AllowedToAttendClass(y)) → (¬CompliedWithRule(x) → ¬AllowedToAttendClass(x)))",
+      "∀x ((ReceivedWarning(x) → AcknowledgedPolicy(x)) → (¬CompliedWithRule(x) → ¬AllowedToAttendClass(x)))",
+      "∃x (CompliedWithRule(x))",
+      "∀x (¬AllowedToAttendClass(x) → ¬CompliedWithRule(x))"
+    ],
+    "preds": {
+      "CompliedWithRule": 1,
+      "AllowedToAttendClass": 1,
+      "ReceivedWarning": 1,
+      "AcknowledgedPolicy": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a person received a warning for previous absences, then they acknowledged the new attendance policy, and if they acknowledged the new attendance policy, then not complying with the new rule implies they are not allowed to attend class.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_043_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Registered(x) → AllowedToAttend(x))",
+      "∀x (PartOfInstitution(x))",
+      "∀x (¬SubmittedForm(x) → ¬Registered(x))",
+      "∀x ((¬SubmittedForm(x) → ¬Registered(x)) → (Registered(x) → AllowedToAttend(x)))",
+      "∀x ((¬SubmittedForm(x) → ¬Registered(x)) → ((¬SubmittedForm(x) → ¬Registered(x)) → (Registered(x) → AllowedToAttend(x))))",
+      "∀x (¬AllowedToAttend(x) → ¬Registered(x))",
+      "∃x (SubmittedForm(x))"
+    ],
+    "preds": {
+      "Registered": 1,
+      "AllowedToAttend": 1,
+      "PartOfInstitution": 1,
+      "SubmittedForm": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a person did not submit the seminar participation form, then they did not register to attend the seminar, and if they registered, they are allowed to attend the seminar.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_044_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (AttendsClub(x) → ImprovesCommunication(x))",
+      "∃x (SignedUpForClub(x))",
+      "∀x (AttendsClub(x))",
+      "∀x (∀y (AttendsClub(y)) → (AttendsClub(x) → ImprovesCommunication(x)))",
+      "∀x ((AttendsClub(x) → ImprovesCommunication(x)) → ∃y (SignedUpForClub(y)))",
+      "∀x (ImprovesCommunication(x))",
+      "∀x (InvitedByTeacher(x) → AttendsClub(x))"
+    ],
+    "preds": {
+      "AttendsClub": 1,
+      "ImprovesCommunication": 1,
+      "SignedUpForClub": 1,
+      "InvitedByTeacher": 1
+    },
+    "consts": [],
+    "stem": "Based on the above premises, which statement can be inferred?",
+    "options": {
+      "A": "If everyone attends the English club, then if a person attends the club, they improve their communication skills, and there exists someone who signed up for the club.",
+      "B": "If a person was invited by a teacher, then they attend the English club, and if they attend the club, they improve their communication skills.",
+      "C": "If everyone improves their English communication skills, then there exists someone who signed up for the club.",
+      "D": "If a person was invited by a teacher, then they attend the English club, and if they attend the club, they do not improve their communication skills."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_044_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AttendsClub(x) → ImprovesCommunication(x))",
+      "∃x (SignedUpForClub(x))",
+      "∀x (AttendsClub(x))",
+      "∀x (∀y (AttendsClub(y)) → (AttendsClub(x) → ImprovesCommunication(x)))",
+      "∀x ((AttendsClub(x) → ImprovesCommunication(x)) → ∃y (SignedUpForClub(y)))",
+      "∀x (ImprovesCommunication(x))",
+      "∀x (InvitedByTeacher(x) → AttendsClub(x))"
+    ],
+    "preds": {
+      "AttendsClub": 1,
+      "ImprovesCommunication": 1,
+      "SignedUpForClub": 1,
+      "InvitedByTeacher": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If everyone attends the English club, then everyone improves their English communication skills.",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_045_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (Eligible(x))",
+      "∀x (Applied(x) → Eligible(x))",
+      "∀x (¬Eligible(x) → ¬Selected(x))",
+      "∀x ((Applied(x) → Eligible(x)) → (¬Eligible(x) → ¬Selected(x)))",
+      "∀x (((Applied(x) → Eligible(x)) → (¬Eligible(x) → ¬Selected(x))) → (Applied(x) → Eligible(x)))",
+      "∀x (¬Applied(x) → ¬Contacted(x))",
+      "∀x (¬CompletedDocuments(x) → ¬Applied(x))"
+    ],
+    "preds": {
+      "Eligible": 1,
+      "Applied": 1,
+      "Selected": 1,
+      "Contacted": 1,
+      "CompletedDocuments": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a person applied for the exchange opportunity, then they are eligible for the exchange program, and if they are not eligible, they were not selected for the exchange program.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_046_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬DidRegularExercise(x) → ¬ReceivedBonusPoints(x))",
+      "∀x (¬FollowedActivitySchedule(x) → ¬AvoidedPenaltyPoints(x))",
+      "∀x (ReceivedBonusPoints(x))",
+      "∀x (∀y (ReceivedBonusPoints(y)) → (¬FollowedActivitySchedule(x) → ¬AvoidedPenaltyPoints(x)))",
+      "∀x ((¬FollowedActivitySchedule(x) → ¬AvoidedPenaltyPoints(x)) → ∀y (ReceivedBonusPoints(y)))",
+      "∀x (Student(x))",
+      "∀x (¬SubmittedExerciseLog(x) → ¬ReceivedBonusPoints(x))"
+    ],
+    "preds": {
+      "DidRegularExercise": 1,
+      "ReceivedBonusPoints": 1,
+      "FollowedActivitySchedule": 1,
+      "AvoidedPenaltyPoints": 1,
+      "Student": 1,
+      "SubmittedExerciseLog": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a person did not follow the school’s physical activity schedule, then they did not avoid penalty points, and everyone received bonus points.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_047_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) → ActiveInSchoolActivities(x))",
+      "∀x (ParticipatedInWorkshop(x) → ImprovedTeamwork(x))",
+      "∀x (¬ParticipatedInWorkshop(x) → ¬LedTeamProject(x))",
+      "∀x ((ParticipatedInWorkshop(x) → ImprovedTeamwork(x)) → (¬ParticipatedInWorkshop(x) → ¬LedTeamProject(x)))",
+      "∀x (∀y (ActiveInSchoolActivities(y)) → (ParticipatedInWorkshop(x) → ImprovedTeamwork(x)))",
+      "∃x (ReceivedPositiveFeedback(x))",
+      "∀x (¬ImprovedTeamwork(x) → ¬SelectedToRepresent(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ActiveInSchoolActivities": 1,
+      "ParticipatedInWorkshop": 1,
+      "ImprovedTeamwork": 1,
+      "LedTeamProject": 1,
+      "ReceivedPositiveFeedback": 1,
+      "SelectedToRepresent": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If all students are active in school activities, then participating in the workshop implies teamwork improvement, and if a person participated in the workshop, they improved their teamwork ability.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_048_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (AttendsSeminar(x))",
+      "∀x (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x))",
+      "∀x (¬ParticipatedInPreviousSeminar(x) → ¬LearnedNewSkills(x))",
+      "∀x ((¬ParticipatedInPreviousSeminar(x) → ¬LearnedNewSkills(x)) → (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x)))",
+      "∀x (∀y (AttendsSeminar(y)) → (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x)))",
+      "∀x (LearnedNewSkills(x))",
+      "∀x (ParticipatedInSeminar(x) → SuccessfullyAppliedSkills(x))"
+    ],
+    "preds": {
+      "AttendsSeminar": 1,
+      "LearnedNewSkills": 1,
+      "ImprovedCommunication": 1,
+      "ImprovedLeadership": 1,
+      "ParticipatedInPreviousSeminar": 1,
+      "ParticipatedInSeminar": 1,
+      "SuccessfullyAppliedSkills": 1
+    },
+    "consts": [],
+    "stem": "Based on the above premises, which statement can be inferred?",
+    "options": {
+      "A": "If all individuals attend soft skill seminars, then learning new skills implies improving communication or leadership skills, and everyone learns new soft skills in the seminar.",
+      "B": "If all individuals attend soft skill seminars, then learning new skills implies improving communication or leadership skills, but not everyone learns new soft skills in the seminar.",
+      "C": "If all individuals attend soft skill seminars, then learning new skills implies improving communication or leadership skills, and if a person learns new skills, they improve their communication or leadership skills.",
+      "D": "If all individuals attend soft skill seminars, then learning new skills implies improving communication or leadership skills, but if a person learns new skills, they do not improve their communication or leadership skills."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_048_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (AttendsSeminar(x))",
+      "∀x (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x))",
+      "∀x (¬ParticipatedInPreviousSeminar(x) → ¬LearnedNewSkills(x))",
+      "∀x ((¬ParticipatedInPreviousSeminar(x) → ¬LearnedNewSkills(x)) → (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x)))",
+      "∀x (∀y (AttendsSeminar(y)) → (LearnedNewSkills(x) → ImprovedCommunication(x) ∨ ImprovedLeadership(x)))",
+      "∀x (LearnedNewSkills(x))",
+      "∀x (ParticipatedInSeminar(x) → SuccessfullyAppliedSkills(x))"
+    ],
+    "preds": {
+      "AttendsSeminar": 1,
+      "LearnedNewSkills": 1,
+      "ImprovedCommunication": 1,
+      "ImprovedLeadership": 1,
+      "ParticipatedInPreviousSeminar": 1,
+      "ParticipatedInSeminar": 1,
+      "SuccessfullyAppliedSkills": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If all individuals attend soft skill seminars, then learning new skills implies improving communication or leadership skills, and everyone learns new soft skills in the seminar.",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_049_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (Student(x) ∧ AllowedToBorrowBooks(x))",
+      "∀x (¬BorrowedMoreThan5Books(x) → AllowedToBorrowBooks(x))",
+      "∀x (HasPermissionToBorrowBooks(x) → Student(x) ∧ AllowedToBorrowBooks(x))",
+      "∀x ((HasPermissionToBorrowBooks(x) → AllowedToBorrowBooks(x)) → (¬BorrowedMoreThan5Books(x) → AllowedToBorrowBooks(x)))",
+      "∀x ((HasPermissionToBorrowBooks(x) → AllowedToBorrowBooks(x)) → ∃y (Student(y) ∧ AllowedToBorrowBooks(y)))",
+      "∀x (¬HasPermissionToBorrowBooks(x) → ¬AllowedToBorrowBooks(x))",
+      "∀x (¬AllowedToBorrowBooks(x) → ¬BorrowedMoreThan5Books(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "AllowedToBorrowBooks": 1,
+      "BorrowedMoreThan5Books": 1,
+      "HasPermissionToBorrowBooks": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If a person has permission to borrow books from the library, then they are a student allowed to borrow books, and if there exists a student who is allowed to borrow books, then there exists someone who has not borrowed more than 5 books at once.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_050_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ParticipatesInBuddyProgram(x) → GainsBonusPoints(x) ∧ GainsMoney(x))",
+      "∀x (Student(x) → ReceivesHelp(x))",
+      "∀x (ParticipatesInBuddyProgram(x) → Student(x) ∧ ReceivesHelp(x))",
+      "∀x (∀y (ReceivesHelp(y)) → (ParticipatesInBuddyProgram(x) → GainsBonusPoints(x) ∧ GainsMoney(x)))",
+      "∀x ((ParticipatesInBuddyProgram(x) → ReceivesHelp(x)) → ∀y (ReceivesHelp(y)))",
+      "∃x (Student(x) ∧ GainsBonusPoints(x) ∧ GainsMoney(x))",
+      "∀x (Student(x) → ParticipatesInBuddyProgram(x))"
+    ],
+    "preds": {
+      "ParticipatesInBuddyProgram": 1,
+      "GainsBonusPoints": 1,
+      "GainsMoney": 1,
+      "Student": 1,
+      "ReceivesHelp": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If all students are participating in the buddy program, then if a person is participating in the buddy program, they gain 5 bonus points and money, and there exists a student who gains 5 bonus points and money through the program.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_051_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) → EnrolledInPE(x))",
+      "∀x (¬AttendedPE(x) → ¬AttendingPEThisSemester(x))",
+      "∃x (Student(x) ∧ EnrolledInPE(x))",
+      "∀x ((¬AttendedPE(x) → ¬AttendingPEThisSemester(x)) → ∃y (Student(y) ∧ EnrolledInPE(y)))",
+      "∀x ((∃y (Student(y) ∧ EnrolledInPE(y)) → ¬AttendedPE(x)) → (¬AttendedPE(x) → ¬AttendingPEThisSemester(x)))",
+      "∀x (¬AttendedPE(x) → ¬FulfilledRequirements(x))",
+      "∃x (Student(x) ∧ AttendedAtLeast2PE(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "EnrolledInPE": 1,
+      "AttendedPE": 1,
+      "AttendingPEThisSemester": 1,
+      "FulfilledRequirements": 1,
+      "AttendedAtLeast2PE": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If all students are enrolled in the PE course, then if a person has not attended the PE course, they are not attending the PE course this semester, and there exists a student who attended at least 2 PE courses during the 9 semesters.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_052_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (HasBothCertifications(x))",
+      "∀x (¬RegisteredSeminar(x) → ¬AllowedSubmitReport(x))",
+      "∀x (RegisteredSeminar(x) → CompletedRequirements(x))",
+      "∀x (¬SubmittedReport(x) → ¬AllowedSubmitReport(x))",
+      "∀x (EligibleSeminar(x) → HasBothCertifications(x))"
+    ],
+    "preds": {
+      "HasBothCertifications": 1,
+      "RegisteredSeminar": 1,
+      "AllowedSubmitReport": 1,
+      "CompletedRequirements": 1,
+      "SubmittedReport": 1,
+      "EligibleSeminar": 1
+    },
+    "consts": [],
+    "question": "Is it true that registering for the seminar does not imply completing all requirements to register, according to the premises?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_053_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (IsStudying(x))",
+      "∃x (IsPreparingForExam(x))",
+      "∀x (¬IsTeaching(x) → ¬IsPreparingForExam(x))",
+      "∃x (IsPreparingForExam(x) → ∃y (IsStudying(y)))",
+      "∃x (IsStudying(x) → ∃y (IsPreparingForExam(y)))",
+      "∀x (IsAskingQuestions(x))",
+      "∃x (IsAskingQuestions(x))"
+    ],
+    "preds": {
+      "IsStudying": 1,
+      "IsPreparingForExam": 1,
+      "IsTeaching": 1,
+      "IsAskingQuestions": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If there exists at least one student who is studying, then there exists at least one student who is preparing for an exam, and if there exists at least one student who is preparing for an exam, then there exists at least one student who is studying.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_054_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬IsRevising(x) → ¬IsStudying(x))",
+      "∀x (¬IsRevising(x) → ¬IsAskingQuestions(x))",
+      "∃x (IsAskingQuestions(x))",
+      "∃x (IsAskingQuestions(x) → ∀y (¬IsRevising(y) → ¬IsAskingQuestions(y)))",
+      "∃x (IsAskingQuestions(x) → ∀y (¬IsRevising(y) → ¬IsStudying(y)))",
+      "∀x (¬IsAskingQuestions(x) → ¬IsPreparingForExam(x))",
+      "∀x (IsAskingQuestions(x) → IsRevising(x))"
+    ],
+    "preds": {
+      "IsRevising": 1,
+      "IsStudying": 1,
+      "IsAskingQuestions": 1,
+      "IsPreparingForExam": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If there exists at least one student who is asking questions, then if a student is not revising, they are not studying, and if a student is not revising, then they are not asking questions.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_055_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (IsStudying(x))",
+      "∃x (IsAttendingTutorials(x))",
+      "∃x (IsRevising(x))",
+      "∃x (IsAttendingTutorials(x) → ∀y (IsStudying(y)))",
+      "∃x (IsRevising(x) → ∀y (IsStudying(y)))",
+      "∀x (IsAttendingTutorials(x))",
+      "∀x (¬IsRevising(x) → ¬IsAskingQuestions(x))"
+    ],
+    "preds": {
+      "IsStudying": 1,
+      "IsAttendingTutorials": 1,
+      "IsRevising": 1,
+      "IsAskingQuestions": 1
+    },
+    "consts": [],
+    "stem": "Based on the above premises, which statement can be inferred?",
+    "options": {
+      "A": "If there exists at least one student who is revising, then every student is studying, and every student is attending tutorials.",
+      "B": "If there exists at least one student who is revising, then every student is studying, but not every student is attending tutorials.",
+      "C": "If there exists at least one student who is revising, then every student is studying, and if a student is not revising, then they are not asking questions.",
+      "D": "If there exists at least one student who is revising, then every student is studying, but if a student is not revising, then they are asking questions."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_055_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (IsStudying(x))",
+      "∃x (IsAttendingTutorials(x))",
+      "∃x (IsRevising(x))",
+      "∃x (IsAttendingTutorials(x) → ∀y (IsStudying(y)))",
+      "∃x (IsRevising(x) → ∀y (IsStudying(y)))",
+      "∀x (IsAttendingTutorials(x))",
+      "∀x (¬IsRevising(x) → ¬IsAskingQuestions(x))"
+    ],
+    "preds": {
+      "IsStudying": 1,
+      "IsAttendingTutorials": 1,
+      "IsRevising": 1,
+      "IsAskingQuestions": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: If there exists at least one student who is revising, then every student is studying, and every student is attending tutorials.",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_056_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ Competitive(x) → IncreasedEffort(x) ∧ BetterResults(x))",
+      "∀x (Student(x) ∧ ExcessiveCompetition(x) → Stress(x) ∧ Burnout(x))",
+      "∀x (Student(x) ∧ HealthyCompetition(x) ∧ SupportiveEnvironment(x) → ImprovedMotivation(x) ∧ EnhancedPerformance(x))",
+      "∀x (Student(x) ∧ IntenseCompetition(x) → Inadequacy(x) ∧ Anxiety(x))",
+      "∀x (Student(x) ∧ PersonalGrowthFocus(x) → SustainableSuccess(x))",
+      "∀x (Student(x) ∧ CooperativeLearning(x) → BetterLearning(x) ∧ HigherPerformance(x))",
+      "∀x (Student(x) ∧ ExcessiveCompetition(x) → GradeFocus(x) ∧ ¬DeepUnderstanding(x))",
+      "∀x (Student(x) ∧ GoodMentorship(x) → BalancedApproach(x) ∧ WellBeing(x))",
+      "∀x (Student(x) ∧ SelfReflection(x) → MitigateNegativeEffects(x))",
+      "∀x (Institution(x) ∧ BalancedEvaluation(x) → ReduceToxicCompetition(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "Competitive": 1,
+      "IncreasedEffort": 1,
+      "BetterResults": 1,
+      "ExcessiveCompetition": 1,
+      "Stress": 1,
+      "Burnout": 1,
+      "HealthyCompetition": 1,
+      "SupportiveEnvironment": 1,
+      "ImprovedMotivation": 1,
+      "EnhancedPerformance": 1,
+      "IntenseCompetition": 1,
+      "Inadequacy": 1,
+      "Anxiety": 1,
+      "PersonalGrowthFocus": 1,
+      "SustainableSuccess": 1,
+      "CooperativeLearning": 1,
+      "BetterLearning": 1,
+      "HigherPerformance": 1,
+      "GradeFocus": 1,
+      "DeepUnderstanding": 1,
+      "GoodMentorship": 1,
+      "BalancedApproach": 1,
+      "WellBeing": 1,
+      "SelfReflection": 1,
+      "MitigateNegativeEffects": 1,
+      "Institution": 1,
+      "BalancedEvaluation": 1,
+      "ReduceToxicCompetition": 1
+    },
+    "consts": [],
+    "question": "Can students with excessive competition mitigate stress through self-reflection?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_057_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (Policy(x) ∧ ImprovesEngagement(x))",
+      "∀x (Reform(x) → AimsStudentSuccess(x))",
+      "∀x (TeachingMethod(x) ∧ ResearchBacked(x) → Effective(x))",
+      "∀x (Policy(x) ∧ Ineffective(x) → ¬ImprovesEngagement(x))",
+      "∀x (Curriculum(x) ∧ WellStructured(x) → BetterOutcomes(x))",
+      "∀x (Teacher(x) → WellTrained(x)) → PerformanceIncreases()",
+      "∀x (School(x) ∧ ModernFacilities(x) → BetterEnvironment(x))",
+      "∀x (School(x) ∧ PersonalizedLearning(x) → EnhancesMotivation(x))",
+      "∀x (School(x) ∧ WellFunded(x) → BetterResources(x))",
+      "∃x (School(x) ∧ InnovativeStrategies(x))"
+    ],
+    "preds": {
+      "Policy": 1,
+      "ImprovesEngagement": 1,
+      "Reform": 1,
+      "AimsStudentSuccess": 1,
+      "TeachingMethod": 1,
+      "ResearchBacked": 1,
+      "Effective": 1,
+      "Ineffective": 1,
+      "Curriculum": 1,
+      "WellStructured": 1,
+      "BetterOutcomes": 1,
+      "Teacher": 1,
+      "WellTrained": 1,
+      "PerformanceIncreases": 0,
+      "School": 1,
+      "ModernFacilities": 1,
+      "BetterEnvironment": 1,
+      "PersonalizedLearning": 1,
+      "EnhancesMotivation": 1,
+      "WellFunded": 1,
+      "BetterResources": 1,
+      "InnovativeStrategies": 1
+    },
+    "consts": [],
+    "question": "Do well-structured curricula improve learning outcomes?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_058_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (Student(x) ∧ ExcelsMath(x))",
+      "∀x (Student(x) ∧ StudiesRegularly(x) → PerformsWellExams(x))",
+      "∀x (Student(x) ∧ UnderstandsConcepts(x) → SolvesComplexProblems(x))",
+      "∀x (Student(x) ∧ ¬Practices(x) → StrugglesProblemSolving(x))",
+      "∀x (Student(x) ∧ AttendsLectures(x) → BetterUnderstanding(x))",
+      "∀x (Student(x) → ProperGuidance(x)) → PerformanceImproves()",
+      "∀x (Student(x) ∧ GroupDiscussions(x) → AnalyticalSkillsEnhanced(x))",
+      "∀x (School(x) ∧ ExperiencedTeachers(x) → LearnEffectively(x))",
+      "∀x (Student(x) ∧ TakesMockTests(x) → ScoresHigherExams(x))",
+      "∃x (Student(x) ∧ EngagesClassDiscussions(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ExcelsMath": 1,
+      "StudiesRegularly": 1,
+      "PerformsWellExams": 1,
+      "UnderstandsConcepts": 1,
+      "SolvesComplexProblems": 1,
+      "Practices": 1,
+      "StrugglesProblemSolving": 1,
+      "AttendsLectures": 1,
+      "BetterUnderstanding": 1,
+      "ProperGuidance": 1,
+      "PerformanceImproves": 0,
+      "GroupDiscussions": 1,
+      "AnalyticalSkillsEnhanced": 1,
+      "School": 1,
+      "ExperiencedTeachers": 1,
+      "LearnEffectively": 1,
+      "TakesMockTests": 1,
+      "ScoresHigherExams": 1,
+      "EngagesClassDiscussions": 1
+    },
+    "consts": [],
+    "question": "Do students who practice excel in exams?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_059_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (University(x) ∧ HybridLearning(x))",
+      "∀x (University(x) ∧ Accredited(x) → StandardCurriculum(x))",
+      "∀x (University(x) ∧ OnlineCourses(x) → IncreasesAccessibility(x))",
+      "∀x (University(x) ∧ ¬Scholarships(x) → ¬AffordableTuition(x))",
+      "∀x (University(x) ∧ StrongResearch(x) → TopFaculty(x))",
+      "∀x (Student(x) → DigitalTools(x)) → LearningExperienceImproves()",
+      "∀x (University(x) ∧ IndustryCollaboration(x) → PracticalExperience(x))",
+      "∀x (University(x) ∧ MentorshipPrograms(x) → CareerReadiness(x))",
+      "∀x (University(x) ∧ WellRanked(x) → HighSatisfaction(x))",
+      "∃x (University(x) ∧ InterdisciplinaryStudies(x))"
+    ],
+    "preds": {
+      "University": 1,
+      "HybridLearning": 1,
+      "Accredited": 1,
+      "StandardCurriculum": 1,
+      "OnlineCourses": 1,
+      "IncreasesAccessibility": 1,
+      "Scholarships": 1,
+      "AffordableTuition": 1,
+      "StrongResearch": 1,
+      "TopFaculty": 1,
+      "Student": 1,
+      "DigitalTools": 1,
+      "LearningExperienceImproves": 0,
+      "IndustryCollaboration": 1,
+      "PracticalExperience": 1,
+      "MentorshipPrograms": 1,
+      "CareerReadiness": 1,
+      "WellRanked": 1,
+      "HighSatisfaction": 1,
+      "InterdisciplinaryStudies": 1
+    },
+    "consts": [],
+    "question": "Do well-ranked universities improve student satisfaction?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_060_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ ActiveLearning(x) → BetterRetention(x))",
+      "∀x (Student(x) ∧ AccessToDiverseMaterials(x) → BroaderUnderstanding(x))",
+      "∀x (Student(x) ∧ GroupProjects(x) → TeamworkSkills(x) ∧ CommunicationSkills(x))",
+      "∀x (Student(x) ∧ ConstructiveFeedback(x) → ImprovedPerformance(x))",
+      "∀x (Student(x) ∧ RoteMemorization(x) → ¬CriticalThinking(x))",
+      "∀x (Student(x) ∧ RealWorldApplications(x) → DeeperAppreciation(x))",
+      "∀x (Student(x) ∧ ¬TimeManagementSkills(x) → AcademicBurnout(x))",
+      "∀x (Student(x) ∧ PersonalizedSupport(x) → HigherMotivation(x))",
+      "∀x (Student(x) ∧ SelfDiscipline(x) → BetterStudyHabits(x) ∧ Consistency(x))",
+      "∀x (School(x) ∧ GrowthMindsetEncouraged(x) → MoreResilientStudents(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ActiveLearning": 1,
+      "BetterRetention": 1,
+      "AccessToDiverseMaterials": 1,
+      "BroaderUnderstanding": 1,
+      "GroupProjects": 1,
+      "TeamworkSkills": 1,
+      "CommunicationSkills": 1,
+      "ConstructiveFeedback": 1,
+      "ImprovedPerformance": 1,
+      "RoteMemorization": 1,
+      "CriticalThinking": 1,
+      "RealWorldApplications": 1,
+      "DeeperAppreciation": 1,
+      "TimeManagementSkills": 1,
+      "AcademicBurnout": 1,
+      "PersonalizedSupport": 1,
+      "HigherMotivation": 1,
+      "SelfDiscipline": 1,
+      "BetterStudyHabits": 1,
+      "Consistency": 1,
+      "School": 1,
+      "GrowthMindsetEncouraged": 1,
+      "MoreResilientStudents": 1
+    },
+    "consts": [],
+    "question": "Can students avoid burnout by managing time effectively?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_061_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ ExtracurricularActivities(x) → BetterSocialSkills(x))",
+      "∀x (Student(x) ∧ ProjectBasedLearning(x) → EnhancedProblemSolving(x))",
+      "∀x (Student(x) ∧ TimelyAcademicSupport(x) → LessLikelihoodFallingBehind(x))",
+      "∀x (Student(x) ∧ InterdisciplinaryLearning(x) → HolisticUnderstanding(x))",
+      "∀x (Student(x) ∧ SolelyTestScores(x) → ¬Creativity(x) ∧ ¬Innovation(x))",
+      "∀x (Student(x) ∧ PeerDiversity(x) → ImprovedCulturalAwareness(x) ∧ BetterAdaptability(x))",
+      "∀x (Student(x) ∧ HighAcademicPressure(x) → IncreasedAnxiety(x) ∧ DecreasedMotivation(x))",
+      "∀x (Student(x) ∧ InteractiveTeaching(x) → HigherEngagement(x))",
+      "∀x (Student(x) ∧ MetacognitiveSkills(x) → MoreEffectiveIndependentLearning(x))",
+      "∀x (Institution(x) ∧ PromoteLifelongLearning(x) → ContinuedGrowthBeyondEducation(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ExtracurricularActivities": 1,
+      "BetterSocialSkills": 1,
+      "ProjectBasedLearning": 1,
+      "EnhancedProblemSolving": 1,
+      "TimelyAcademicSupport": 1,
+      "LessLikelihoodFallingBehind": 1,
+      "InterdisciplinaryLearning": 1,
+      "HolisticUnderstanding": 1,
+      "SolelyTestScores": 1,
+      "Creativity": 1,
+      "Innovation": 1,
+      "PeerDiversity": 1,
+      "ImprovedCulturalAwareness": 1,
+      "BetterAdaptability": 1,
+      "HighAcademicPressure": 1,
+      "IncreasedAnxiety": 1,
+      "DecreasedMotivation": 1,
+      "InteractiveTeaching": 1,
+      "HigherEngagement": 1,
+      "MetacognitiveSkills": 1,
+      "MoreEffectiveIndependentLearning": 1,
+      "Institution": 1,
+      "PromoteLifelongLearning": 1,
+      "ContinuedGrowthBeyondEducation": 1
+    },
+    "consts": [],
+    "question": "Can students with metacognitive skills avoid academic pressure’s negative effects?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_062_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ SelfDirectedLearning(x) → StrongerCriticalThinking(x))",
+      "∀x (Student(x) ∧ FrequentFormativeAssessments(x) → EffectiveProgressTracking(x))",
+      "∀x (Student(x) ∧ ClassroomDebates(x) → ImprovedReasoning(x) ∧ BetterArgumentation(x))",
+      "∀x (Student(x) ∧ HandsOnExperiments(x) → DeeperUnderstanding(x))",
+      "∀x (Student(x) ∧ RigidCurriculum(x) → StruggleToExploreInterests(x))",
+      "∀x (Student(x) ∧ OpenEndedProjects(x) → EnhancedCreativity(x) ∧ StrongerInnovation(x))",
+      "∀x (Student(x) ∧ ¬QualityResources(x) → LowerAcademicPerformance(x))",
+      "∀x (Student(x) ∧ DifferentiatedInstruction(x) → BetterPerformanceDiverseNeeds(x))",
+      "∀x (Student(x) ∧ EncouragedToAskQuestions(x) → StrongerCuriosity(x) ∧ InquirySkills(x))",
+      "∀x (Institution(x) ∧ TechnologyIntegratedLearning(x) → ImprovedDigitalLiteracy(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "SelfDirectedLearning": 1,
+      "StrongerCriticalThinking": 1,
+      "FrequentFormativeAssessments": 1,
+      "EffectiveProgressTracking": 1,
+      "ClassroomDebates": 1,
+      "ImprovedReasoning": 1,
+      "BetterArgumentation": 1,
+      "HandsOnExperiments": 1,
+      "DeeperUnderstanding": 1,
+      "RigidCurriculum": 1,
+      "StruggleToExploreInterests": 1,
+      "OpenEndedProjects": 1,
+      "EnhancedCreativity": 1,
+      "StrongerInnovation": 1,
+      "QualityResources": 1,
+      "LowerAcademicPerformance": 1,
+      "DifferentiatedInstruction": 1,
+      "BetterPerformanceDiverseNeeds": 1,
+      "EncouragedToAskQuestions": 1,
+      "StrongerCuriosity": 1,
+      "InquirySkills": 1,
+      "Institution": 1,
+      "TechnologyIntegratedLearning": 1,
+      "ImprovedDigitalLiteracy": 1
+    },
+    "consts": [],
+    "question": "Can students with open-ended projects avoid rigid curriculum struggles?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_063_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ CollaborativeLearning(x) → BetterTeamworkSkills(x))",
+      "∀x (Student(x) ∧ ConstructiveFeedback(x) → ImprovedAcademicPerformance(x))",
+      "∀x (Student(x) ∧ ExtracurricularLeadership(x) → EnhancedDecisionMaking(x))",
+      "∀x (Student(x) ∧ PersonalizedLearningPlans(x) → BetterLearningOutcomes(x))",
+      "∀x (Student(x) ∧ FlexibleLearning(x) → EffectiveAdaptation(x))",
+      "∀x (Student(x) ∧ SolelyRoteMemorization(x) → StrugglesWithCriticalThinking(x))",
+      "∀x (Student(x) ∧ InterdisciplinaryProjects(x) → KnowledgeConnections(x))",
+      "∀x (Student(x) ∧ TimeManagementStrategies(x) → EfficientWorkloadHandling(x))",
+      "∀x (Student(x) ∧ ExperiencedMentorship(x) → StrongerCareerReadiness(x))",
+      "∀x (Institution(x) ∧ PromotesInclusiveEducation(x) → EqualLearningOpportunities(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "CollaborativeLearning": 1,
+      "BetterTeamworkSkills": 1,
+      "ConstructiveFeedback": 1,
+      "ImprovedAcademicPerformance": 1,
+      "ExtracurricularLeadership": 1,
+      "EnhancedDecisionMaking": 1,
+      "PersonalizedLearningPlans": 1,
+      "BetterLearningOutcomes": 1,
+      "FlexibleLearning": 1,
+      "EffectiveAdaptation": 1,
+      "SolelyRoteMemorization": 1,
+      "StrugglesWithCriticalThinking": 1,
+      "InterdisciplinaryProjects": 1,
+      "KnowledgeConnections": 1,
+      "TimeManagementStrategies": 1,
+      "EfficientWorkloadHandling": 1,
+      "ExperiencedMentorship": 1,
+      "StrongerCareerReadiness": 1,
+      "Institution": 1,
+      "PromotesInclusiveEducation": 1,
+      "EqualLearningOpportunities": 1
+    },
+    "consts": [],
+    "question": "Can students in flexible learning environments improve decision-making?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_064_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ ProblemBasedLearning(x) → StrongerAnalyticalSkills(x))",
+      "∀x (Student(x) ∧ DiverseLearningMaterials(x) → BroaderSubjectPerspective(x))",
+      "∀x (Student(x) ∧ PeerTutoring(x) → ReinforcedKnowledge(x))",
+      "∀x (Student(x) ∧ ProjectBasedAssessments(x) → PracticalApplication(x))",
+      "∀x (Student(x) ∧ LackMotivation(x) → DeclinedAcademicPerformance(x))",
+      "∀x (Student(x) ∧ DigitalLearningPlatforms(x) → EnhancedTechProficiency(x))",
+      "∀x (Student(x) ∧ MetacognitiveStrategies(x) → EffectiveSelfLearner(x))",
+      "∀x (Student(x) ∧ ClearLearningObjectives(x) → BetterAcademicGoals(x))",
+      "∀x (Student(x) ∧ SchoolPhysicalActivity(x) → ImprovedCognitiveFunction(x))",
+      "∀x (Institution(x) ∧ CompetencyBasedEducation(x) → MasteryBasedProgression(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ProblemBasedLearning": 1,
+      "StrongerAnalyticalSkills": 1,
+      "DiverseLearningMaterials": 1,
+      "BroaderSubjectPerspective": 1,
+      "PeerTutoring": 1,
+      "ReinforcedKnowledge": 1,
+      "ProjectBasedAssessments": 1,
+      "PracticalApplication": 1,
+      "LackMotivation": 1,
+      "DeclinedAcademicPerformance": 1,
+      "DigitalLearningPlatforms": 1,
+      "EnhancedTechProficiency": 1,
+      "MetacognitiveStrategies": 1,
+      "EffectiveSelfLearner": 1,
+      "ClearLearningObjectives": 1,
+      "BetterAcademicGoals": 1,
+      "SchoolPhysicalActivity": 1,
+      "ImprovedCognitiveFunction": 1,
+      "Institution": 1,
+      "CompetencyBasedEducation": 1,
+      "MasteryBasedProgression": 1
+    },
+    "consts": [],
+    "question": "Can students in problem-based learning improve self-learning?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_065_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∃x (AsksQuestionsDuringClass(x))",
+      "∀x (¬EngagesInDiscussions(x) → ¬UnderstandsMaterial(x))",
+      "¬∀x (ParticipatesInStudyGroup(x))",
+      "∀x (¬SubmitsAssignmentsOnTime(x) → ¬ReceivesFullCredit(x))",
+      "∀x (AttendsOfficeHours(x) → UnderstandsMaterialBetter(x))",
+      "∀x (CompletesAllCoursework(x) ↔ HasGoodChanceToPassExam(x))",
+      "∀x (AttendsOfficeHours(x) → LikelyToPassExam(x))",
+      "∃x (AttendsOfficeHours(x))",
+      "∀x (CompletesProject(x) → PreparedForFinalExam(x))"
+    ],
+    "preds": {
+      "AsksQuestionsDuringClass": 1,
+      "EngagesInDiscussions": 1,
+      "UnderstandsMaterial": 1,
+      "ParticipatesInStudyGroup": 1,
+      "SubmitsAssignmentsOnTime": 1,
+      "ReceivesFullCredit": 1,
+      "AttendsOfficeHours": 1,
+      "UnderstandsMaterialBetter": 1,
+      "CompletesAllCoursework": 1,
+      "HasGoodChanceToPassExam": 1,
+      "LikelyToPassExam": 1,
+      "CompletesProject": 1,
+      "PreparedForFinalExam": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the statement true?\nStatement: Exists(x, ParticipatesInStudyGroup(x))",
+    "gold": "No"
+  },
+  {
+    "id": "dev_066_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ ¬tBKALastSemester(x) → BKA(x))",
+      "∀x (OISP(x) → ¬DelayTutorFee(x))",
+      "∀x (Student(x) → PayTutorFee(x) ∨ DelayTutorFee(x) ∨ BKA(x))",
+      "OISP(Frieren) ∧ ¬PayTutorFee(Frieren)",
+      "¬tBKALastSemester(Frieren)"
+    ],
+    "preds": {
+      "Student": 1,
+      "tBKALastSemester": 1,
+      "BKA": 1,
+      "OISP": 1,
+      "DelayTutorFee": 1,
+      "PayTutorFee": 1
+    },
+    "consts": [
+      "Frieren"
+    ],
+    "question": "Based on the above premises, is the statement true?\nStatement: Frieren must register for the BKA program.",
+    "gold": "No"
+  },
+  {
+    "id": "dev_067_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ Absent(x) → Fail(x))",
+      "∀x (Student(x) → (BringID(x) ∨ BringPaper(x) → ¬Absent(x)))",
+      "∀x (BringID(x) → ¬BringPaper(x))",
+      "¬BringID(Sarifi) ∧ ¬Fail(Sarifi)"
+    ],
+    "preds": {
+      "Student": 1,
+      "Absent": 1,
+      "Fail": 1,
+      "BringID": 1,
+      "BringPaper": 1
+    },
+    "consts": [
+      "Sarifi"
+    ],
+    "question": "Did Sarifi avoid failing by not being absent?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_068_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (StudyHard(x) → HasKnowledge(x))",
+      "∀x (HasKnowledge(x) → DoesExamWell(x))",
+      "∀x (DoesExamWell(x) ∧ ¬HelpsOthers(x) → PassesCourse(x))",
+      "∀x (¬HasKnowledge(x) ∧ ReceivedHelp(x) → PassesCourse(x))",
+      "∀x (HelpsOthers(x) → HasKnowledge(x))",
+      "DoesExamWell(Mia)",
+      "PassesCourse(Mia)"
+    ],
+    "preds": {
+      "StudyHard": 1,
+      "HasKnowledge": 1,
+      "DoesExamWell": 1,
+      "HelpsOthers": 1,
+      "PassesCourse": 1,
+      "ReceivedHelp": 1
+    },
+    "consts": [
+      "Mia"
+    ],
+    "question": "Did Mia pass due to not helping others?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_069_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (StudyHard(x) → HasKnowledge(x))",
+      "∀x (HasKnowledge(x) → DoesExamWell(x))",
+      "∀x (DoesExamWell(x) ∧ ¬HelpsOthers(x) → PassesCourse(x))",
+      "∀x (¬HasKnowledge(x) ∧ ReceivedHelp(x) → PassesCourse(x))",
+      "∀x (HelpsOthers(x) → HasKnowledge(x))",
+      "DoesExamWell(Mia)",
+      "PassesCourse(Mia)"
+    ],
+    "preds": {
+      "StudyHard": 1,
+      "HasKnowledge": 1,
+      "DoesExamWell": 1,
+      "HelpsOthers": 1,
+      "PassesCourse": 1,
+      "ReceivedHelp": 1
+    },
+    "consts": [
+      "Mia"
+    ],
+    "question": "Did Mia rely on her own performance to pass?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_070_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Participate_Many_Activities(x) → Gain_Labor_Days(x))",
+      "∀x (Last_Year_Student(x) ∧ Gain_Labor_Days(x) → Can_Do_Graduation_Project(x))",
+      "∀x (Graduate(x) → Complete_Graduation_Project(x))",
+      "∀x (Graduate(x) → ¬Last_Year_Student(x))",
+      "¬Last_Year_Student(Iruma)"
+    ],
+    "preds": {
+      "Participate_Many_Activities": 1,
+      "Gain_Labor_Days": 1,
+      "Last_Year_Student": 1,
+      "Can_Do_Graduation_Project": 1,
+      "Graduate": 1,
+      "Complete_Graduation_Project": 1
+    },
+    "consts": [
+      "Iruma"
+    ],
+    "question": "Can Iruma do a graduation project?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_071_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Absent_Presentation(x) → F_Assignment(x))",
+      "∀x (Read_Scripts(x) ∨ Present_Too_Long(x) → F_Assignment(x))",
+      "∀x (¬F_Assignment(x) → Pass_Course(x))",
+      "∀x (F_Assignment(x) → Redo_Assignment(x))",
+      "∀x (Redo_Assignment(x) ∧ Absent(x) → Fail_Course(x))",
+      "∀x (Redo_Assignment(x) ∧ Read_Scripts(x) ∧ Present_Too_Long(x) → Fail_Course(x))",
+      "∀x (Redo_Assignment(x) ∧ ¬Fail_Course(x) → Pass_Course(x))",
+      "Present_Too_Long(Yashiro) ∧ ¬Absent_Presentation(Yashiro)"
+    ],
+    "preds": {
+      "Absent_Presentation": 1,
+      "F_Assignment": 1,
+      "Read_Scripts": 1,
+      "Present_Too_Long": 1,
+      "Pass_Course": 1,
+      "Redo_Assignment": 1,
+      "Absent": 1,
+      "Fail_Course": 1
+    },
+    "consts": [
+      "Yashiro"
+    ],
+    "question": "Did Yashiro redo the assignment?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_072_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Miss_Quiz(x) → Fail_Class(x))",
+      "∀x (Score_Final(x) < 50 → Fail_Class(x))",
+      "∀x (Complete_Homework(x) ∧ Attend_All_Classes(x) → Pass_Final(x))",
+      "Complete_Homework(Ponko) ∧ ¬Attend_All_Classes(Ponko)",
+      "∀x (Fail_Class(x) → Retake_Next_Semester(x))"
+    ],
+    "preds": {
+      "Miss_Quiz": 1,
+      "Fail_Class": 1,
+      "Score_Final": 1,
+      "Complete_Homework": 1,
+      "Attend_All_Classes": 1,
+      "Pass_Final": 1,
+      "Retake_Next_Semester": 1
+    },
+    "consts": [
+      "Ponko"
+    ],
+    "question": "Will Ponko fail the class?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_073_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Borrow_Books(x) → Got_Book(x))",
+      "∀x (Got_Book(x) ∧ Hardworking(x) → Read_Book(x))",
+      "∀x (Read_Book(x) → Gain_Knowledge(x))",
+      "∀x (Gain_Knowledge(x) → Pass_Course(x))",
+      "Borrow_Books(Dio) ∧ Pass_Course(Dio)"
+    ],
+    "preds": {
+      "Borrow_Books": 1,
+      "Got_Book": 1,
+      "Hardworking": 1,
+      "Read_Book": 1,
+      "Gain_Knowledge": 1,
+      "Pass_Course": 1
+    },
+    "consts": [
+      "Dio"
+    ],
+    "question": "Did Dio pass by reading books?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_074_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (ScoreFinalExam(x) > 80 → QualifyScholarship(x))",
+      "∀x (¬AttendRegularly(x) → ScoreFinalExam(x) ≤ 80)",
+      "∀x (BasketballTeam(x) → MustAttendRegularly(x))",
+      "∀x (RemainOnTeamAllSemester(x) → AthleticCertificate(x))",
+      "BasketballTeam(Rillance)",
+      "AthleticCertificate(Rillance)",
+      "ScoreFinalExam(Rillance) = 85"
+    ],
+    "preds": {
+      "ScoreFinalExam": 1,
+      "QualifyScholarship": 1,
+      "AttendRegularly": 1,
+      "BasketballTeam": 1,
+      "MustAttendRegularly": 1,
+      "RemainOnTeamAllSemester": 1,
+      "AthleticCertificate": 1
+    },
+    "consts": [
+      "Rillance"
+    ],
+    "question": "Did Rillance’s basketball team status help qualify for a scholarship?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_075_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (F_Assignment(x) → Fail_Course(x))",
+      "∀x (Incorrect_Assignment(x) → F_Coding(x))",
+      "∀x (¬Do_By_Self(x) → ¬Experience(x))",
+      "∀x (¬Experience(x) → ¬Can_Harmony(x))",
+      "∀x (¬Can_Harmony(x) → F_Harmony(x))",
+      "∀x (F_Coding(x) ∨ F_Harmony(x) → F_Assignment(x))",
+      "¬Fail_Course(Ruri)"
+    ],
+    "preds": {
+      "F_Assignment": 1,
+      "Fail_Course": 1,
+      "Incorrect_Assignment": 1,
+      "F_Coding": 1,
+      "Do_By_Self": 1,
+      "Experience": 1,
+      "Can_Harmony": 1,
+      "F_Harmony": 1
+    },
+    "consts": [
+      "Ruri"
+    ],
+    "question": "Did Ruri gain experience from the assignment?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_076_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x ∀y (Teaches(x, y) ∧ Student(y) → Teacher(x))",
+      "∀x ∀y (MotivatedBy(x, y) → HasMotivation(x))",
+      "∀x (Improves(x) → ∃y (MotivatedBy(x, y)))",
+      "∀x ∀y (Teacher(x) ∧ Student(y) ∧ SharesKnowledge(x, y) → GainsExperience(y))",
+      "∀x (Learns(x) → Improves(x))",
+      "∀x (GainsExperience(x) → Learns(x))",
+      "∀x (Student(x) → ∃y (Teacher(y) ∧ Teaches(y, x)))",
+      "Teaches(Ludwig, Mia)",
+      "Teacher(Ludwig)",
+      "∀x (HasKnowledge(x) → CanTeach(x))",
+      "∀x (CanTeach(x) → ∃y (SharesKnowledge(x, y)))",
+      "∀x (Teacher(x) → HasKnowledge(x))",
+      "∀x (Teacher(x) → Person(x))",
+      "∀x (Student(x) → Person(x))",
+      "Student(Mia)"
+    ],
+    "preds": {
+      "Teaches": 2,
+      "Student": 1,
+      "Teacher": 1,
+      "MotivatedBy": 2,
+      "HasMotivation": 1,
+      "Improves": 1,
+      "SharesKnowledge": 2,
+      "GainsExperience": 1,
+      "Learns": 1,
+      "HasKnowledge": 1,
+      "CanTeach": 1,
+      "Person": 1
+    },
+    "consts": [
+      "Ludwig",
+      "Mia"
+    ],
+    "question": "Does Mia have motivation?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_077_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (MachineLearning(x) → SubsetOfArtificialIntelligence(x))",
+      "∀x (SupervisedLearning(x) → TrainedOnLabeledData(x))",
+      "∀x (UnsupervisedLearning(x) → TrainedOnUnlabeledData(x))",
+      "∀x (ReinforcementLearning(x) → LearnsFromEnvironmentFeedback(x))",
+      "∀x (MLModel(x) → Regression(x) ∨ Classification(x) ∨ Clustering(x) ∨ Reinforcement(x))",
+      "∀x (RegressionModel(x) → PredictsContinuousOutput(x))",
+      "∀x (ClassificationModel(x) → PredictsDiscreteLabels(x))",
+      "∀x (ClusteringModel(x) → GroupsSimilarDataPoints(x))",
+      "∀x (Overfitting(x) → LearnsTrainingDataTooWell(x))",
+      "∀x (Underfitting(x) → CannotCapturePatterns(x))",
+      "∀x (CrossValidation(x) → AssessesPerformance(x))",
+      "∀x (GradientDescent(x) → MinimizesLossFunction(x))"
+    ],
+    "preds": {
+      "MachineLearning": 1,
+      "SubsetOfArtificialIntelligence": 1,
+      "SupervisedLearning": 1,
+      "TrainedOnLabeledData": 1,
+      "UnsupervisedLearning": 1,
+      "TrainedOnUnlabeledData": 1,
+      "ReinforcementLearning": 1,
+      "LearnsFromEnvironmentFeedback": 1,
+      "MLModel": 1,
+      "Regression": 1,
+      "Classification": 1,
+      "Clustering": 1,
+      "Reinforcement": 1,
+      "RegressionModel": 1,
+      "PredictsContinuousOutput": 1,
+      "ClassificationModel": 1,
+      "PredictsDiscreteLabels": 1,
+      "ClusteringModel": 1,
+      "GroupsSimilarDataPoints": 1,
+      "Overfitting": 1,
+      "LearnsTrainingDataTooWell": 1,
+      "Underfitting": 1,
+      "CannotCapturePatterns": 1,
+      "CrossValidation": 1,
+      "AssessesPerformance": 1,
+      "GradientDescent": 1,
+      "MinimizesLossFunction": 1
+    },
+    "consts": [],
+    "question": "How do supervised learning models function?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_078_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (SQL(x) → UsedForManagingRelationalDatabases(x))",
+      "∀x (RelationalDatabase(x) → ConsistsOfTables(x))",
+      "∀x (SQLQuery(x) → RetrieveData(x) ∨ InsertData(x) ∨ UpdateData(x) ∨ DeleteData(x))",
+      "∀x (SelectStatement(x) → QueryData(x))",
+      "∀x (WhereClause(x) → FiltersRecords(x))",
+      "∀x (InsertInto(x) → AddRowsToTable(x))",
+      "∀x (UpdateStatement(x) → ModifyRecords(x))",
+      "∀x (DeleteStatement(x) → RemoveRecords(x))",
+      "∀x ∀y (Join(x, y) → CombineData(x, y))",
+      "∀x (PrimaryKey(x) → UniquelyIdentifiesRecord(x))",
+      "∀x (ForeignKey(x) → EnsuresDataIntegrity(x))",
+      "∀x (GroupBy(x) → GroupRows(x))",
+      "∀x (OrderBy(x) → SortResultSet(x))",
+      "∀x (Index(x) → ImprovesDataRetrievalSpeed(x))"
+    ],
+    "preds": {
+      "SQL": 1,
+      "UsedForManagingRelationalDatabases": 1,
+      "RelationalDatabase": 1,
+      "ConsistsOfTables": 1,
+      "SQLQuery": 1,
+      "RetrieveData": 1,
+      "InsertData": 1,
+      "UpdateData": 1,
+      "DeleteData": 1,
+      "SelectStatement": 1,
+      "QueryData": 1,
+      "WhereClause": 1,
+      "FiltersRecords": 1,
+      "InsertInto": 1,
+      "AddRowsToTable": 1,
+      "UpdateStatement": 1,
+      "ModifyRecords": 1,
+      "DeleteStatement": 1,
+      "RemoveRecords": 1,
+      "Join": 2,
+      "CombineData": 2,
+      "PrimaryKey": 1,
+      "UniquelyIdentifiesRecord": 1,
+      "ForeignKey": 1,
+      "EnsuresDataIntegrity": 1,
+      "GroupBy": 1,
+      "GroupRows": 1,
+      "OrderBy": 1,
+      "SortResultSet": 1,
+      "Index": 1,
+      "ImprovesDataRetrievalSpeed": 1
+    },
+    "consts": [],
+    "question": "What does the GROUP BY clause achieve in SQL queries?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_079_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (PossessesFundamentalKnowledge(x))",
+      "∀x (UnderstandsCoreConcepts(x) → AppliesConcepts(x))",
+      "∀x (AppliesConcepts(x) → SucceedsInAssessments(x))",
+      "∀x (¬SucceedsInAssessments(x) → ¬UnderstandsCoreConcepts(x))",
+      "∀x (AttendsAllClasses(x) → UnderstandsCoreConcepts(x))",
+      "∀x (¬AppliesConcepts(x) → StrugglesWithSubject(x))",
+      "∀x (¬AttendsAllClasses(x) → ¬UnderstandsCoreConcepts(x) ∧ ¬SucceedsInAssessments(x))",
+      "∀x (¬CompletesCoursework(x) → ¬EngagesInLearningProcess(x))",
+      "∀x (AttendsAllClasses(x) → EngagesInLearningProcess(x))",
+      "∃x (UnderstandsCoreConcepts(x))",
+      "∀x (¬UnderstandsCoreConcepts(x) → ¬CompletesCoursework(x))",
+      "∀x (SucceedsInAssessments(x))",
+      "∀x (EngagesInSelfDirectedStudy(x) → SucceedsInAssessments(x))",
+      "∀x (EngagesInExtracurricularActivities(x) → UnderstandsCoreConcepts(x))",
+      "∀x (EngagesInLearningProcess(x) → SucceedsInAssessments(x))"
+    ],
+    "preds": {
+      "PossessesFundamentalKnowledge": 1,
+      "UnderstandsCoreConcepts": 1,
+      "AppliesConcepts": 1,
+      "SucceedsInAssessments": 1,
+      "AttendsAllClasses": 1,
+      "StrugglesWithSubject": 1,
+      "CompletesCoursework": 1,
+      "EngagesInLearningProcess": 1,
+      "EngagesInSelfDirectedStudy": 1,
+      "EngagesInExtracurricularActivities": 1
+    },
+    "consts": [],
+    "question": "Based on the above premises, is the following statement true?\nStatement: ForAll(x, (¬EngagesInLearningProcess(x) → ¬SucceedsInAssessments(x)))",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_080_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (UniversityHonors(x))",
+      "∀x (ThesisWriting(x) → PhilosophyPrerequisite(x))",
+      "∀x (ResearchMethods(x))",
+      "∀x (ResearchMethods(x) → QualifiesQuantum(x))",
+      "∀x (ThesisWriting(x) → ∀y (ResearchMethods(y)))",
+      "∀x (¬UniversityHonors(x) → ¬QualifiesQuantum(x))",
+      "∃x (ThesisWriting(x))"
+    ],
+    "preds": {
+      "UniversityHonors": 1,
+      "ThesisWriting": 1,
+      "PhilosophyPrerequisite": 1,
+      "ResearchMethods": 1,
+      "QualifiesQuantum": 1
+    },
+    "consts": [],
+    "stem": "Which statement can be inferred?",
+    "options": {
+      "A": "If a student doesn't complete the Thesis Writing course, then all students are enrolled in Research Methods.",
+      "B": "If a student completes the Thesis Writing course, then all students are enrolled in Research Methods.",
+      "C": "It is false that if a student completes the Thesis Writing course, then all students are enrolled in Research Methods.",
+      "D": "It is both true and false that if a student completes the Thesis Writing course, then all students are enrolled in Research Methods."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_080_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (UniversityHonors(x))",
+      "∀x (ThesisWriting(x) → PhilosophyPrerequisite(x))",
+      "∀x (ResearchMethods(x))",
+      "∀x (ResearchMethods(x) → QualifiesQuantum(x))",
+      "∀x (ThesisWriting(x) → ∀y (ResearchMethods(y)))",
+      "∀x (¬UniversityHonors(x) → ¬QualifiesQuantum(x))",
+      "∃x (ThesisWriting(x))"
+    ],
+    "preds": {
+      "UniversityHonors": 1,
+      "ThesisWriting": 1,
+      "PhilosophyPrerequisite": 1,
+      "ResearchMethods": 1,
+      "QualifiesQuantum": 1
+    },
+    "consts": [],
+    "question": "Do all students qualify for the Quantum Physics competition?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_081_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (GradeA(x, S) → Mastered(x, S))",
+      "∀x (Mastered(x, S))",
+      "∃x (GradeAPlus(x, S))",
+      "∀x (Explain(x, S, Friends))",
+      "∀x (Knowledge(x, S))",
+      "∀x (GradeA(x, S) → ∃y (GradeAPlus(y, S)))"
+    ],
+    "preds": {
+      "GradeA": 2,
+      "Mastered": 2,
+      "GradeAPlus": 2,
+      "Explain": 3,
+      "Knowledge": 2
+    },
+    "consts": [
+      "Friends",
+      "S"
+    ],
+    "question": "What follows if a student earns an A?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_082_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (WantUnderstand(x) → PayAttention(x))",
+      "∀x (¬FollowRules(x) → ¬Exemplary(x))",
+      "∀x (ExtraExercises(x))",
+      "∃x (WantUnderstand(x))",
+      "∀x (WantUnderstand(x) → ∃y (ExtraExercises(y)))",
+      "∀x (FollowRules(x) → Exemplary(x))",
+      "∀x (WantUnderstand(x) → Exemplary(x))"
+    ],
+    "preds": {
+      "WantUnderstand": 1,
+      "PayAttention": 1,
+      "FollowRules": 1,
+      "Exemplary": 1,
+      "ExtraExercises": 1
+    },
+    "consts": [],
+    "question": "Do all students who want to understand the lesson pay attention?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_083_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬PassAlgorithms(x) → ¬MeetsSE(x))",
+      "∀x (EnrolledDataStructures(x))",
+      "∀x (CompletedProgFundamentals(x))",
+      "∀x (MeetsSE(x))",
+      "∀x (¬CompleteCapstone(x) → ¬MeetsSE(x))",
+      "∀x (¬CompleteCapstone(x) → ¬Graduate(x))"
+    ],
+    "preds": {
+      "PassAlgorithms": 1,
+      "MeetsSE": 1,
+      "EnrolledDataStructures": 1,
+      "CompletedProgFundamentals": 1,
+      "CompleteCapstone": 1,
+      "Graduate": 1
+    },
+    "consts": [],
+    "question": "Do all students pass Algorithms?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_083_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (¬PassAlgorithms(x) → ¬MeetsSE(x))",
+      "∀x (EnrolledDataStructures(x))",
+      "∀x (CompletedProgFundamentals(x))",
+      "∀x (MeetsSE(x))",
+      "∀x (¬CompleteCapstone(x) → ¬MeetsSE(x))",
+      "∀x (¬CompleteCapstone(x) → ¬Graduate(x))"
+    ],
+    "preds": {
+      "PassAlgorithms": 1,
+      "MeetsSE": 1,
+      "EnrolledDataStructures": 1,
+      "CompletedProgFundamentals": 1,
+      "CompleteCapstone": 1,
+      "Graduate": 1
+    },
+    "consts": [],
+    "stem": "Which conditions would prevent a student from meeting Software Engineering requirements?",
+    "options": {
+      "A": "Failing Algorithms, not completing Capstone Project.",
+      "B": "Not enrolled in Data Structures, failing Algorithms.",
+      "C": "Not completing Programming Fundamentals, not completing Capstone Project.",
+      "D": "Failing Software Engineering, failing Algorithms."
+    },
+    "gold": "D"
+  },
+  {
+    "id": "dev_084_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (MeetsStandard(x))",
+      "∀x (AttendCourse(x) → Assignment(x))",
+      "∀x (Assignment(x) → PassGrade(x))",
+      "∀x (AssessmentProcess(x) → Assignment(x))",
+      "∀x (AssessmentProcess(x))"
+    ],
+    "preds": {
+      "MeetsStandard": 1,
+      "AttendCourse": 1,
+      "Assignment": 1,
+      "PassGrade": 1,
+      "AssessmentProcess": 1
+    },
+    "consts": [],
+    "question": "Do all students receive a passing grade?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_084_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (MeetsStandard(x))",
+      "∀x (AttendCourse(x) → Assignment(x))",
+      "∀x (Assignment(x) → PassGrade(x))",
+      "∀x (AssessmentProcess(x) → Assignment(x))",
+      "∀x (AssessmentProcess(x))"
+    ],
+    "preds": {
+      "MeetsStandard": 1,
+      "AttendCourse": 1,
+      "Assignment": 1,
+      "PassGrade": 1,
+      "AssessmentProcess": 1
+    },
+    "consts": [],
+    "stem": "Which outcomes are guaranteed for all students?",
+    "options": {
+      "A": "Meeting the standard, completing the assignment, receiving a passing grade.",
+      "B": "Meeting the standard, attending the course, receiving a passing grade.",
+      "C": "Completing the assignment, assessment process, attending the course.",
+      "D": "Receiving a passing grade, meeting the standard, completing training."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_085_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (Student(x) ∧ ParticipatesInGroupWork(x) → DevelopsInterpersonalSkills(x))",
+      "∀x (Student(x) ∧ WorksInGroups(x) → SharesPerspectives(x) ∧ CreativeSolutions(x))",
+      "∀x (Student(x) ∧ GroupWork(x) → IncreasedMotivation(x) ∧ ImprovedPerformance(x))",
+      "∀x (Student(x) ∧ GroupWork(x) ∧ UnequalContribution(x) → FrustrationAmongMembers(x))",
+      "∀x (Student(x) ∧ GroupWork(x) ∧ DominantPersonality(x) → ReducedCollaborationEffectiveness(x))",
+      "∀x (Student(x) ∧ GroupWork(x) ∧ PromotesCriticalThinking(x) → ImprovedProblemSolving(x))",
+      "∀x (Student(x) ∧ GroupWork(x) ∧ PoorGroupDynamics(x) → Stress(x) ∧ LowerSatisfaction(x))",
+      "∀x (Student(x) ∧ GroupWork(x) ∧ GoodCommunication(x) → SuccessfulCollaboration(x))"
+    ],
+    "preds": {
+      "Student": 1,
+      "ParticipatesInGroupWork": 1,
+      "DevelopsInterpersonalSkills": 1,
+      "WorksInGroups": 1,
+      "SharesPerspectives": 1,
+      "CreativeSolutions": 1,
+      "GroupWork": 1,
+      "IncreasedMotivation": 1,
+      "ImprovedPerformance": 1,
+      "UnequalContribution": 1,
+      "FrustrationAmongMembers": 1,
+      "DominantPersonality": 1,
+      "ReducedCollaborationEffectiveness": 1,
+      "PromotesCriticalThinking": 1,
+      "ImprovedProblemSolving": 1,
+      "PoorGroupDynamics": 1,
+      "Stress": 1,
+      "LowerSatisfaction": 1,
+      "GoodCommunication": 1,
+      "SuccessfulCollaboration": 1
+    },
+    "consts": [],
+    "question": "If students work in groups, does it follow that it is not true that group work improves student performance?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_086_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (BelongsToUniversity(x))",
+      "∀x (¬ParticipatesInResearch(x) → ¬BelongsToUniversity(x))",
+      "∀x (¬ParticipatesInResearch(x) → ¬TakesThesisCourse(x))",
+      "∀x (IsRegistered(x))",
+      "∀x (BelongsToUniversity(x) → TakesThesisCourse(x))",
+      "∀x (ReceivesScholarship(x))",
+      "∀x (TakesThesisCourse(x))"
+    ],
+    "preds": {
+      "BelongsToUniversity": 1,
+      "ParticipatesInResearch": 1,
+      "TakesThesisCourse": 1,
+      "IsRegistered": 1,
+      "ReceivesScholarship": 1
+    },
+    "consts": [],
+    "question": "Do all students participate in research?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_086_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (BelongsToUniversity(x))",
+      "∀x (¬ParticipatesInResearch(x) → ¬BelongsToUniversity(x))",
+      "∀x (¬ParticipatesInResearch(x) → ¬TakesThesisCourse(x))",
+      "∀x (IsRegistered(x))",
+      "∀x (BelongsToUniversity(x) → TakesThesisCourse(x))",
+      "∀x (ReceivesScholarship(x))",
+      "∀x (TakesThesisCourse(x))"
+    ],
+    "preds": {
+      "BelongsToUniversity": 1,
+      "ParticipatesInResearch": 1,
+      "TakesThesisCourse": 1,
+      "IsRegistered": 1,
+      "ReceivesScholarship": 1
+    },
+    "consts": [],
+    "stem": "Which activities do all students perform?",
+    "options": {
+      "A": "Participating in research, taking thesis course, being registered, receiving scholarship.",
+      "B": "Participating in research, being registered, honors program.",
+      "C": "Taking thesis course, receiving scholarship, honors program.",
+      "D": "Participating in research, taking thesis course, honors program."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_087_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (CompletesCapstoneProject(x) → GainsTeamworkSkills(x))",
+      "∀x (HasProblemSolvingAbility(x))",
+      "∀x (¬GainsTeamworkSkills(x) → ¬HasCriticalThinkingSkills(x))",
+      "∀x (HasCommunicationSkills(x))",
+      "∀x (HasCriticalThinkingSkills(x))",
+      "∀x (¬CompletesCapstoneProject(x) → ¬HasProblemSolvingAbility(x))",
+      "∀x (HasProblemSolvingAbility(x) → GainsTeamworkSkills(x))"
+    ],
+    "preds": {
+      "CompletesCapstoneProject": 1,
+      "GainsTeamworkSkills": 1,
+      "HasProblemSolvingAbility": 1,
+      "HasCriticalThinkingSkills": 1,
+      "HasCommunicationSkills": 1
+    },
+    "consts": [],
+    "question": "Do all students complete the capstone project?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_087_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (CompletesCapstoneProject(x) → GainsTeamworkSkills(x))",
+      "∀x (HasProblemSolvingAbility(x))",
+      "∀x (¬GainsTeamworkSkills(x) → ¬HasCriticalThinkingSkills(x))",
+      "∀x (HasCommunicationSkills(x))",
+      "∀x (HasCriticalThinkingSkills(x))",
+      "∀x (¬CompletesCapstoneProject(x) → ¬HasProblemSolvingAbility(x))",
+      "∀x (HasProblemSolvingAbility(x) → GainsTeamworkSkills(x))"
+    ],
+    "preds": {
+      "CompletesCapstoneProject": 1,
+      "GainsTeamworkSkills": 1,
+      "HasProblemSolvingAbility": 1,
+      "HasCriticalThinkingSkills": 1,
+      "HasCommunicationSkills": 1
+    },
+    "consts": [],
+    "stem": "Which skills do all students possess?",
+    "options": {
+      "A": "Problem-solving, communication, critical thinking, teamwork, research skills.",
+      "B": "Problem-solving, communication, completing capstone project.",
+      "C": "Critical thinking, teamwork, research skills.",
+      "D": "Communication, critical thinking, completing capstone project."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_088_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (CompletesFinalProject(x))",
+      "∀x (HasPresentationSkills(x) → ReceivesCertificate(x))",
+      "∀x (HasPresentationSkills(x))",
+      "∀x (WritesThesis(x) → ReceivesCertificate(x))",
+      "∀x (HasTheoreticalKnowledge(x))",
+      "∀x (HasTheoreticalKnowledge(x) → WritesThesis(x))",
+      "∀x (ReceivesCertificate(x))"
+    ],
+    "preds": {
+      "CompletesFinalProject": 1,
+      "HasPresentationSkills": 1,
+      "ReceivesCertificate": 1,
+      "WritesThesis": 1,
+      "HasTheoreticalKnowledge": 1
+    },
+    "consts": [],
+    "question": "Do all students write a thesis?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_088_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (CompletesFinalProject(x))",
+      "∀x (HasPresentationSkills(x) → ReceivesCertificate(x))",
+      "∀x (HasPresentationSkills(x))",
+      "∀x (WritesThesis(x) → ReceivesCertificate(x))",
+      "∀x (HasTheoreticalKnowledge(x))",
+      "∀x (HasTheoreticalKnowledge(x) → WritesThesis(x))",
+      "∀x (ReceivesCertificate(x))"
+    ],
+    "preds": {
+      "CompletesFinalProject": 1,
+      "HasPresentationSkills": 1,
+      "ReceivesCertificate": 1,
+      "WritesThesis": 1,
+      "HasTheoreticalKnowledge": 1
+    },
+    "consts": [],
+    "stem": "Which qualifications do all students possess?",
+    "options": {
+      "A": "Theoretical knowledge, presentation skills, writing thesis, receiving certificate.",
+      "B": "Completing final project, writing thesis, practical experience.",
+      "C": "Presentation skills, receiving certificate, practical experience.",
+      "D": "Theoretical knowledge, completing final project, presentation skills."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_089_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (PassesCourse(x))",
+      "∀x (¬HasHighAttendance(x) → ¬HasGoodPerformance(x))",
+      "∀x (¬SubmitsAssignments(x) → ¬HasGoodPerformance(x))",
+      "∀x (¬SubmitsThesis(x) → ¬PassesCourse(x))",
+      "∀x (SubmitsAssignments(x) → ReceivesFeedback(x))",
+      "∀x (PassesCourse(x) → HasGoodPerformance(x))",
+      "∀x (HasHighAttendance(x))",
+      "∀x (¬ReceivesFeedback(x) → ¬SubmitsAssignments(x))"
+    ],
+    "preds": {
+      "PassesCourse": 1,
+      "HasHighAttendance": 1,
+      "HasGoodPerformance": 1,
+      "SubmitsAssignments": 1,
+      "SubmitsThesis": 1,
+      "ReceivesFeedback": 1
+    },
+    "consts": [],
+    "question": "Do all students submit their thesis?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_089_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (PassesCourse(x))",
+      "∀x (¬HasHighAttendance(x) → ¬HasGoodPerformance(x))",
+      "∀x (¬SubmitsAssignments(x) → ¬HasGoodPerformance(x))",
+      "∀x (¬SubmitsThesis(x) → ¬PassesCourse(x))",
+      "∀x (SubmitsAssignments(x) → ReceivesFeedback(x))",
+      "∀x (PassesCourse(x) → HasGoodPerformance(x))",
+      "∀x (HasHighAttendance(x))",
+      "∀x (¬ReceivesFeedback(x) → ¬SubmitsAssignments(x))"
+    ],
+    "preds": {
+      "PassesCourse": 1,
+      "HasHighAttendance": 1,
+      "HasGoodPerformance": 1,
+      "SubmitsAssignments": 1,
+      "SubmitsThesis": 1,
+      "ReceivesFeedback": 1
+    },
+    "consts": [],
+    "stem": "Which traits do all students possess?",
+    "options": {
+      "A": "Good performance, high attendance, submitting thesis, submitting assignments.",
+      "B": "Good performance, submitting thesis, receiving feedback.",
+      "C": "High attendance, submitting assignments, receiving feedback.",
+      "D": "Passing course, good performance, submitting thesis."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_090_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (GivesSeminar(x) → ReceivesRecommendation(x))",
+      "∀x (ParticipatesInProject(x) → EarnsCertification(x))",
+      "∀x (CompletesTrainingModule(x))",
+      "∀x (¬EarnsCertification(x) → ¬ParticipatesInProject(x))",
+      "∀x (EarnsCertification(x))",
+      "∀x (ParticipatesInProject(x) → GivesSeminar(x))"
+    ],
+    "preds": {
+      "GivesSeminar": 1,
+      "ReceivesRecommendation": 1,
+      "ParticipatesInProject": 1,
+      "EarnsCertification": 1,
+      "CompletesTrainingModule": 1
+    },
+    "consts": [],
+    "question": "Do all students receive a recommendation?",
+    "gold": "No"
+  },
+  {
+    "id": "dev_091_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (¬PassesCourse(x) → ¬SubmitsAssignment(x))",
+      "∀x (SubmitsAssignment(x) → QualifiesGraduation(x))",
+      "∀x (AttendsUniversity(x))",
+      "∀x (TakesExam(x))",
+      "∀x (QualifiesGraduation(x))",
+      "∀x (PassesCourse(x))",
+      "∀x (CompletesResearchProject(x) → SubmitsAssignment(x))"
+    ],
+    "preds": {
+      "PassesCourse": 1,
+      "SubmitsAssignment": 1,
+      "QualifiesGraduation": 1,
+      "AttendsUniversity": 1,
+      "TakesExam": 1,
+      "CompletesResearchProject": 1
+    },
+    "consts": [],
+    "question": "Do all students submit their assignment?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_091_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (¬PassesCourse(x) → ¬SubmitsAssignment(x))",
+      "∀x (SubmitsAssignment(x) → QualifiesGraduation(x))",
+      "∀x (AttendsUniversity(x))",
+      "∀x (TakesExam(x))",
+      "∀x (QualifiesGraduation(x))",
+      "∀x (PassesCourse(x))",
+      "∀x (CompletesResearchProject(x) → SubmitsAssignment(x))"
+    ],
+    "preds": {
+      "PassesCourse": 1,
+      "SubmitsAssignment": 1,
+      "QualifiesGraduation": 1,
+      "AttendsUniversity": 1,
+      "TakesExam": 1,
+      "CompletesResearchProject": 1
+    },
+    "consts": [],
+    "stem": "Which activities do all students perform?",
+    "options": {
+      "A": "Attending university, taking exam, submitting assignment, passing course, qualifying for graduation.",
+      "B": "Attending university, submitting assignment, completing research project.",
+      "C": "Taking exam, passing course, completing research project.",
+      "D": "Submitting assignment, qualifying for graduation, completing research project."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_092_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (GPA_GTE_3_7(x) → EligibleForScholarship(x))",
+      "∀x (EligibleForScholarship(x) → SubmittedStatement(x))",
+      "∀x (HasAcademicCommitment(x))",
+      "∃x (PublishedResearch(x))",
+      "∀x (GPA_GTE_3_7(x))",
+      "∀x (ParticipatedExtracurricular(x))",
+      "∀x (SubmittedRecLetter(x))",
+      "∀x (¬HasAcademicCommitment(x) → ¬PublishedResearch(x))"
+    ],
+    "preds": {
+      "GPA_GTE_3_7": 1,
+      "EligibleForScholarship": 1,
+      "SubmittedStatement": 1,
+      "HasAcademicCommitment": 1,
+      "PublishedResearch": 1,
+      "ParticipatedExtracurricular": 1,
+      "SubmittedRecLetter": 1
+    },
+    "consts": [],
+    "question": "Do all students submit a personal statement?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_092_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (GPA_GTE_3_7(x) → EligibleForScholarship(x))",
+      "∀x (EligibleForScholarship(x) → SubmittedStatement(x))",
+      "∀x (HasAcademicCommitment(x))",
+      "∃x (PublishedResearch(x))",
+      "∀x (GPA_GTE_3_7(x))",
+      "∀x (ParticipatedExtracurricular(x))",
+      "∀x (SubmittedRecLetter(x))",
+      "∀x (¬HasAcademicCommitment(x) → ¬PublishedResearch(x))"
+    ],
+    "preds": {
+      "GPA_GTE_3_7": 1,
+      "EligibleForScholarship": 1,
+      "SubmittedStatement": 1,
+      "HasAcademicCommitment": 1,
+      "PublishedResearch": 1,
+      "ParticipatedExtracurricular": 1,
+      "SubmittedRecLetter": 1
+    },
+    "consts": [],
+    "stem": "Which qualifications do all students possess?",
+    "options": {
+      "A": "GPA ≥ 3.7, eligible for scholarship, submitted personal statement, participated in extracurricular activities, submitted recommendation letter.",
+      "B": "GPA ≥ 3.7, submitted personal statement, participated in extracurricular activities, published research paper.",
+      "C": "Eligible for scholarship, submitted personal statement, submitted recommendation letter, published research paper.",
+      "D": "GPA ≥ 3.7, eligible for scholarship, participated in extracurricular activities, strong academic commitment."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_093_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (EligibleForResearch(x))",
+      "∀x (CompletedTraining(x) → SubmittedProposal(x))",
+      "∀x (¬SubmittedProposal(x) → ¬EligibleForResearch(x))",
+      "∀x (¬CompletedTraining(x) → ¬EligibleForResearch(x))",
+      "∀x (CompletedTraining(x) → PresentedAtSeminar(x))",
+      "∀x (MeetsQualification(x))"
+    ],
+    "preds": {
+      "EligibleForResearch": 1,
+      "CompletedTraining": 1,
+      "SubmittedProposal": 1,
+      "PresentedAtSeminar": 1,
+      "MeetsQualification": 1
+    },
+    "consts": [],
+    "question": "Do all students complete the training session?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_093_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (EligibleForResearch(x))",
+      "∀x (CompletedTraining(x) → SubmittedProposal(x))",
+      "∀x (¬SubmittedProposal(x) → ¬EligibleForResearch(x))",
+      "∀x (¬CompletedTraining(x) → ¬EligibleForResearch(x))",
+      "∀x (CompletedTraining(x) → PresentedAtSeminar(x))",
+      "∀x (MeetsQualification(x))"
+    ],
+    "preds": {
+      "EligibleForResearch": 1,
+      "CompletedTraining": 1,
+      "SubmittedProposal": 1,
+      "PresentedAtSeminar": 1,
+      "MeetsQualification": 1
+    },
+    "consts": [],
+    "stem": "Which activities do all students perform?",
+    "options": {
+      "A": "Completing training session, submitting research proposal, presenting at seminar, meeting qualification criteria.",
+      "B": "Completing training session, submitting research proposal, enrolling in research program.",
+      "C": "Submitting research proposal, presenting at seminar, meeting qualification criteria.",
+      "D": "Completing training session, presenting at seminar, enrolling in research program."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_094_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (EligibleForStudyAbroad(x))",
+      "∀x (¬HighTOEFLScore(x) → ¬CanJoinExchange(x))",
+      "∀x (ReceivesScholarship(x) → HighTOEFLScore(x))",
+      "∀x (¬CanJoinExchange(x) → ¬EligibleForStudyAbroad(x))",
+      "∀x (WroteMotivationLetter(x) → CanJoinExchange(x))",
+      "∀x (¬WroteMotivationLetter(x) → ¬EligibleForStudyAbroad(x))",
+      "∀x (¬EligibleForStudyAbroad(x) → ¬WroteMotivationLetter(x))",
+      "∀x (AppliedForExchange(x) → CanJoinExchange(x))"
+    ],
+    "preds": {
+      "EligibleForStudyAbroad": 1,
+      "HighTOEFLScore": 1,
+      "CanJoinExchange": 1,
+      "ReceivesScholarship": 1,
+      "WroteMotivationLetter": 1,
+      "AppliedForExchange": 1
+    },
+    "consts": [],
+    "question": "Do all students write a motivation letter?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_094_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (EligibleForStudyAbroad(x))",
+      "∀x (¬HighTOEFLScore(x) → ¬CanJoinExchange(x))",
+      "∀x (ReceivesScholarship(x) → HighTOEFLScore(x))",
+      "∀x (¬CanJoinExchange(x) → ¬EligibleForStudyAbroad(x))",
+      "∀x (WroteMotivationLetter(x) → CanJoinExchange(x))",
+      "∀x (¬WroteMotivationLetter(x) → ¬EligibleForStudyAbroad(x))",
+      "∀x (¬EligibleForStudyAbroad(x) → ¬WroteMotivationLetter(x))",
+      "∀x (AppliedForExchange(x) → CanJoinExchange(x))"
+    ],
+    "preds": {
+      "EligibleForStudyAbroad": 1,
+      "HighTOEFLScore": 1,
+      "CanJoinExchange": 1,
+      "ReceivesScholarship": 1,
+      "WroteMotivationLetter": 1,
+      "AppliedForExchange": 1
+    },
+    "consts": [],
+    "stem": "Which activities do all students perform?",
+    "options": {
+      "A": "Writing a motivation letter, participating in the exchange program, having a high TOEFL score.",
+      "B": "Writing a motivation letter, participating in the exchange program, applying for exchange.",
+      "C": "Having a high TOEFL score, receiving a scholarship, writing a motivation letter.",
+      "D": "Participating in the exchange program, having a high TOEFL score, receiving a scholarship."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_095_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (InDualDegree(x) → GPA_GTE_3_5(x))",
+      "∀x (CompletedThesis(x) → QualifiesSecondDegree(x))",
+      "∀x (¬ParticipatedLeadership(x) → ¬EligibleForExchange(x))",
+      "∀x (CompletedCapstone(x))",
+      "∀x (EligibleForExchange(x))",
+      "∀x (CompletedCapstone(x) → CompletedThesis(x))",
+      "∀x (ParticipatedLeadership(x) → InDualDegree(x))",
+      "∀x (InDualDegree(x))"
+    ],
+    "preds": {
+      "InDualDegree": 1,
+      "GPA_GTE_3_5": 1,
+      "CompletedThesis": 1,
+      "QualifiesSecondDegree": 1,
+      "ParticipatedLeadership": 1,
+      "EligibleForExchange": 1,
+      "CompletedCapstone": 1
+    },
+    "consts": [],
+    "question": "Do all students participate in leadership activities?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_095_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (InDualDegree(x) → GPA_GTE_3_5(x))",
+      "∀x (CompletedThesis(x) → QualifiesSecondDegree(x))",
+      "∀x (¬ParticipatedLeadership(x) → ¬EligibleForExchange(x))",
+      "∀x (CompletedCapstone(x))",
+      "∀x (EligibleForExchange(x))",
+      "∀x (CompletedCapstone(x) → CompletedThesis(x))",
+      "∀x (ParticipatedLeadership(x) → InDualDegree(x))",
+      "∀x (InDualDegree(x))"
+    ],
+    "preds": {
+      "InDualDegree": 1,
+      "GPA_GTE_3_5": 1,
+      "CompletedThesis": 1,
+      "QualifiesSecondDegree": 1,
+      "ParticipatedLeadership": 1,
+      "EligibleForExchange": 1,
+      "CompletedCapstone": 1
+    },
+    "consts": [],
+    "stem": "Which achievements have all students accomplished?",
+    "options": {
+      "A": "In dual degree program, GPA of 3.5 or higher, completing capstone project, completing thesis, qualifying for second degree.",
+      "B": "In dual degree program, completing capstone project, completing thesis, participating in leadership activities.",
+      "C": "Completing capstone project, completing thesis, qualifying for second degree, eligible for exchange.",
+      "D": "In dual degree program, GPA of 3.5 or higher, completing thesis, eligible for exchange."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_096_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (EnrolledInOnlineCourse(x))",
+      "∀x (HasLMSAccess(x))",
+      "∀x (AttendsLiveSession(x))",
+      "∀x (¬HasLMSAccess(x) → ¬CanViewRecordings(x))",
+      "∀x (CanViewRecordings(x))",
+      "∃x (JoinsDiscussionForum(x))",
+      "∀x (EnrolledInOnlineCourse(x) → HasLMSAccess(x))"
+    ],
+    "preds": {
+      "EnrolledInOnlineCourse": 1,
+      "HasLMSAccess": 1,
+      "AttendsLiveSession": 1,
+      "CanViewRecordings": 1,
+      "JoinsDiscussionForum": 1
+    },
+    "consts": [],
+    "question": "Do all students submit their final assignment?",
+    "gold": "Uncertain"
+  },
+  {
+    "id": "dev_096_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (EnrolledInOnlineCourse(x))",
+      "∀x (HasLMSAccess(x))",
+      "∀x (AttendsLiveSession(x))",
+      "∀x (¬HasLMSAccess(x) → ¬CanViewRecordings(x))",
+      "∀x (CanViewRecordings(x))",
+      "∃x (JoinsDiscussionForum(x))",
+      "∀x (EnrolledInOnlineCourse(x) → HasLMSAccess(x))"
+    ],
+    "preds": {
+      "EnrolledInOnlineCourse": 1,
+      "HasLMSAccess": 1,
+      "AttendsLiveSession": 1,
+      "CanViewRecordings": 1,
+      "JoinsDiscussionForum": 1
+    },
+    "consts": [],
+    "stem": "Which activities do all students perform?",
+    "options": {
+      "A": "Enrolling in an online course, accessing LMS, attending live sessions, viewing lecture recordings.",
+      "B": "Enrolling in an online course, accessing LMS, attending live sessions, joining discussion forums.",
+      "C": "Enrolling in an online course, viewing lecture recordings, joining discussion forums.",
+      "D": "Accessing LMS, attending live sessions, submitting final assignments."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_097_q0",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (CompletedFoundationCourse(x))",
+      "∀x (CompletedFoundationCourse(x) → EligibleAdvancedCoursework(x))",
+      "∀x (¬EligibleAdvancedCoursework(x) → ¬CompletedSeminar(x))",
+      "∀x (CompletedSeminar(x) → PassedSpeakingModule(x))",
+      "∀x (¬HasPresentationSkills(x) → ¬EligibleAdvancedCoursework(x))",
+      "∀x (EligibleAdvancedCoursework(x) → PassedSpeakingModule(x))",
+      "∀x (CompletedFoundationCourse(x) → SubmittedThesis(x))",
+      "∀x (HasAcademicCommunication(x))",
+      "∀x (PassedSpeakingModule(x))"
+    ],
+    "preds": {
+      "CompletedFoundationCourse": 1,
+      "EligibleAdvancedCoursework": 1,
+      "CompletedSeminar": 1,
+      "PassedSpeakingModule": 1,
+      "HasPresentationSkills": 1,
+      "SubmittedThesis": 1,
+      "HasAcademicCommunication": 1
+    },
+    "consts": [],
+    "question": "Do all students complete the seminar?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_097_q1",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (CompletedFoundationCourse(x))",
+      "∀x (CompletedFoundationCourse(x) → EligibleAdvancedCoursework(x))",
+      "∀x (¬EligibleAdvancedCoursework(x) → ¬CompletedSeminar(x))",
+      "∀x (CompletedSeminar(x) → PassedSpeakingModule(x))",
+      "∀x (¬HasPresentationSkills(x) → ¬EligibleAdvancedCoursework(x))",
+      "∀x (EligibleAdvancedCoursework(x) → PassedSpeakingModule(x))",
+      "∀x (CompletedFoundationCourse(x) → SubmittedThesis(x))",
+      "∀x (HasAcademicCommunication(x))",
+      "∀x (PassedSpeakingModule(x))"
+    ],
+    "preds": {
+      "CompletedFoundationCourse": 1,
+      "EligibleAdvancedCoursework": 1,
+      "CompletedSeminar": 1,
+      "PassedSpeakingModule": 1,
+      "HasPresentationSkills": 1,
+      "SubmittedThesis": 1,
+      "HasAcademicCommunication": 1
+    },
+    "consts": [],
+    "stem": "Which qualifications do all students possess?",
+    "options": {
+      "A": "Completed foundational course, eligible for advanced coursework, submitted thesis, passed public speaking module, but not academic communication skills.",
+      "B": "Completed foundational course, eligible for advanced coursework, submitted thesis, academic communication skills, passed public speaking module.",
+      "C": "Completed foundational course, submitted thesis, academic communication skills, but not eligible for advanced coursework.",
+      "D": "Eligible for advanced coursework, academic communication skills, passed public speaking module, but not completed foundational course."
+    },
+    "gold": "B"
+  },
+  {
+    "id": "dev_098_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (SubmittedRegistration(x))",
+      "∀x (¬CompletedPrerequisites(x) → ¬EligibleAdvancedCourse(x))",
+      "∀x (¬MetDeadline(x) → ¬RegisteredAnyCourse(x))",
+      "∀x (CompletedPrerequisites(x))",
+      "∀x (AddedCourse(x))",
+      "∀x (RegisteredAnyCourse(x))",
+      "∀x (CompletedPrerequisites(x) → EnrolledWaitlistCourse(x))"
+    ],
+    "preds": {
+      "SubmittedRegistration": 1,
+      "CompletedPrerequisites": 1,
+      "EligibleAdvancedCourse": 1,
+      "MetDeadline": 1,
+      "RegisteredAnyCourse": 1,
+      "AddedCourse": 1,
+      "EnrolledWaitlistCourse": 1
+    },
+    "consts": [],
+    "stem": "Which statement follows from the premises?",
+    "options": {
+      "A": "It is not true that if missing the deadline prevents course registration, then all students submitted their registration requests.",
+      "B": "If the statement that missing the deadline prevents registration implies all students submitted registration requests, then that implication holds.",
+      "C": "If missing the deadline prevents registering for courses, then all students submitted their registration requests.",
+      "D": "The statement that missing the deadline prevents registration implies all students submitted registration requests is both true and false."
+    },
+    "gold": "B"
+  },
+  {
+    "id": "dev_098_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (SubmittedRegistration(x))",
+      "∀x (¬CompletedPrerequisites(x) → ¬EligibleAdvancedCourse(x))",
+      "∀x (¬MetDeadline(x) → ¬RegisteredAnyCourse(x))",
+      "∀x (CompletedPrerequisites(x))",
+      "∀x (AddedCourse(x))",
+      "∀x (RegisteredAnyCourse(x))",
+      "∀x (CompletedPrerequisites(x) → EnrolledWaitlistCourse(x))"
+    ],
+    "preds": {
+      "SubmittedRegistration": 1,
+      "CompletedPrerequisites": 1,
+      "EligibleAdvancedCourse": 1,
+      "MetDeadline": 1,
+      "RegisteredAnyCourse": 1,
+      "AddedCourse": 1,
+      "EnrolledWaitlistCourse": 1
+    },
+    "consts": [],
+    "question": "Do all students meet the registration deadline?",
+    "gold": "Yes"
+  },
+  {
+    "id": "dev_099_q0",
+    "type": "MCQ",
+    "kb_fols": [
+      "∀x (CanEnroll(x))",
+      "∀x (EnrolledCalculusI(x))",
+      "∀x (RegisteredAdvPhysics(x) → PassedClassicalMech(x))",
+      "∀x (¬RegisteredAdvPhysics(x) → ¬CanEnroll(x))",
+      "∀x (PassedPrerequisites(x))",
+      "∀x (PassedClassicalMech(x) → CanTakeDataStructures(x))",
+      "∀x (¬CanEnroll(x) → ¬EnrolledDataStructures(x))",
+      "∃x (RegisteredAdvPhysics(x))",
+      "∀x (EnrolledDataStructures(x))",
+      "∀x (PassedClassicalMech(x))",
+      "∀x (RegisteredAdvPhysics(x) → CanEnroll(x))"
+    ],
+    "preds": {
+      "CanEnroll": 1,
+      "EnrolledCalculusI": 1,
+      "RegisteredAdvPhysics": 1,
+      "PassedClassicalMech": 1,
+      "PassedPrerequisites": 1,
+      "CanTakeDataStructures": 1,
+      "EnrolledDataStructures": 1
+    },
+    "consts": [],
+    "stem": "Based on the above premises, which statement can be inferred?",
+    "options": {
+      "A": "If the existence of a student allowed to enroll implies that passing Classical Mechanics allows taking Data Structures, then that same implication holds.",
+      "B": "It is not true that if some student is allowed to enroll, then passing Classical Mechanics allows taking Data Structures.",
+      "C": "If some student is allowed to enroll, then passing Classical Mechanics implies they can take Data Structures.",
+      "D": "The statement that if some student is allowed to enroll, then passing Classical Mechanics implies they can take Data Structures is both true and false."
+    },
+    "gold": "A"
+  },
+  {
+    "id": "dev_099_q1",
+    "type": "YNU",
+    "kb_fols": [
+      "∀x (CanEnroll(x))",
+      "∀x (EnrolledCalculusI(x))",
+      "∀x (RegisteredAdvPhysics(x) → PassedClassicalMech(x))",
+      "∀x (¬RegisteredAdvPhysics(x) → ¬CanEnroll(x))",
+      "∀x (PassedPrerequisites(x))",
+      "∀x (PassedClassicalMech(x) → CanTakeDataStructures(x))",
+      "∀x (¬CanEnroll(x) → ¬EnrolledDataStructures(x))",
+      "∃x (RegisteredAdvPhysics(x))",
+      "∀x (EnrolledDataStructures(x))",
+      "∀x (PassedClassicalMech(x))",
+      "∀x (RegisteredAdvPhysics(x) → CanEnroll(x))"
+    ],
+    "preds": {
+      "CanEnroll": 1,
+      "EnrolledCalculusI": 1,
+      "RegisteredAdvPhysics": 1,
+      "PassedClassicalMech": 1,
+      "PassedPrerequisites": 1,
+      "CanTakeDataStructures": 1,
+      "EnrolledDataStructures": 1
+    },
+    "consts": [],
+    "question": "Is it true that if all students enrolled in Calculus I, then all students are allowed to enroll in courses?",
+    "gold": "Yes"
+  }
+]

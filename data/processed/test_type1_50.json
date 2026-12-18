@@ -1,0 +1,1644 @@
+[
+  {
+    "round": "round1",
+    "query_id": "T1_0021",
+    "premises": [
+      "If an artifact has a humidity-control log and no pest-damage report, then it is storage-ready.",
+      "If an artifact is storage-ready and has a provenance certificate, then it is eligible for exhibition.",
+      "If an artifact is eligible for exhibition and has curator approval, then it can be placed on public display.",
+      "If an artifact is fragile, then it requires low-light protection.",
+      "If an artifact requires low-light protection and can be placed on public display, then it must be displayed in a climate-controlled case.",
+      "The Amber Amulet has a humidity-control log.",
+      "The Amber Amulet has no pest-damage report.",
+      "The Amber Amulet has a provenance certificate.",
+      "The Amber Amulet has curator approval.",
+      "The Amber Amulet is fragile."
+    ],
+    "query": "Based on the museum conservation rules, which conclusion is logically supported?\nA. The Amber Amulet must be displayed in a climate-controlled case\nB. The Amber Amulet cannot be placed on public display\nC. The Amber Amulet needs pest treatment before storage\nD. The Amber Amulet lacks a provenance certificate",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. The Amber Amulet must be displayed in a climate-controlled case",
+      "The Amber Amulet must be displayed in a climate-controlled case"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0031",
+    "premises": [
+      "If a manuscript is scanned at 600 dpi and its metadata is complete, then it is preservation-ready.",
+      "If a manuscript is preservation-ready and its rights are cleared, then it is eligible for the public portal.",
+      "If a manuscript is eligible for the public portal and OCR has been verified, then it is searchable online.",
+      "If a manuscript contains personal data, then privacy review is required.",
+      "If privacy review is required and redaction is complete, then the manuscript is safe for public release.",
+      "The River Codex was scanned at 600 dpi.",
+      "The River Codex metadata is complete.",
+      "The River Codex rights are cleared.",
+      "The River Codex OCR has been verified.",
+      "The River Codex contains personal data."
+    ],
+    "query": "Based on the digitization rules, which conclusion is correct?\nA. The River Codex is not eligible for the public portal\nB. The River Codex is searchable online, but safe public release is not established\nC. The River Codex lacks OCR verification\nD. The River Codex is safe for public release because it contains personal data",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "B",
+    "aliases": [
+      "B",
+      "Option B",
+      "B. The River Codex is searchable online, but safe public release is not established",
+      "The River Codex is searchable online, but safe public release is not established"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0025",
+    "premises": [
+      "If a package is medical and weighs under 2 kilograms, then it receives priority delivery status.",
+      "If a package has priority delivery status and its route is clear, then it can be dispatched.",
+      "If a package can be dispatched and the weather is safe, then it is eligible to use the aerial corridor.",
+      "If a package is eligible to use the aerial corridor and an operator is assigned, then launch is approved.",
+      "If an emergency waiver is approved and an alternate route is mapped, then the route is clear.",
+      "The MedKit-7 package is medical.",
+      "The MedKit-7 package weighs under 2 kilograms.",
+      "An emergency waiver is approved for MedKit-7.",
+      "An alternate route is mapped for MedKit-7.",
+      "The weather is safe for MedKit-7."
+    ],
+    "query": "Based on the drone delivery rules, which conclusion is logically supported?\nA. MedKit-7 cannot be dispatched because the route is blocked\nB. MedKit-7 has launch approval\nC. MedKit-7 is eligible to use the aerial corridor\nD. MedKit-7 is not a priority package",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "C",
+    "aliases": [
+      "C",
+      "Option C",
+      "C. MedKit-7 is eligible to use the aerial corridor",
+      "MedKit-7 is eligible to use the aerial corridor"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0027",
+    "premises": [
+      "If a patient has a fever and low oxygen saturation, then the patient is placed in respiratory isolation.",
+      "If a patient is in respiratory isolation and has a positive rapid test, then the patient enters the antiviral protocol.",
+      "If a patient enters the antiviral protocol and has a completed renal screen, then the patient receives the standard antiviral dose.",
+      "If a patient has renal impairment, then the patient requires dose adjustment.",
+      "If a patient requires dose adjustment, then the patient should not receive the standard antiviral dose without review.",
+      "Mira has a fever.",
+      "Mira has low oxygen saturation.",
+      "Mira has a positive rapid test.",
+      "Mira has renal impairment."
+    ],
+    "query": "Based on the triage rules, which conclusion is correct?\nA. Mira can be discharged because the rapid test is positive\nB. Mira can receive the standard antiviral dose immediately\nC. Mira does not need respiratory isolation\nD. Mira enters the antiviral protocol and requires dose review",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "D",
+    "aliases": [
+      "D",
+      "Option D",
+      "D. Mira enters the antiviral protocol and requires dose review",
+      "Mira enters the antiviral protocol and requires dose review"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0035",
+    "premises": [
+      "If soil moisture is low and a heatwave is active, then irrigation is needed.",
+      "If irrigation is needed and the reservoir has water, then irrigation is scheduled.",
+      "If irrigation is scheduled and sensor calibration is current, then autonomous watering is allowed.",
+      "If pest risk is high, then pesticide review is required.",
+      "If pesticide review is required and agronomist approval is given, then chemical treatment is allowed.",
+      "Greenhouse Basil has low soil moisture.",
+      "A heatwave is active for Greenhouse Basil.",
+      "The Greenhouse Basil reservoir has water.",
+      "The Greenhouse Basil sensor calibration is current.",
+      "Greenhouse Basil has high pest risk."
+    ],
+    "query": "Based on the smart greenhouse rules, which conclusion is supported?\nA. The reservoir lacks water\nB. Chemical treatment is allowed for Greenhouse Basil\nC. Irrigation is unnecessary because a heatwave is active\nD. Autonomous watering is allowed for Greenhouse Basil",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "D",
+    "aliases": [
+      "D",
+      "Option D",
+      "D. Autonomous watering is allowed for Greenhouse Basil",
+      "Autonomous watering is allowed for Greenhouse Basil"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0039",
+    "premises": [
+      "If a vaccine batch stayed between 2 and 8 degrees Celsius and its seal is intact, then the batch is viable.",
+      "If a vaccine batch is viable and its temperature log is complete, then clinic distribution is allowed.",
+      "If clinic distribution is allowed and the recipient clinic is certified, then the batch can be administered.",
+      "If a temperature excursion is recorded, then quarantine is required.",
+      "If no temperature excursion is recorded and the seal is intact, then quarantine is not required.",
+      "Batch Nova stayed between 2 and 8 degrees Celsius.",
+      "Batch Nova has an intact seal.",
+      "Batch Nova has a complete temperature log.",
+      "The recipient clinic for Batch Nova is certified.",
+      "No temperature excursion is recorded for Batch Nova."
+    ],
+    "query": "Based on the cold-chain rules, which conclusion is logically supported?\nA. Batch Nova is not viable\nB. Batch Nova must be quarantined\nC. Batch Nova can be administered\nD. Batch Nova lacks a complete temperature log",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "C",
+    "aliases": [
+      "C",
+      "Option C",
+      "C. Batch Nova can be administered",
+      "Batch Nova can be administered"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0023",
+    "premises": [
+      "If a server is patched and its logs have been reviewed, then the incident is contained.",
+      "If an incident is contained and all affected passwords have been reset, then the affected account is secured.",
+      "If an affected account is secured and the forensic report has been submitted, then the case is audit-ready.",
+      "If a case is audit-ready and a manager signs off, then the case can be formally closed.",
+      "The Atlas server is patched.",
+      "The Atlas server logs have been reviewed.",
+      "All affected Atlas passwords have been reset.",
+      "The Atlas forensic report has been submitted."
+    ],
+    "query": "Based on the cybersecurity workflow, which statement is correct?\nA. The Atlas case is audit-ready, but formal closure is not established by the premises\nB. The Atlas case is formally closed\nC. The Atlas incident is not contained\nD. The Atlas account still needs password resets",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. The Atlas case is audit-ready, but formal closure is not established by the premises",
+      "The Atlas case is audit-ready, but formal closure is not established by the premises"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0033",
+    "premises": [
+      "If a reef shows bleaching signs and has a temperature anomaly, then a stress alert is issued.",
+      "If a reef has a stress alert and coral cover is below 30 percent, then it becomes a restoration priority.",
+      "If a reef is a restoration priority and local fishing pressure is high, then a temporary no-take zone is recommended.",
+      "If a temporary no-take zone is recommended and community consultation is complete, then the conservation plan is approved.",
+      "Azure Reef shows bleaching signs.",
+      "Azure Reef has a temperature anomaly.",
+      "Azure Reef has coral cover below 30 percent.",
+      "Azure Reef has high local fishing pressure."
+    ],
+    "query": "Based on the reef management rules, which conclusion follows?\nA. Azure Reef has no restoration priority\nB. Azure Reef's conservation plan is approved\nC. A temporary no-take zone is recommended for Azure Reef\nD. Azure Reef has no stress alert",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "C",
+    "aliases": [
+      "C",
+      "Option C",
+      "C. A temporary no-take zone is recommended for Azure Reef",
+      "A temporary no-take zone is recommended for Azure Reef"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0046",
+    "premises": [
+      "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+      "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+      "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+      "Linh has first-aid certification.",
+      "Linh completed patient privacy training.",
+      "Linh has morning availability.",
+      "The morning triage shift needs 3 volunteers.",
+      "No premise states that Linh has pharmacy training."
+    ],
+    "query": "Which conclusion is supported by the clinic roster premises?\nA. Linh receives a blue access badge\nB. Linh has pharmacy training\nC. The morning triage shift needs 5 volunteers\nD. Linh cannot assist at the triage desk",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. Linh receives a blue access badge",
+      "Linh receives a blue access badge"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0013",
+    "premises": [
+      "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+      "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+      "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+      "Manuscript Nova reports a preregistered hypothesis.",
+      "Manuscript Nova releases its analysis code.",
+      "Manuscript Nova does not include a graphical abstract.",
+      "Manuscripts without graphical abstracts can still be peer reviewed."
+    ],
+    "query": "Which conclusion follows from the premises?\nA. Manuscript Nova fails the reproducibility checklist\nB. Manuscript Nova cannot be peer reviewed\nC. Manuscript Nova lacks methodological transparency\nD. Manuscript Nova is eligible for open science recognition",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "D",
+    "aliases": [
+      "D",
+      "Option D",
+      "D. Manuscript Nova is eligible for open science recognition",
+      "Manuscript Nova is eligible for open science recognition"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0015",
+    "premises": [
+      "If a warehouse robot has obstacle detection, then it can navigate aisles safely.",
+      "If a robot can navigate aisles safely and has barcode scanning, then it can pick inventory items.",
+      "If a robot can pick inventory items and has weight verification, then it can prepare outbound orders.",
+      "Robot Kappa has obstacle detection.",
+      "Robot Kappa has barcode scanning.",
+      "Robot Kappa lacks weight verification.",
+      "Robot Kappa has a long-life battery."
+    ],
+    "query": "Based on the premises, which conclusion is correct?\nA. Robot Kappa can prepare outbound orders\nB. Robot Kappa can pick inventory items\nC. Robot Kappa has weight verification\nD. Robot Kappa cannot navigate aisles safely",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "B",
+    "aliases": [
+      "B",
+      "Option B",
+      "B. Robot Kappa can pick inventory items",
+      "Robot Kappa can pick inventory items"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0007",
+    "premises": [
+      "If a satellite has calibrated thermal sensors, then it can monitor surface temperature.",
+      "If a satellite can monitor surface temperature and has cloud-penetrating radar, then it can support disaster mapping.",
+      "If a satellite supports disaster mapping, then it can provide emergency response data.",
+      "Satellite Vega has calibrated thermal sensors.",
+      "Satellite Vega does not have cloud-penetrating radar.",
+      "Satellite Vega has a high-resolution optical camera.",
+      "All satellites with high-resolution optical cameras can capture daytime images."
+    ],
+    "query": "Based on the premises, which statement is best supported?\nA. Satellite Vega can support disaster mapping\nB. Satellite Vega can monitor surface temperature and capture daytime images\nC. Satellite Vega can provide emergency response data\nD. Satellite Vega has cloud-penetrating radar",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "B",
+    "aliases": [
+      "B",
+      "Option B",
+      "B. Satellite Vega can monitor surface temperature and capture daytime images",
+      "Satellite Vega can monitor surface temperature and capture daytime images"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0041",
+    "premises": [
+      "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+      "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+      "Every researcher who may join Study Alpha is listed as an active contributor.",
+      "Asha completed ethics training.",
+      "Asha has lab access.",
+      "Asha has supervisor approval.",
+      "Study Alpha has 12 enrolled participants.",
+      "No premise states whether Asha has budget approval."
+    ],
+    "query": "Based on the premises, which option is logically supported?\nA. Asha may join Study Alpha\nB. Asha cannot handle participant data\nC. Asha has budget approval\nD. Study Alpha has 20 enrolled participants",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. Asha may join Study Alpha",
+      "Asha may join Study Alpha"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0026",
+    "premises": [
+      "If a package is medical and weighs under 2 kilograms, then it receives priority delivery status.",
+      "If a package has priority delivery status and its route is clear, then it can be dispatched.",
+      "If a package can be dispatched and the weather is safe, then it is eligible to use the aerial corridor.",
+      "If a package is eligible to use the aerial corridor and an operator is assigned, then launch is approved.",
+      "If an emergency waiver is approved and an alternate route is mapped, then the route is clear.",
+      "The MedKit-7 package is medical.",
+      "The MedKit-7 package weighs under 2 kilograms.",
+      "An emergency waiver is approved for MedKit-7.",
+      "An alternate route is mapped for MedKit-7.",
+      "The weather is safe for MedKit-7."
+    ],
+    "query": "Is MedKit-7 eligible to use the aerial corridor, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0022",
+    "premises": [
+      "If an artifact has a humidity-control log and no pest-damage report, then it is storage-ready.",
+      "If an artifact is storage-ready and has a provenance certificate, then it is eligible for exhibition.",
+      "If an artifact is eligible for exhibition and has curator approval, then it can be placed on public display.",
+      "If an artifact is fragile, then it requires low-light protection.",
+      "If an artifact requires low-light protection and can be placed on public display, then it must be displayed in a climate-controlled case.",
+      "The Amber Amulet has a humidity-control log.",
+      "The Amber Amulet has no pest-damage report.",
+      "The Amber Amulet has a provenance certificate.",
+      "The Amber Amulet has curator approval.",
+      "The Amber Amulet is fragile."
+    ],
+    "query": "Does the Amber Amulet qualify for public display, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0030",
+    "premises": [
+      "If a solar array is online and the battery bank is charged, then the microgrid can island from the main grid.",
+      "If the microgrid can island and the load forecast is stable, then night service can be maintained.",
+      "If night service can be maintained and the diesel backup has been tested, then the microgrid has a high resilience score.",
+      "If the microgrid has a high resilience score and community notification has been sent, then the emergency hub is ready.",
+      "The Harbor microgrid solar array is online.",
+      "The Harbor microgrid battery bank is charged.",
+      "The Harbor load forecast is stable.",
+      "The Harbor diesel backup has been tested."
+    ],
+    "query": "Does the Harbor microgrid have a high resilience score, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0034",
+    "premises": [
+      "If a reef shows bleaching signs and has a temperature anomaly, then a stress alert is issued.",
+      "If a reef has a stress alert and coral cover is below 30 percent, then it becomes a restoration priority.",
+      "If a reef is a restoration priority and local fishing pressure is high, then a temporary no-take zone is recommended.",
+      "If a temporary no-take zone is recommended and community consultation is complete, then the conservation plan is approved.",
+      "Azure Reef shows bleaching signs.",
+      "Azure Reef has a temperature anomaly.",
+      "Azure Reef has coral cover below 30 percent.",
+      "Azure Reef has high local fishing pressure."
+    ],
+    "query": "Is a temporary no-take zone recommended for Azure Reef, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0042",
+    "premises": [
+      "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+      "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+      "Every researcher who may join Study Alpha is listed as an active contributor.",
+      "Asha completed ethics training.",
+      "Asha has lab access.",
+      "Asha has supervisor approval.",
+      "Study Alpha has 12 enrolled participants.",
+      "No premise states whether Asha has budget approval."
+    ],
+    "query": "Is Asha listed as an active contributor?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0024",
+    "premises": [
+      "If a server is patched and its logs have been reviewed, then the incident is contained.",
+      "If an incident is contained and all affected passwords have been reset, then the affected account is secured.",
+      "If an affected account is secured and the forensic report has been submitted, then the case is audit-ready.",
+      "If a case is audit-ready and a manager signs off, then the case can be formally closed.",
+      "The Atlas server is patched.",
+      "The Atlas server logs have been reviewed.",
+      "All affected Atlas passwords have been reset.",
+      "The Atlas forensic report has been submitted."
+    ],
+    "query": "Do the premises prove that the Atlas case can be formally closed?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0028",
+    "premises": [
+      "If a patient has a fever and low oxygen saturation, then the patient is placed in respiratory isolation.",
+      "If a patient is in respiratory isolation and has a positive rapid test, then the patient enters the antiviral protocol.",
+      "If a patient enters the antiviral protocol and has a completed renal screen, then the patient receives the standard antiviral dose.",
+      "If a patient has renal impairment, then the patient requires dose adjustment.",
+      "If a patient requires dose adjustment, then the patient should not receive the standard antiviral dose without review.",
+      "Mira has a fever.",
+      "Mira has low oxygen saturation.",
+      "Mira has a positive rapid test.",
+      "Mira has renal impairment."
+    ],
+    "query": "Do the premises establish that Mira should receive the standard antiviral dose?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0008",
+    "premises": [
+      "If a satellite has calibrated thermal sensors, then it can monitor surface temperature.",
+      "If a satellite can monitor surface temperature and has cloud-penetrating radar, then it can support disaster mapping.",
+      "If a satellite supports disaster mapping, then it can provide emergency response data.",
+      "Satellite Vega has calibrated thermal sensors.",
+      "Satellite Vega does not have cloud-penetrating radar.",
+      "Satellite Vega has a high-resolution optical camera.",
+      "All satellites with high-resolution optical cameras can capture daytime images."
+    ],
+    "query": "Does having thermal sensors and an optical camera guarantee emergency response data in this case?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0016",
+    "premises": [
+      "If a warehouse robot has obstacle detection, then it can navigate aisles safely.",
+      "If a robot can navigate aisles safely and has barcode scanning, then it can pick inventory items.",
+      "If a robot can pick inventory items and has weight verification, then it can prepare outbound orders.",
+      "Robot Kappa has obstacle detection.",
+      "Robot Kappa has barcode scanning.",
+      "Robot Kappa lacks weight verification.",
+      "Robot Kappa has a long-life battery."
+    ],
+    "query": "Does Robot Kappa satisfy every requirement for preparing outbound orders?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0032",
+    "premises": [
+      "If a manuscript is scanned at 600 dpi and its metadata is complete, then it is preservation-ready.",
+      "If a manuscript is preservation-ready and its rights are cleared, then it is eligible for the public portal.",
+      "If a manuscript is eligible for the public portal and OCR has been verified, then it is searchable online.",
+      "If a manuscript contains personal data, then privacy review is required.",
+      "If privacy review is required and redaction is complete, then the manuscript is safe for public release.",
+      "The River Codex was scanned at 600 dpi.",
+      "The River Codex metadata is complete.",
+      "The River Codex rights are cleared.",
+      "The River Codex OCR has been verified.",
+      "The River Codex contains personal data."
+    ],
+    "query": "Do the premises establish that the River Codex is safe for public release?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      3,
+      4,
+      9
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0043",
+    "premises": [
+      "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+      "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+      "Every researcher who may join Study Alpha is listed as an active contributor.",
+      "Asha completed ethics training.",
+      "Asha has lab access.",
+      "Asha has supervisor approval.",
+      "Study Alpha has 12 enrolled participants.",
+      "No premise states whether Asha has budget approval."
+    ],
+    "query": "Does Asha have budget approval?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Uncertain",
+    "aliases": [
+      "U",
+      "uncertain"
+    ],
+    "gold_premises_used": [
+      7
+    ]
+  },
+  {
+    "round": "round1",
+    "query_id": "T1_0048",
+    "premises": [
+      "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+      "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+      "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+      "Linh has first-aid certification.",
+      "Linh completed patient privacy training.",
+      "Linh has morning availability.",
+      "The morning triage shift needs 3 volunteers.",
+      "No premise states that Linh has pharmacy training."
+    ],
+    "query": "Does Linh have pharmacy training?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Uncertain",
+    "aliases": [
+      "U",
+      "uncertain"
+    ],
+    "gold_premises_used": [
+      7
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0001",
+    "premises": [
+      "If a city bus route has real-time tracking and wheelchair-accessible vehicles, then it qualifies for priority transit funding.",
+      "If a route qualifies for priority transit funding and serves at least three hospitals, then it receives emergency mobility status.",
+      "If a route receives emergency mobility status, then it must operate during severe weather.",
+      "Route Blue-17 has real-time tracking.",
+      "Route Blue-17 uses wheelchair-accessible vehicles.",
+      "Route Blue-17 serves two hospitals.",
+      "Route Blue-17 connects to the central train station."
+    ],
+    "query": "Based on the premises, which conclusion is logically supported?\nA. Route Blue-17 qualifies for priority transit funding\nB. Route Blue-17 receives emergency mobility status\nC. Route Blue-17 must operate during severe weather\nD. Route Blue-17 serves at least three hospitals",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. Route Blue-17 qualifies for priority transit funding",
+      "Route Blue-17 qualifies for priority transit funding"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0003",
+    "premises": [
+      "If a software module has complete unit tests, then it is eligible for automated deployment.",
+      "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+      "If a module can be released to production, then it must have rollback documentation.",
+      "Module Orion has complete unit tests.",
+      "Module Orion has not passed security scanning.",
+      "Module Orion has rollback documentation.",
+      "Module Orion is written in Rust."
+    ],
+    "query": "Based on the premises, which statement is correct?\nA. Module Orion can be released to production\nB. Module Orion is eligible for automated deployment\nC. Module Orion cannot have rollback documentation\nD. Module Orion passed security scanning",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "B",
+    "aliases": [
+      "B",
+      "Option B",
+      "B. Module Orion is eligible for automated deployment",
+      "Module Orion is eligible for automated deployment"
+    ],
+    "gold_premises_used": [
+      0,
+      3
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0004",
+    "premises": [
+      "If a software module has complete unit tests, then it is eligible for automated deployment.",
+      "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+      "If a module can be released to production, then it must have rollback documentation.",
+      "Module Orion has complete unit tests.",
+      "Module Orion has not passed security scanning.",
+      "Module Orion has rollback documentation.",
+      "Module Orion is written in Rust."
+    ],
+    "query": "Does rollback documentation alone prove that Module Orion can be released to production?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "No",
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0005",
+    "premises": [
+      "If an archaeological site has stratified soil layers and preserved pottery, then it is eligible for cultural heritage review.",
+      "If a site is eligible for cultural heritage review and has written records, then it can be proposed for protected status.",
+      "If a site is proposed for protected status, then excavation must pause.",
+      "Site Mira has stratified soil layers.",
+      "Site Mira has preserved pottery.",
+      "No written records have been found for Site Mira.",
+      "Site Mira contains animal bones."
+    ],
+    "query": "Which conclusion follows from the premises?\nA. Site Mira has written records\nB. Site Mira must immediately pause excavation\nC. Site Mira is eligible for cultural heritage review\nD. Site Mira cannot contain animal bones",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "C",
+    "aliases": [
+      "C",
+      "Option C",
+      "C. Site Mira is eligible for cultural heritage review",
+      "Site Mira is eligible for cultural heritage review"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0006",
+    "premises": [
+      "If an archaeological site has stratified soil layers and preserved pottery, then it is eligible for cultural heritage review.",
+      "If a site is eligible for cultural heritage review and has written records, then it can be proposed for protected status.",
+      "If a site is proposed for protected status, then excavation must pause.",
+      "Site Mira has stratified soil layers.",
+      "Site Mira has preserved pottery.",
+      "No written records have been found for Site Mira.",
+      "Site Mira contains animal bones."
+    ],
+    "query": "Is Site Mira eligible for cultural heritage review, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Yes",
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0009",
+    "premises": [
+      "If a restaurant sources ingredients locally, then it reduces transport emissions.",
+      "If a restaurant reduces transport emissions and uses compostable packaging, then it qualifies for the green dining label.",
+      "If a restaurant qualifies for the green dining label, then it appears in the city's sustainable food guide.",
+      "Restaurant Lotus sources ingredients locally.",
+      "Restaurant Lotus uses plastic packaging.",
+      "Restaurant Lotus offers a vegetarian menu.",
+      "Every restaurant offering a vegetarian menu can apply for the plant-forward directory."
+    ],
+    "query": "Which conclusion is logically supported?\nA. Restaurant Lotus qualifies for the green dining label\nB. Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory\nC. Restaurant Lotus appears in the sustainable food guide\nD. Restaurant Lotus uses compostable packaging",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "B",
+    "aliases": [
+      "B",
+      "Option B",
+      "B. Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory",
+      "Restaurant Lotus reduces transport emissions and can apply for the plant-forward directory"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0010",
+    "premises": [
+      "If a restaurant sources ingredients locally, then it reduces transport emissions.",
+      "If a restaurant reduces transport emissions and uses compostable packaging, then it qualifies for the green dining label.",
+      "If a restaurant qualifies for the green dining label, then it appears in the city's sustainable food guide.",
+      "Restaurant Lotus sources ingredients locally.",
+      "Restaurant Lotus uses plastic packaging.",
+      "Restaurant Lotus offers a vegetarian menu.",
+      "Every restaurant offering a vegetarian menu can apply for the plant-forward directory."
+    ],
+    "query": "Can Restaurant Lotus apply for the plant-forward directory, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Yes",
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      5,
+      6
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0011",
+    "premises": [
+      "If a patient completes pre-surgery screening and has normal blood pressure, then they are cleared for outpatient surgery.",
+      "If a patient is cleared for outpatient surgery and has an escort available, then they can be discharged the same day.",
+      "If a patient can be discharged the same day, then they receive home-care instructions.",
+      "Patient Elena completed pre-surgery screening.",
+      "Patient Elena has normal blood pressure.",
+      "Patient Elena does not have an escort available.",
+      "Patient Elena received a reminder call."
+    ],
+    "query": "Based on the premises, which statement is logically valid?\nA. Elena is cleared for outpatient surgery\nB. Elena can be discharged the same day\nC. Elena has an escort available\nD. Elena cannot receive reminder calls",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. Elena is cleared for outpatient surgery",
+      "Elena is cleared for outpatient surgery"
+    ],
+    "gold_premises_used": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0012",
+    "premises": [
+      "If a patient completes pre-surgery screening and has normal blood pressure, then they are cleared for outpatient surgery.",
+      "If a patient is cleared for outpatient surgery and has an escort available, then they can be discharged the same day.",
+      "If a patient can be discharged the same day, then they receive home-care instructions.",
+      "Patient Elena completed pre-surgery screening.",
+      "Patient Elena has normal blood pressure.",
+      "Patient Elena does not have an escort available.",
+      "Patient Elena received a reminder call."
+    ],
+    "query": "Does Elena meet all stated requirements for same-day discharge?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "No",
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0014",
+    "premises": [
+      "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+      "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+      "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+      "Manuscript Nova reports a preregistered hypothesis.",
+      "Manuscript Nova releases its analysis code.",
+      "Manuscript Nova does not include a graphical abstract.",
+      "Manuscripts without graphical abstracts can still be peer reviewed."
+    ],
+    "query": "Is Manuscript Nova eligible for open science recognition, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Yes",
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0017",
+    "premises": [
+      "If a community garden collects rainwater, then it reduces municipal water use.",
+      "If a garden reduces municipal water use and grows native plants, then it supports local biodiversity.",
+      "If a garden supports local biodiversity and hosts public workshops, then it qualifies for environmental education funding.",
+      "Garden Fern collects rainwater.",
+      "Garden Fern grows native plants.",
+      "Garden Fern does not host public workshops.",
+      "Garden Fern has compost bins."
+    ],
+    "query": "Which statement is supported by the premises?\nA. Garden Fern hosts public workshops\nB. Garden Fern qualifies for environmental education funding\nC. Garden Fern supports local biodiversity\nD. Garden Fern does not reduce municipal water use",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "C",
+    "aliases": [
+      "C",
+      "Option C",
+      "C. Garden Fern supports local biodiversity",
+      "Garden Fern supports local biodiversity"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0018",
+    "premises": [
+      "If a community garden collects rainwater, then it reduces municipal water use.",
+      "If a garden reduces municipal water use and grows native plants, then it supports local biodiversity.",
+      "If a garden supports local biodiversity and hosts public workshops, then it qualifies for environmental education funding.",
+      "Garden Fern collects rainwater.",
+      "Garden Fern grows native plants.",
+      "Garden Fern does not host public workshops.",
+      "Garden Fern has compost bins."
+    ],
+    "query": "Does Garden Fern support local biodiversity, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Yes",
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0029",
+    "premises": [
+      "If a solar array is online and the battery bank is charged, then the microgrid can island from the main grid.",
+      "If the microgrid can island and the load forecast is stable, then night service can be maintained.",
+      "If night service can be maintained and the diesel backup has been tested, then the microgrid has a high resilience score.",
+      "If the microgrid has a high resilience score and community notification has been sent, then the emergency hub is ready.",
+      "The Harbor microgrid solar array is online.",
+      "The Harbor microgrid battery bank is charged.",
+      "The Harbor load forecast is stable.",
+      "The Harbor diesel backup has been tested."
+    ],
+    "query": "Based on the microgrid readiness rules, which conclusion is supported?\nA. The Harbor microgrid can maintain night service and has a high resilience score\nB. The Harbor emergency hub is ready\nC. The Harbor microgrid cannot island from the main grid\nD. The Harbor battery bank still needs charging",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "A",
+    "aliases": [
+      "A",
+      "Option A",
+      "A. The Harbor microgrid can maintain night service and has a high resilience score",
+      "The Harbor microgrid can maintain night service and has a high resilience score"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0036",
+    "premises": [
+      "If soil moisture is low and a heatwave is active, then irrigation is needed.",
+      "If irrigation is needed and the reservoir has water, then irrigation is scheduled.",
+      "If irrigation is scheduled and sensor calibration is current, then autonomous watering is allowed.",
+      "If pest risk is high, then pesticide review is required.",
+      "If pesticide review is required and agronomist approval is given, then chemical treatment is allowed.",
+      "Greenhouse Basil has low soil moisture.",
+      "A heatwave is active for Greenhouse Basil.",
+      "The Greenhouse Basil reservoir has water.",
+      "The Greenhouse Basil sensor calibration is current.",
+      "Greenhouse Basil has high pest risk."
+    ],
+    "query": "Do the premises establish that chemical treatment is allowed for Greenhouse Basil?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "No",
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      3,
+      4,
+      9
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0037",
+    "premises": [
+      "If a habitat module has a functional CO2 scrubber and oxygen reserves above threshold, then it is habitable.",
+      "If a habitat module is habitable and its radiation shield is deployed, then crew can remain for an extended shift.",
+      "If crew can remain for an extended shift and the docking port is sealed, then maintenance EVA can be postponed.",
+      "If a micrometeor alert is active, then external EVA is suspended.",
+      "Module Lyra has a functional CO2 scrubber.",
+      "Module Lyra has oxygen reserves above threshold.",
+      "Module Lyra has its radiation shield deployed.",
+      "Module Lyra docking port is sealed.",
+      "A micrometeor alert is active for Module Lyra."
+    ],
+    "query": "Based on the spacecraft habitat rules, which conclusion is correct?\nA. Oxygen reserves are below threshold\nB. Module Lyra is uninhabitable\nC. Immediate maintenance EVA is required\nD. Crew can remain for an extended shift, and external EVA is suspended",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "gold_answer": "D",
+    "aliases": [
+      "D",
+      "Option D",
+      "D. Crew can remain for an extended shift, and external EVA is suspended",
+      "Crew can remain for an extended shift, and external EVA is suspended"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0038",
+    "premises": [
+      "If a habitat module has a functional CO2 scrubber and oxygen reserves above threshold, then it is habitable.",
+      "If a habitat module is habitable and its radiation shield is deployed, then crew can remain for an extended shift.",
+      "If crew can remain for an extended shift and the docking port is sealed, then maintenance EVA can be postponed.",
+      "If a micrometeor alert is active, then external EVA is suspended.",
+      "Module Lyra has a functional CO2 scrubber.",
+      "Module Lyra has oxygen reserves above threshold.",
+      "Module Lyra has its radiation shield deployed.",
+      "Module Lyra docking port is sealed.",
+      "A micrometeor alert is active for Module Lyra."
+    ],
+    "query": "Can crew remain for an extended shift in Module Lyra, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "Yes",
+    "aliases": [
+      "Yes",
+      "Y",
+      "yes"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0040",
+    "premises": [
+      "If a vaccine batch stayed between 2 and 8 degrees Celsius and its seal is intact, then the batch is viable.",
+      "If a vaccine batch is viable and its temperature log is complete, then clinic distribution is allowed.",
+      "If clinic distribution is allowed and the recipient clinic is certified, then the batch can be administered.",
+      "If a temperature excursion is recorded, then quarantine is required.",
+      "If no temperature excursion is recorded and the seal is intact, then quarantine is not required.",
+      "Batch Nova stayed between 2 and 8 degrees Celsius.",
+      "Batch Nova has an intact seal.",
+      "Batch Nova has a complete temperature log.",
+      "The recipient clinic for Batch Nova is certified.",
+      "No temperature excursion is recorded for Batch Nova."
+    ],
+    "query": "Is quarantine required for Batch Nova, according to the premises?",
+    "options": [
+      "Yes",
+      "No",
+      "Uncertain"
+    ],
+    "gold_answer": "No",
+    "aliases": [
+      "No",
+      "N",
+      "no"
+    ],
+    "gold_premises_used": [
+      4,
+      6,
+      9
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0044",
+    "premises": [
+      "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+      "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+      "Every researcher who may join Study Alpha is listed as an active contributor.",
+      "Asha completed ethics training.",
+      "Asha has lab access.",
+      "Asha has supervisor approval.",
+      "Study Alpha has 12 enrolled participants.",
+      "No premise states whether Asha has budget approval."
+    ],
+    "query": "How many enrolled participants does Study Alpha have?",
+    "options": [],
+    "gold_answer": "12",
+    "aliases": [
+      "12"
+    ],
+    "gold_premises_used": [
+      6
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0045",
+    "premises": [
+      "If a researcher completed ethics training and has lab access, then that researcher can handle participant data.",
+      "If a researcher can handle participant data and has supervisor approval, then that researcher may join Study Alpha.",
+      "Every researcher who may join Study Alpha is listed as an active contributor.",
+      "Asha completed ethics training.",
+      "Asha has lab access.",
+      "Asha has supervisor approval.",
+      "Study Alpha has 12 enrolled participants.",
+      "No premise states whether Asha has budget approval."
+    ],
+    "query": "Which researcher may join Study Alpha?",
+    "options": [],
+    "gold_answer": "Asha",
+    "aliases": [
+      "Asha"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0049",
+    "premises": [
+      "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+      "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+      "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+      "Linh has first-aid certification.",
+      "Linh completed patient privacy training.",
+      "Linh has morning availability.",
+      "The morning triage shift needs 3 volunteers.",
+      "No premise states that Linh has pharmacy training."
+    ],
+    "query": "How many volunteers does the morning triage shift need?",
+    "options": [],
+    "gold_answer": "3",
+    "aliases": [
+      "3"
+    ],
+    "gold_premises_used": [
+      6
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0050",
+    "premises": [
+      "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+      "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+      "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+      "Linh has first-aid certification.",
+      "Linh completed patient privacy training.",
+      "Linh has morning availability.",
+      "The morning triage shift needs 3 volunteers.",
+      "No premise states that Linh has pharmacy training."
+    ],
+    "query": "Which volunteer is assigned to the morning triage shift?",
+    "options": [],
+    "gold_answer": "Linh",
+    "aliases": [
+      "Linh"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0051",
+    "premises": [
+      "If a city bus route has real-time tracking and wheelchair-accessible vehicles, then it qualifies for priority transit funding.",
+      "If a route qualifies for priority transit funding and serves at least three hospitals, then it receives emergency mobility status.",
+      "If a route receives emergency mobility status, then it must operate during severe weather.",
+      "Route Blue-17 has real-time tracking.",
+      "Route Blue-17 uses wheelchair-accessible vehicles.",
+      "Route Blue-17 serves two hospitals.",
+      "Route Blue-17 connects to the central train station."
+    ],
+    "query": "How many hospitals does Route Blue-17 serve?",
+    "options": [],
+    "gold_answer": "2",
+    "aliases": [
+      "2",
+      "two",
+      "Two"
+    ],
+    "gold_premises_used": [
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0052",
+    "premises": [
+      "If a software module has complete unit tests, then it is eligible for automated deployment.",
+      "If a module is eligible for automated deployment and has passed security scanning, then it can be released to production.",
+      "If a module can be released to production, then it must have rollback documentation.",
+      "Module Orion has complete unit tests.",
+      "Module Orion has not passed security scanning.",
+      "Module Orion has rollback documentation.",
+      "Module Orion is written in Rust."
+    ],
+    "query": "Which software module is eligible for automated deployment?",
+    "options": [],
+    "gold_answer": "Module Orion",
+    "aliases": [
+      "Module Orion",
+      "Orion",
+      "module Orion"
+    ],
+    "gold_premises_used": [
+      0,
+      3
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0053",
+    "premises": [
+      "If a clinic volunteer has first-aid certification and completed patient privacy training, then the volunteer may assist at the triage desk.",
+      "If a volunteer may assist at the triage desk and has morning availability, then the volunteer is assigned to the morning triage shift.",
+      "Every volunteer assigned to the morning triage shift receives a blue access badge.",
+      "Linh has first-aid certification.",
+      "Linh completed patient privacy training.",
+      "Linh has morning availability.",
+      "The morning triage shift needs 3 volunteers.",
+      "No premise states that Linh has pharmacy training."
+    ],
+    "query": "Which volunteer receives a blue access badge?",
+    "options": [],
+    "gold_answer": "Linh",
+    "aliases": [
+      "Linh",
+      "Volunteer Linh",
+      "volunteer Linh"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": "round2",
+    "query_id": "T1_0054",
+    "premises": [
+      "If a manuscript reports a preregistered hypothesis, then it improves methodological transparency.",
+      "If a manuscript improves methodological transparency and releases its analysis code, then it passes the reproducibility checklist.",
+      "If a manuscript passes the reproducibility checklist, then it is eligible for open science recognition.",
+      "Manuscript Nova reports a preregistered hypothesis.",
+      "Manuscript Nova releases its analysis code.",
+      "Manuscript Nova does not include a graphical abstract.",
+      "Manuscripts without graphical abstracts can still be peer reviewed."
+    ],
+    "query": "Which manuscript passes the reproducibility checklist?",
+    "options": [],
+    "gold_answer": "Manuscript Nova",
+    "aliases": [
+      "Manuscript Nova",
+      "Nova"
+    ],
+    "gold_premises_used": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+]
