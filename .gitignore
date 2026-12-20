@@ -3,6 +3,8 @@
 !/data/processed/
 /data/processed/*
 !/data/processed/dev_100_records.json
+!/data/processed/dev_100_records_fixed.json
+!/data/processed/dev_100_records_fixed_audit.json
 !/data/processed/dev_100_questions_eval.json
 !/data/processed/test_type1_50.json
 !/data/processed/audit_report.md
