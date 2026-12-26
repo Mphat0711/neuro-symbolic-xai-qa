@@ -51,7 +51,7 @@ def run_pure_nl_cot(
     usr_p = f"Selected Premises:\n{prem_txt}\n\nQuestion: {query}\nPredicted Answer: {predicted_answer}"
     raw = llm_backend.generate(
         [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}],
-        max_new_tokens=512,
+        max_new_tokens=768,
         temperature=0.0,
     )
     obj = _extract_json(raw)
@@ -307,13 +307,13 @@ def _run_symbcot_planner_solver(
     usr_p = f"Paired Premises:\n{prem_txt}\n\nQuestion: {query}\nPredicted Answer: {predicted_answer}"
     raw = llm_backend.generate(
         [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}],
-        max_new_tokens=640,
+        max_new_tokens=1024,
         temperature=0.0,
     )
     obj = _extract_json(raw)
     return {
         "plan": obj.get("plan", []),
-        "steps": obj.get("steps", []),
+        "steps": [st for st in obj.get("steps", []) if isinstance(st, dict)],
         "explanation": str(obj.get("explanation", "")).strip(),
     }
 
@@ -348,14 +348,15 @@ def run_joint_nl_fol_cot(
     )
     raw_ver = llm_backend.generate(
         [{"role": "system", "content": ver_sys_p}, {"role": "user", "content": ver_usr_p}],
-        max_new_tokens=640,
+        max_new_tokens=1024,
         temperature=0.0,
     )
     verified = _extract_json(raw_ver)
+    v_steps = [st for st in verified.get("steps", []) if isinstance(st, dict)]
     return {
         "method": "C_joint_nl_fol_cot",
         "plan": verified.get("plan", draft.get("plan", [])),
-        "steps": verified.get("steps", draft.get("steps", [])),
+        "steps": v_steps or draft.get("steps", []),
         "explanation": str(verified.get("explanation", draft.get("explanation", ""))).strip(),
         "draft": draft,
         "num_llm_calls": 2,
@@ -393,9 +394,12 @@ def run_verified_refinement(
     ver = verify_trace(cur.get("steps", []), premises_fol, gold_premises_used=selected_indices)
 
     for _ in range(max_iters):
-        if ver["proof_validity"] == 1.0 or not ver["errors"]:
+        if ver["proof_validity"] == 1.0:
             break
-        err_txt = "\n".join(f"- {e}" for e in ver["errors"])
+        err_list = ver["errors"] or [
+            "Previous output produced empty or unparseable `steps`. Return complete valid JSON with `steps` and `explanation`."
+        ]
+        err_txt = "\n".join(f"- {e}" for e in err_list)
         prem_txt = "\n".join(
             f"P{i}: {premises_nl[i]} | FOL: {premises_fol[i]}" for i in selected_indices
         )
@@ -411,12 +415,13 @@ def run_verified_refinement(
         )
         raw = llm_backend.generate(
             [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}],
-            max_new_tokens=640,
+            max_new_tokens=1024,
             temperature=0.0,
         )
         llm_calls += 1
         cur = _extract_json(raw)
-        ver = verify_trace(cur.get("steps", []), premises_fol, gold_premises_used=selected_indices)
+        cur["steps"] = [st for st in cur.get("steps", []) if isinstance(st, dict)]
+        ver = verify_trace(cur["steps"], premises_fol, gold_premises_used=selected_indices)
 
     return {
         "method": "D_verified_refinement",

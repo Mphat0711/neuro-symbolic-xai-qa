@@ -60,6 +60,17 @@ def verify_trace(
     valid_count = 0
 
     for idx, st in enumerate(steps):
+        if not isinstance(st, dict):
+            sid = f"D{idx + 1}"
+            errors.append(f"Step {sid}: expected dict step object, got {type(st).__name__}.")
+            step_results.append({
+                "step_id": sid,
+                "sources": [],
+                "conclusion_fol": "",
+                "status": "INVALID",
+                "reason": "Malformed step entry (not a JSON object).",
+            })
+            continue
         sid = str(st.get("step_id") or f"D{idx + 1}")
         srcs = [str(s).strip() for s in st.get("sources", [])]
         conc_fol = str(st.get("conclusion_fol", "")).strip()
