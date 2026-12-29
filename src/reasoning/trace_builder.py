@@ -173,7 +173,7 @@ def build_symbolic_derivation_trace(
                 t = tok.strip()
                 if t and not re.fullmatch(r"[x-z]", t):
                     consts.add(t)
-    const_list = sorted(consts)[:8]  # cap combinatorial grounding
+    const_list = sorted(consts)[:5]  # cap combinatorial grounding
 
     derived_formulas = set(facts.values())
     steps_by_id: Dict[str, Dict[str, Any]] = {}
@@ -185,6 +185,8 @@ def build_symbolic_derivation_trace(
     while changed and step_num < max_steps and goal_step_id is None:
         changed = False
         for pid, bvars, ant, cons in rules:
+            if len(bvars) > 2:
+                continue
             bindings_iter = (
                 [{}] if not bvars else (
                     dict(zip(bvars, prod)) for prod in itertools.product(const_list, repeat=len(bvars))
@@ -307,7 +309,7 @@ def _run_symbcot_planner_solver(
     usr_p = f"Paired Premises:\n{prem_txt}\n\nQuestion: {query}\nPredicted Answer: {predicted_answer}"
     raw = llm_backend.generate(
         [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}],
-        max_new_tokens=1024,
+        max_new_tokens=800,
         temperature=0.0,
     )
     obj = _extract_json(raw)
@@ -348,7 +350,7 @@ def run_joint_nl_fol_cot(
     )
     raw_ver = llm_backend.generate(
         [{"role": "system", "content": ver_sys_p}, {"role": "user", "content": ver_usr_p}],
-        max_new_tokens=1024,
+        max_new_tokens=800,
         temperature=0.0,
     )
     verified = _extract_json(raw_ver)
@@ -415,7 +417,7 @@ def run_verified_refinement(
         )
         raw = llm_backend.generate(
             [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}],
-            max_new_tokens=1024,
+            max_new_tokens=800,
             temperature=0.0,
         )
         llm_calls += 1
